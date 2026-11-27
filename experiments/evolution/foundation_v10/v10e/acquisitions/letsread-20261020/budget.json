@@ -1,0 +1,7 @@
+{
+  "bytes": 3557131,
+  "max_bytes": 5000000,
+  "max_requests": 40,
+  "note": "Conservative 7-request and 500 KB debit for pre-journal public API inspection and browser research; exact browser transfer was not recorded. No model training.",
+  "requests": 23
+}

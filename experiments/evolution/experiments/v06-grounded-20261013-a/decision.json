@@ -1,0 +1,32 @@
+{
+  "decision": "rejected",
+  "checks": {
+    "validation_accuracy": true,
+    "validation_answerable": true,
+    "validation_pair": true,
+    "above_unknown": true,
+    "above_last_color": true,
+    "not_unknown_prior": true,
+    "confirmation_accuracy": true,
+    "confirmation_pair": true,
+    "validation_improved": true,
+    "english_prose": false,
+    "indonesian_prose": false,
+    "integrity": true,
+    "resource_limit": true,
+    "regressions": true
+  },
+  "thresholds": {
+    "minimum_validation_accuracy": 0.6,
+    "minimum_validation_answerable_accuracy": 0.5,
+    "minimum_validation_paired_accuracy": 0.35,
+    "minimum_confirmation_accuracy": 0.6,
+    "minimum_confirmation_paired_accuracy": 0.35,
+    "minimum_over_always_unknown": 0.25,
+    "minimum_over_last_attribute": 0.05,
+    "maximum_answerable_unknown_fraction": 0.1,
+    "maximum_en_prose_loss_increase": 0.3,
+    "maximum_id_prose_loss_increase": 0.3,
+    "maximum_peak_ram_bytes": 2147483648
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "splits": {
+    "train": {
+      "rows": 1044,
+      "question_pairs": 400,
+      "fact_pairs": 200,
+      "sha256": "a981d11415e7d37da2c1ae604ac63ee09f9fba806859397607200a4baf58b5b0"
+    },
+    "validation": {
+      "rows": 523,
+      "question_pairs": 200,
+      "fact_pairs": 100,
+      "sha256": "49deb37319c45754b9cd4069b451b9c891fa476171f3282ae8a74be2f295a504"
+    },
+    "test_id": {
+      "rows": 156,
+      "question_pairs": 60,
+      "fact_pairs": 30,
+      "sha256": "3dd0bd1917eae5ab0a4f132b467930137ef51c744a7f058907bab293e8622af6"
+    },
+    "test_combinations": {
+      "rows": 158,
+      "question_pairs": 60,
+      "fact_pairs": 30,
+      "sha256": "3cbdc4f16360fb7d99aaa2543e014d8f8db4e1b246696da1714723da30b7224d"
+    },
+    "test_names": {
+      "rows": 158,
+      "question_pairs": 60,
+      "fact_pairs": 30,
+      "sha256": "9093a2a786e3e21cee9661f4d97fa1e67ecd5047dc078fd64e0c9506be0104a6"
+    },
+    "test_templates": {
+      "rows": 156,
+      "question_pairs": 60,
+      "fact_pairs": 30,
+      "sha256": "b3f209ba75db0630c21ef9783998be9a0aca09c7a072354f08d1e33ec892d61a"
+    },
+    "test_distractors": {
+      "rows": 157,
+      "question_pairs": 60,
+      "fact_pairs": 30,
+      "sha256": "4c4a456985e4667c4dff7f92c03f948f04c38fedd2934c3aacb11bda574606f2"
+    },
+    "confirmation": {
+      "rows": 515,
+      "question_pairs": 200,
+      "fact_pairs": 100,
+      "sha256": "ae3dae4882e61bca8842e73f8544cc98069fa6293dfdfb885a03802d114f1e23"
+    }
+  },
+  "manifest_sha256": "603382bac7657576683bb09b83b35f51de7dc1c8f0613decfd8bf45c80c1a0e1",
+  "unique_prompts": 2867,
+  "unique_multifact_groups": 550
+}

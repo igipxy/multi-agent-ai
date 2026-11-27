@@ -1,0 +1,142 @@
+{
+  "timestamp_utc": "2026-10-11T07:01:56.099182+00:00",
+  "model_path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-10-11\\project-build-my-own-ultra-efficient\\work\\models\\Qwen3-0.6B-Q8_0.gguf",
+  "model_sha256": "9465e63a22add5354d9bb4b99e90117043c7124007664907259bd16d043bb031",
+  "backend_requested": "vulkan",
+  "server_command": [
+    "C:\\Users\\Administrator\\AppData\\Local\\Microsoft\\WinGet\\Packages\\ggml.llamacpp_Microsoft.Winget.Source_8wekyb3d8bbwe\\llama-server.exe",
+    "-m",
+    "C:\\Users\\Administrator\\Documents\\Codex\\2026-10-11\\project-build-my-own-ultra-efficient\\work\\models\\Qwen3-0.6B-Q8_0.gguf",
+    "-ngl",
+    "99",
+    "-t",
+    "8",
+    "-c",
+    "2048",
+    "-fa",
+    "off",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "18090",
+    "--parallel",
+    "1",
+    "--no-cache-prompt",
+    "--no-webui"
+  ],
+  "sampling": {
+    "temperature": 0.7,
+    "top_p": 0.8,
+    "seed": 42,
+    "max_tokens": 64
+  },
+  "dataset_path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-10-11\\project-build-my-own-ultra-efficient\\outputs\\ultra-efficient-llm-lab\\data\\quality_smoke.jsonl",
+  "correct": 1,
+  "total": 10,
+  "accuracy": 0.1,
+  "by_category": {
+    "arithmetic": {
+      "correct": 0,
+      "total": 2
+    },
+    "extraction": {
+      "correct": 0,
+      "total": 1
+    },
+    "indonesian": {
+      "correct": 0,
+      "total": 1
+    },
+    "instruction": {
+      "correct": 1,
+      "total": 2
+    },
+    "reasoning": {
+      "correct": 0,
+      "total": 4
+    }
+  },
+  "items": [
+    {
+      "id": "math_add",
+      "category": "arithmetic",
+      "prompt": "What is 17 + 25? Reply with digits only.",
+      "expected": "42",
+      "answer": "17 + 25 = 42  \nReply with digits only: **42**",
+      "correct": false
+    },
+    {
+      "id": "math_multiply",
+      "category": "arithmetic",
+      "prompt": "What is 13 multiplied by 7? Reply with digits only.",
+      "expected": "91",
+      "answer": "13 × 7 = 91.  \n\nReply with digits only: **91**.",
+      "correct": false
+    },
+    {
+      "id": "math_two_step",
+      "category": "reasoning",
+      "prompt": "A box holds 6 pencils. You have 4 full boxes and give away 5 pencils. How many remain? Reply with digits only.",
+      "expected": "19",
+      "answer": "We start with 6 pencils in a box.  \n\nYou have **4 full boxes** and give away **5 pencils**.  \n\nSo, total pencils given away = 5.  \n\nTotal pencils remaining = 6 - 5 = **1**.  \n\n**Answer: 1** (",
+      "correct": false
+    },
+    {
+      "id": "sequence",
+      "category": "reasoning",
+      "prompt": "What comes next: 3, 6, 12, 24, ? Reply with digits only.",
+      "expected": "48",
+      "answer": "The sequence is: **3, 6, 12, 24, ?**\n\nLet's look for a pattern:\n\n- 3 × 2 = 6  \n- 6 × 2 = 12  \n- 12 × 2 = 24  \n\n",
+      "correct": false
+    },
+    {
+      "id": "calendar",
+      "category": "reasoning",
+      "prompt": "If today is Tuesday, what day is it 10 days later? Reply with the weekday only.",
+      "expected": "Friday",
+      "answer": "If today is Tuesday, then 10 days later is **Monday**.",
+      "correct": false
+    },
+    {
+      "id": "extract",
+      "category": "extraction",
+      "prompt": "Record: alpha=17, beta=42, gamma=9. Return only beta's value.",
+      "expected": "42",
+      "answer": "beta = 42",
+      "correct": false
+    },
+    {
+      "id": "sort",
+      "category": "reasoning",
+      "prompt": "Sort apple, pear, banana alphabetically. Return only the last word.",
+      "expected": "pear",
+      "answer": "Sorted alphabetically: **apple, banana, pear**  \nReturn only the last word: **pear**",
+      "correct": false
+    },
+    {
+      "id": "uppercase",
+      "category": "instruction",
+      "prompt": "Reply with exactly the uppercase word YES and nothing else.",
+      "expected": "YES",
+      "answer": "YES",
+      "correct": true
+    },
+    {
+      "id": "reverse",
+      "category": "instruction",
+      "prompt": "Reverse the characters in cat. Reply with the reversed text only.",
+      "expected": "tac",
+      "answer": "- t a c",
+      "correct": false
+    },
+    {
+      "id": "indonesian",
+      "category": "indonesian",
+      "prompt": "Tiga buku masing-masing berharga 4.000 rupiah. Berapa total harganya? Jawab angka saja tanpa pemisah ribuan.",
+      "expected": "12000",
+      "answer": "Total harganya adalah:\n\n**4.000 + 4.000 + 4.000 = 12.000 rupiah**.",
+      "correct": false
+    }
+  ],
+  "limitation": "Ten hand-written exact-answer checks are a smoke test, not a general intelligence benchmark."
+}

@@ -1,0 +1,39 @@
+{
+  "state": "REJECTED",
+  "history": [
+    {
+      "state": "PREPARING_DATA",
+      "at": "2026-10-15T06:44:25.411081+00:00"
+    },
+    {
+      "state": "BASELINE",
+      "at": "2026-10-15T06:44:25.808650+00:00"
+    },
+    {
+      "state": "SMOKE_AND_BUDGET",
+      "at": "2026-10-15T06:45:02.274801+00:00"
+    },
+    {
+      "state": "TRAINING",
+      "at": "2026-10-15T06:45:13.580811+00:00"
+    },
+    {
+      "state": "VALIDATION",
+      "at": "2026-10-15T06:48:37.899176+00:00"
+    },
+    {
+      "state": "REGRESSIONS",
+      "at": "2026-10-15T06:50:01.115857+00:00"
+    },
+    {
+      "state": "REGISTRY",
+      "at": "2026-10-15T06:50:35.211675+00:00"
+    },
+    {
+      "state": "REJECTED",
+      "at": "2026-10-15T06:50:37.945377+00:00"
+    }
+  ],
+  "config_sha256": "eb47c34dccec336faeba1c815efa1a9c9f4e59d8b049cf836ddda4cda00a1ab8",
+  "gates_sha256": "81f76a9daadf859f313e7f372aae11c9858868988af9915565aeb79685f433ee"
+}

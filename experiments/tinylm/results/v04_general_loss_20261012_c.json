@@ -1,0 +1,20 @@
+{
+  "results\\runs\\v03-miracl-5m-20261012\\step_000403.pt": {
+    "en": 6.348652958869934,
+    "en_evaluated_tokens": 8192,
+    "id": 6.615956425666809,
+    "id_evaluated_tokens": 8192
+  },
+  "results\\runs\\v04-pretrained-500-20261012-c\\step_000500.pt": {
+    "en": 8.637698650360107,
+    "en_evaluated_tokens": 8192,
+    "id": 9.245207786560059,
+    "id_evaluated_tokens": 8192
+  },
+  "results\\runs\\v04-random-500-20261012-c\\step_000500.pt": {
+    "en": 9.992882013320923,
+    "en_evaluated_tokens": 8192,
+    "id": 10.064969062805176,
+    "id_evaluated_tokens": 8192
+  }
+}

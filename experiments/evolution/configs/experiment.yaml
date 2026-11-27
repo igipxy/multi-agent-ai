@@ -1,0 +1,9 @@
+id: evolution-v05-cycle-20261013-a
+data_seed: 505
+evaluation_seed: 1505
+train_examples: 600
+validation_examples: 60
+test_examples_per_split: 120
+teacher_examples: 4
+max_total_seconds: 840
+dataset_generator_version: evolution-rules-v1

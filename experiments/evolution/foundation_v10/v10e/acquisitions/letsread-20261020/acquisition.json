@@ -1,0 +1,95 @@
+{
+  "source": "Let's Read public catalog and book previews",
+  "catalog_sha256": "aadb45ba66cf252712448cd6b6e87f9e9321ccb82496849579929c4a223084dd",
+  "candidates": [
+    {
+      "id": "417ce9d1-4869-4005-af1d-1ec4f1bf6581",
+      "title": "Upacara Baci Untuk Nenek",
+      "license": "CC-BY-4.0",
+      "family_id": "bc3634c4-cea0-4378-9a09-f1ddd39338e0",
+      "status": "verified_existing",
+      "sha256": "e5cb787271094d9fb8310b8abb27fca44175fe6954a6c4ddd0375d7938f9a21a",
+      "bytes": 27776,
+      "raw_path": "raw\\bc3634c4-cea0-4378-9a09-f1ddd39338e0.json"
+    },
+    {
+      "id": "f76fb90d-5e15-4880-b933-01f93cfabb7f",
+      "title": "Kumpulan Awan Sampah",
+      "license": "CC-BY-4.0",
+      "family_id": "8652488e-c9b3-4df1-95d9-0c45058324de",
+      "status": "downloaded",
+      "sha256": "7f8b04e67f0d174f5850942da473158e78b1f449b9fb22798856df703d641864",
+      "bytes": 39772,
+      "raw_path": "raw\\8652488e-c9b3-4df1-95d9-0c45058324de.json"
+    },
+    {
+      "id": "d6577d53-cebb-4809-911e-8df8a1ae6a2a",
+      "title": "Bintang Kecil Ali",
+      "license": "CC-BY-4.0",
+      "family_id": "2dae7d26-9113-4a7d-a9e2-7101755eec57",
+      "status": "downloaded",
+      "sha256": "175eeb51840a8471f5836882ea4ae0b5f0b6bfb99c51c9330eaf3db410895397",
+      "bytes": 26318,
+      "raw_path": "raw\\2dae7d26-9113-4a7d-a9e2-7101755eec57.json"
+    },
+    {
+      "id": "f9fb61ea-6522-4dd3-9797-a22802dac58c",
+      "title": "Aku Tak Mendengarmu",
+      "license": "CC-BY-4.0",
+      "family_id": "313fe881-9102-462c-a93a-62006ac5ecb7",
+      "status": "downloaded",
+      "sha256": "a1782ea37c00d6bbe96d6f8487922d79104ffa59a3f11642987531e7754c035f",
+      "bytes": 28507,
+      "raw_path": "raw\\313fe881-9102-462c-a93a-62006ac5ecb7.json"
+    },
+    {
+      "id": "b3f7ea0f-ae78-41c7-a05b-e7716cf84525",
+      "title": "Pekerjaan yang Berbeda",
+      "license": "CC-BY-4.0",
+      "family_id": "75c3c3f0-c5b8-4c03-8afb-ff9bfb38bedb",
+      "status": "downloaded",
+      "sha256": "3ca3749318d5f6c9545079fff0dd7b61eba16721380008c550e36ae54a6a6af5",
+      "bytes": 32280,
+      "raw_path": "raw\\75c3c3f0-c5b8-4c03-8afb-ff9bfb38bedb.json"
+    },
+    {
+      "id": "9214d84a-2a52-4568-a612-d775f3640f6d",
+      "title": "Bisakah Bebek Melompat?",
+      "license": "CC-BY-4.0",
+      "family_id": "d88cf65e-287b-4ade-a730-890f1bae2a69",
+      "status": "downloaded",
+      "sha256": "da270c305bb200755f4c0e7c5c99e7934054c5e0e4f7dafde3e5fffd529cef70",
+      "bytes": 28222,
+      "raw_path": "raw\\d88cf65e-287b-4ade-a730-890f1bae2a69.json"
+    },
+    {
+      "id": "162bee9c-9e52-4082-941f-6f0069d911bb",
+      "title": "Raja Mkolokolo",
+      "license": "CC-BY-4.0",
+      "family_id": "f2917dc3-8b5f-4c15-b9e6-5d8b4549aafa",
+      "status": "downloaded",
+      "sha256": "577017c5753557d2bd2d46a08a5c602d3967cd32ab749b631d61e5bfbc70f682",
+      "bytes": 29943,
+      "raw_path": "raw\\f2917dc3-8b5f-4c15-b9e6-5d8b4549aafa.json"
+    },
+    {
+      "id": "988f7a41-70d3-4156-b96c-2407769daaa6",
+      "title": "Tiga Rumah Ajaib",
+      "license": "CC-BY-4.0",
+      "family_id": "f5045539-3782-4189-94ca-e6d37dcc9e27",
+      "status": "downloaded",
+      "sha256": "0a9ba7cf5d91730f7829604ef4d79113d5c2343064ea173cdc6b7225e4eaf48b",
+      "bytes": 25368,
+      "raw_path": "raw\\f5045539-3782-4189-94ca-e6d37dcc9e27.json"
+    }
+  ],
+  "budget": {
+    "bytes": 1655147,
+    "max_bytes": 5000000,
+    "max_requests": 40,
+    "note": "Conservative 7-request and 500 KB debit for pre-journal public API inspection and browser research; exact browser transfer was not recorded. No model training.",
+    "requests": 19
+  },
+  "rights_reviewed": false,
+  "corpus_admitted": false
+}

@@ -1,0 +1,3290 @@
+{
+  "id": "v06-grounded-20261013-a",
+  "selected": "a",
+  "teacher_accepted": 4,
+  "teacher_rejected": 0,
+  "dataset": {
+    "splits": {
+      "train": {
+        "rows": 1000,
+        "pairs": 400,
+        "sha256": "3c37c46475b26e869d9df7b8e81c7715754549800924d2ea4fce1f6e4efdf529",
+        "levels": {
+          "1": 240,
+          "2": 240,
+          "3": 320,
+          "4": 200
+        }
+      },
+      "validation": {
+        "rows": 100,
+        "pairs": 40,
+        "sha256": "8a2fa40fc4eabb3cfa882c081e9a09f0290610ba2ab0e5d601b129f42f76c692",
+        "levels": {
+          "1": 24,
+          "2": 24,
+          "3": 32,
+          "4": 20
+        }
+      },
+      "test_id": {
+        "rows": 100,
+        "pairs": 40,
+        "sha256": "ce10439f4552db91d333dc088f01a9abbecee7628514263aacccd1451367adf6",
+        "levels": {
+          "1": 24,
+          "2": 24,
+          "3": 32,
+          "4": 20
+        }
+      },
+      "test_combos": {
+        "rows": 100,
+        "pairs": 40,
+        "sha256": "abec60fa19ae65a4c7436d2ead819943d4d0ca8eab9a5580aa452e6a243c06b2",
+        "levels": {
+          "1": 24,
+          "2": 24,
+          "3": 32,
+          "4": 20
+        }
+      },
+      "test_names": {
+        "rows": 100,
+        "pairs": 40,
+        "sha256": "a10c75464eb0d5e3d5b82cef460c09b6a07c9a78b784f0b99189bbc5976e7b68",
+        "levels": {
+          "1": 24,
+          "2": 24,
+          "3": 32,
+          "4": 20
+        }
+      },
+      "test_templates": {
+        "rows": 100,
+        "pairs": 40,
+        "sha256": "1f3167f60a8ee4bfb82ff0d1ea55ad14476a2db7b736ee51401d6e61076944c0",
+        "levels": {
+          "1": 24,
+          "2": 24,
+          "3": 32,
+          "4": 20
+        }
+      },
+      "test_distractor": {
+        "rows": 100,
+        "pairs": 40,
+        "sha256": "eef977ed0f177bdf616541d78caf897e25daa870f768cde430a836ad2182ab56",
+        "levels": {
+          "3": 80,
+          "4": 20
+        }
+      },
+      "confirmation": {
+        "rows": 100,
+        "pairs": 40,
+        "sha256": "57a7b0c0f9dada6c75e3c8620c484e4874c50e3b4c9634cc6ab5b403b25f7674",
+        "levels": {
+          "1": 24,
+          "2": 24,
+          "3": 32,
+          "4": 20
+        }
+      }
+    },
+    "unique_groups": 1020,
+    "unique_prompts": 1700,
+    "manifest_sha256": "926eb0f4297427d80cf155af1f13419578d231e025a2266ae0861e287bd0d249"
+  },
+  "baseline": {
+    "summary": {
+      "all": {
+        "n": 100,
+        "correct": 0,
+        "accuracy": 0.0,
+        "wilson_95": [
+          0.0,
+          0.03699480747600191
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 100,
+        "unknown_predictions": 0,
+        "references": {
+          "always_unknown": 20,
+          "most_common": 13,
+          "first_attribute": 60,
+          "last_attribute": 68,
+          "lexical": 80
+        }
+      },
+      "validation": {
+        "n": 100,
+        "correct": 0,
+        "accuracy": 0.0,
+        "wilson_95": [
+          0.0,
+          0.03699480747600191
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 100,
+        "unknown_predictions": 0,
+        "references": {
+          "always_unknown": 20,
+          "most_common": 13,
+          "first_attribute": 60,
+          "last_attribute": 68,
+          "lexical": 80
+        }
+      },
+      "validation_en": {
+        "n": 50,
+        "correct": 0,
+        "accuracy": 0.0,
+        "wilson_95": [
+          0.0,
+          0.07135003417431873
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 50,
+        "unknown_predictions": 0,
+        "references": {
+          "always_unknown": 10,
+          "most_common": 7,
+          "first_attribute": 32,
+          "last_attribute": 32,
+          "lexical": 40
+        }
+      },
+      "validation_id": {
+        "n": 50,
+        "correct": 0,
+        "accuracy": 0.0,
+        "wilson_95": [
+          0.0,
+          0.07135003417431873
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 50,
+        "unknown_predictions": 0,
+        "references": {
+          "always_unknown": 10,
+          "most_common": 6,
+          "first_attribute": 28,
+          "last_attribute": 36,
+          "lexical": 40
+        }
+      },
+      "validation_answerable": {
+        "n": 80,
+        "correct": 0,
+        "accuracy": 0.0,
+        "wilson_95": [
+          0.0,
+          0.0458197362645751
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 80,
+        "unknown_predictions": 0,
+        "references": {
+          "always_unknown": 0,
+          "most_common": 13,
+          "first_attribute": 60,
+          "last_attribute": 68,
+          "lexical": 80
+        }
+      },
+      "validation_missing": {
+        "n": 20,
+        "correct": 0,
+        "accuracy": 0.0,
+        "wilson_95": [
+          0.0,
+          0.16113012549493322
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 20,
+        "unknown_predictions": 0,
+        "references": {
+          "always_unknown": 20,
+          "most_common": 0,
+          "first_attribute": 0,
+          "last_attribute": 0,
+          "lexical": 0
+        }
+      },
+      "validation_level1": {
+        "n": 24,
+        "correct": 0,
+        "accuracy": 0.0,
+        "wilson_95": [
+          0.0,
+          0.13798057582897535
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 24,
+        "unknown_predictions": 0,
+        "references": {
+          "always_unknown": 0,
+          "most_common": 4,
+          "first_attribute": 24,
+          "last_attribute": 24,
+          "lexical": 24
+        }
+      },
+      "validation_level2": {
+        "n": 24,
+        "correct": 0,
+        "accuracy": 0.0,
+        "wilson_95": [
+          0.0,
+          0.13798057582897535
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 24,
+        "unknown_predictions": 0,
+        "references": {
+          "always_unknown": 0,
+          "most_common": 4,
+          "first_attribute": 24,
+          "last_attribute": 24,
+          "lexical": 24
+        }
+      },
+      "validation_level3": {
+        "n": 32,
+        "correct": 0,
+        "accuracy": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071827150573635
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 32,
+        "unknown_predictions": 0,
+        "references": {
+          "always_unknown": 0,
+          "most_common": 5,
+          "first_attribute": 12,
+          "last_attribute": 20,
+          "lexical": 32
+        }
+      },
+      "validation_level4": {
+        "n": 20,
+        "correct": 0,
+        "accuracy": 0.0,
+        "wilson_95": [
+          0.0,
+          0.16113012549493322
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 20,
+        "unknown_predictions": 0,
+        "references": {
+          "always_unknown": 20,
+          "most_common": 0,
+          "first_attribute": 0,
+          "last_attribute": 0,
+          "lexical": 0
+        }
+      },
+      "validation_pairs": {
+        "n": 40,
+        "both_correct": 0,
+        "paired_accuracy": 0.0,
+        "changed_answer": 15,
+        "changed_fraction": 0.375
+      }
+    },
+    "prose": {
+      "en": {
+        "loss": 6.348652958869934,
+        "perplexity": 571.7220569545074,
+        "tokens": 8192
+      },
+      "id": {
+        "loss": 6.615956425666809,
+        "perplexity": 746.9187610967218,
+        "tokens": 8192
+      }
+    }
+  },
+  "previous": {
+    "summary": {
+      "all": {
+        "n": 100,
+        "correct": 20,
+        "accuracy": 0.2,
+        "wilson_95": [
+          0.1333659225590988,
+          0.28883096192650237
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 28,
+        "unknown_predictions": 72,
+        "references": {
+          "always_unknown": 20,
+          "most_common": 13,
+          "first_attribute": 60,
+          "last_attribute": 68,
+          "lexical": 80
+        }
+      },
+      "validation": {
+        "n": 100,
+        "correct": 20,
+        "accuracy": 0.2,
+        "wilson_95": [
+          0.1333659225590988,
+          0.28883096192650237
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 28,
+        "unknown_predictions": 72,
+        "references": {
+          "always_unknown": 20,
+          "most_common": 13,
+          "first_attribute": 60,
+          "last_attribute": 68,
+          "lexical": 80
+        }
+      },
+      "validation_en": {
+        "n": 50,
+        "correct": 10,
+        "accuracy": 0.2,
+        "wilson_95": [
+          0.11243629945973886,
+          0.3303737210448524
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 50,
+        "references": {
+          "always_unknown": 10,
+          "most_common": 7,
+          "first_attribute": 32,
+          "last_attribute": 32,
+          "lexical": 40
+        }
+      },
+      "validation_id": {
+        "n": 50,
+        "correct": 10,
+        "accuracy": 0.2,
+        "wilson_95": [
+          0.11243629945973886,
+          0.3303737210448524
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 28,
+        "unknown_predictions": 22,
+        "references": {
+          "always_unknown": 10,
+          "most_common": 6,
+          "first_attribute": 28,
+          "last_attribute": 36,
+          "lexical": 40
+        }
+      },
+      "validation_answerable": {
+        "n": 80,
+        "correct": 0,
+        "accuracy": 0.0,
+        "wilson_95": [
+          0.0,
+          0.0458197362645751
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 28,
+        "unknown_predictions": 52,
+        "references": {
+          "always_unknown": 0,
+          "most_common": 13,
+          "first_attribute": 60,
+          "last_attribute": 68,
+          "lexical": 80
+        }
+      },
+      "validation_missing": {
+        "n": 20,
+        "correct": 20,
+        "accuracy": 1.0,
+        "wilson_95": [
+          0.8388698745050667,
+          1.0
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 20,
+        "references": {
+          "always_unknown": 20,
+          "most_common": 0,
+          "first_attribute": 0,
+          "last_attribute": 0,
+          "lexical": 0
+        }
+      },
+      "validation_level1": {
+        "n": 24,
+        "correct": 0,
+        "accuracy": 0.0,
+        "wilson_95": [
+          0.0,
+          0.13798057582897535
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 2,
+        "unknown_predictions": 22,
+        "references": {
+          "always_unknown": 0,
+          "most_common": 4,
+          "first_attribute": 24,
+          "last_attribute": 24,
+          "lexical": 24
+        }
+      },
+      "validation_level2": {
+        "n": 24,
+        "correct": 0,
+        "accuracy": 0.0,
+        "wilson_95": [
+          0.0,
+          0.13798057582897535
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 10,
+        "unknown_predictions": 14,
+        "references": {
+          "always_unknown": 0,
+          "most_common": 4,
+          "first_attribute": 24,
+          "last_attribute": 24,
+          "lexical": 24
+        }
+      },
+      "validation_level3": {
+        "n": 32,
+        "correct": 0,
+        "accuracy": 0.0,
+        "wilson_95": [
+          0.0,
+          0.1071827150573635
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 16,
+        "unknown_predictions": 16,
+        "references": {
+          "always_unknown": 0,
+          "most_common": 5,
+          "first_attribute": 12,
+          "last_attribute": 20,
+          "lexical": 32
+        }
+      },
+      "validation_level4": {
+        "n": 20,
+        "correct": 20,
+        "accuracy": 1.0,
+        "wilson_95": [
+          0.8388698745050667,
+          1.0
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 20,
+        "references": {
+          "always_unknown": 20,
+          "most_common": 0,
+          "first_attribute": 0,
+          "last_attribute": 0,
+          "lexical": 0
+        }
+      },
+      "validation_pairs": {
+        "n": 40,
+        "both_correct": 0,
+        "paired_accuracy": 0.0,
+        "changed_answer": 8,
+        "changed_fraction": 0.2
+      }
+    },
+    "prose": {
+      "en": {
+        "loss": 6.735351204872131,
+        "perplexity": 841.639019911649,
+        "tokens": 8192
+      },
+      "id": {
+        "loss": 7.114805817604065,
+        "perplexity": 1230.0447349757337,
+        "tokens": 8192
+      }
+    }
+  },
+  "arm_a": {
+    "training": {
+      "status": "complete",
+      "checkpoint": "C:\\Users\\Administrator\\Documents\\Codex\\2026-10-11\\project-build-my-own-ultra-efficient\\outputs\\ultra-efficient-llm-lab\\experiments\\evolution\\experiments\\v06-grounded-20261013-a\\arm_a_task_only\\step_000240.pt",
+      "checkpoint_sha256": "69b4586769038de0ada0e77f49b9cce9b743f755ecc2be140b8d347315612914",
+      "checkpoint_bytes": 63944707,
+      "steps": 240,
+      "duration_seconds": 53.984124000000065,
+      "processed_tokens": 185899,
+      "task_tokens": 185899,
+      "prose_tokens": 0,
+      "supervised_answer_tokens": 12298,
+      "tokens_per_second": 3443.5864885016895,
+      "peak_rss_bytes": 797904896,
+      "plan_sha256": "450dd63b75b2a570938829b51e335eed4332f68d613f65e336e2f6256c031eb8",
+      "dataset_sha256": "926eb0f4297427d80cf155af1f13419578d231e025a2266ae0861e287bd0d249",
+      "settings": {
+        "arm": "task_only",
+        "steps": 240,
+        "batch_size": 16,
+        "lr": 0.0003,
+        "seed": 606,
+        "threads": 8,
+        "max_seconds": 600.0,
+        "prose_fraction_target": 0.0,
+        "prose_loss_weight": 0.25,
+        "sampling_plan_sha256": "450dd63b75b2a570938829b51e335eed4332f68d613f65e336e2f6256c031eb8",
+        "optimizer_reset": true,
+        "source_sha256": "52e044a21bb89236c2e4e6d75549b5beb65b0669e06be4a01b87a25d8c6f2bd5"
+      },
+      "curve": [
+        {
+          "step": 1,
+          "train_answer_loss": 7.8014116287231445,
+          "validation_answer_loss": 7.8154887291501245,
+          "processed_tokens": 803,
+          "task_tokens": 803,
+          "prose_tokens": 0,
+          "supervised_answer_tokens": 52,
+          "elapsed_seconds": 0.501576100000193,
+          "peak_rss_bytes": 646168576
+        },
+        {
+          "step": 5,
+          "train_answer_loss": 6.7296223640441895,
+          "validation_answer_loss": 6.5586731738390585,
+          "processed_tokens": 3942,
+          "task_tokens": 3942,
+          "prose_tokens": 0,
+          "supervised_answer_tokens": 260,
+          "elapsed_seconds": 1.6822429000001193,
+          "peak_rss_bytes": 772395008
+        },
+        {
+          "step": 40,
+          "train_answer_loss": 2.1399142742156982,
+          "validation_answer_loss": 2.225839230130395,
+          "processed_tokens": 31243,
+          "task_tokens": 31243,
+          "prose_tokens": 0,
+          "supervised_answer_tokens": 2036,
+          "elapsed_seconds": 9.352796699999999,
+          "peak_rss_bytes": 791363584
+        },
+        {
+          "step": 80,
+          "train_answer_loss": 0.8476775288581848,
+          "validation_answer_loss": 0.8599925518407258,
+          "processed_tokens": 62416,
+          "task_tokens": 62416,
+          "prose_tokens": 0,
+          "supervised_answer_tokens": 4082,
+          "elapsed_seconds": 18.195058000000017,
+          "peak_rss_bytes": 791363584
+        },
+        {
+          "step": 120,
+          "train_answer_loss": 0.5087965130805969,
+          "validation_answer_loss": 0.4919554581894681,
+          "processed_tokens": 93434,
+          "task_tokens": 93434,
+          "prose_tokens": 0,
+          "supervised_answer_tokens": 6124,
+          "elapsed_seconds": 27.10558210000022,
+          "peak_rss_bytes": 797904896
+        },
+        {
+          "step": 160,
+          "train_answer_loss": 0.3301617503166199,
+          "validation_answer_loss": 0.3109449416491844,
+          "processed_tokens": 124304,
+          "task_tokens": 124304,
+          "prose_tokens": 0,
+          "supervised_answer_tokens": 8183,
+          "elapsed_seconds": 36.03865510000014,
+          "peak_rss_bytes": 797904896
+        },
+        {
+          "step": 200,
+          "train_answer_loss": 0.22206929326057434,
+          "validation_answer_loss": 0.22312459474969132,
+          "processed_tokens": 155125,
+          "task_tokens": 155125,
+          "prose_tokens": 0,
+          "supervised_answer_tokens": 10233,
+          "elapsed_seconds": 44.85101130000021,
+          "peak_rss_bytes": 797904896
+        },
+        {
+          "step": 240,
+          "train_answer_loss": 0.14136086404323578,
+          "validation_answer_loss": 0.18768351216368215,
+          "processed_tokens": 185899,
+          "task_tokens": 185899,
+          "prose_tokens": 0,
+          "supervised_answer_tokens": 12298,
+          "elapsed_seconds": 53.910793600000034,
+          "peak_rss_bytes": 797904896
+        }
+      ]
+    },
+    "summary": {
+      "all": {
+        "n": 600,
+        "correct": 479,
+        "accuracy": 0.7983333333333333,
+        "wilson_95": [
+          0.7643751645793669,
+          0.8284955485348008
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 121,
+        "references": {
+          "always_unknown": 120,
+          "most_common": 87,
+          "first_attribute": 320,
+          "last_attribute": 400,
+          "lexical": 480
+        }
+      },
+      "validation": {
+        "n": 100,
+        "correct": 88,
+        "accuracy": 0.88,
+        "wilson_95": [
+          0.8018773199709163,
+          0.9300066263473222
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 21,
+        "references": {
+          "always_unknown": 20,
+          "most_common": 13,
+          "first_attribute": 60,
+          "last_attribute": 68,
+          "lexical": 80
+        }
+      },
+      "test_id": {
+        "n": 100,
+        "correct": 88,
+        "accuracy": 0.88,
+        "wilson_95": [
+          0.8018773199709163,
+          0.9300066263473222
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 20,
+        "references": {
+          "always_unknown": 20,
+          "most_common": 19,
+          "first_attribute": 58,
+          "last_attribute": 70,
+          "lexical": 80
+        }
+      },
+      "test_combos": {
+        "n": 100,
+        "correct": 77,
+        "accuracy": 0.77,
+        "wilson_95": [
+          0.6784543514317231,
+          0.841568452531236
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 20,
+        "references": {
+          "always_unknown": 20,
+          "most_common": 10,
+          "first_attribute": 64,
+          "last_attribute": 64,
+          "lexical": 80
+        }
+      },
+      "test_names": {
+        "n": 100,
+        "correct": 84,
+        "accuracy": 0.84,
+        "wilson_95": [
+          0.7557955544110557,
+          0.8990479765052628
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 20,
+        "references": {
+          "always_unknown": 20,
+          "most_common": 14,
+          "first_attribute": 58,
+          "last_attribute": 70,
+          "lexical": 80
+        }
+      },
+      "test_templates": {
+        "n": 100,
+        "correct": 81,
+        "accuracy": 0.81,
+        "wilson_95": [
+          0.7222097592919214,
+          0.8748534600729574
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 20,
+        "references": {
+          "always_unknown": 20,
+          "most_common": 15,
+          "first_attribute": 48,
+          "last_attribute": 80,
+          "lexical": 80
+        }
+      },
+      "test_distractor": {
+        "n": 100,
+        "correct": 61,
+        "accuracy": 0.61,
+        "wilson_95": [
+          0.5120283616749817,
+          0.699832780680298
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 20,
+        "references": {
+          "always_unknown": 20,
+          "most_common": 16,
+          "first_attribute": 32,
+          "last_attribute": 48,
+          "lexical": 80
+        }
+      },
+      "validation_en": {
+        "n": 50,
+        "correct": 49,
+        "accuracy": 0.98,
+        "wilson_95": [
+          0.8950431352816304,
+          0.9964608319110235
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 10,
+        "references": {
+          "always_unknown": 10,
+          "most_common": 7,
+          "first_attribute": 32,
+          "last_attribute": 32,
+          "lexical": 40
+        }
+      },
+      "validation_id": {
+        "n": 50,
+        "correct": 39,
+        "accuracy": 0.78,
+        "wilson_95": [
+          0.6475818431054045,
+          0.8724621377569771
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 11,
+        "references": {
+          "always_unknown": 10,
+          "most_common": 6,
+          "first_attribute": 28,
+          "last_attribute": 36,
+          "lexical": 40
+        }
+      },
+      "test_id_en": {
+        "n": 50,
+        "correct": 45,
+        "accuracy": 0.9,
+        "wilson_95": [
+          0.7863950966521162,
+          0.956524876008429
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 10,
+        "references": {
+          "always_unknown": 10,
+          "most_common": 11,
+          "first_attribute": 30,
+          "last_attribute": 34,
+          "lexical": 40
+        }
+      },
+      "test_id_id": {
+        "n": 50,
+        "correct": 43,
+        "accuracy": 0.86,
+        "wilson_95": [
+          0.738135428014719,
+          0.9304925473797714
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 10,
+        "references": {
+          "always_unknown": 10,
+          "most_common": 8,
+          "first_attribute": 28,
+          "last_attribute": 36,
+          "lexical": 40
+        }
+      },
+      "test_combos_en": {
+        "n": 50,
+        "correct": 44,
+        "accuracy": 0.88,
+        "wilson_95": [
+          0.7619492111337642,
+          0.9438247628937535
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 10,
+        "references": {
+          "always_unknown": 10,
+          "most_common": 6,
+          "first_attribute": 34,
+          "last_attribute": 30,
+          "lexical": 40
+        }
+      },
+      "test_combos_id": {
+        "n": 50,
+        "correct": 33,
+        "accuracy": 0.66,
+        "wilson_95": [
+          0.5215356854148285,
+          0.7756323036493895
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 10,
+        "references": {
+          "always_unknown": 10,
+          "most_common": 4,
+          "first_attribute": 30,
+          "last_attribute": 34,
+          "lexical": 40
+        }
+      },
+      "test_names_en": {
+        "n": 50,
+        "correct": 48,
+        "accuracy": 0.96,
+        "wilson_95": [
+          0.8653966212204534,
+          0.9889613473391734
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 10,
+        "references": {
+          "always_unknown": 10,
+          "most_common": 6,
+          "first_attribute": 30,
+          "last_attribute": 34,
+          "lexical": 40
+        }
+      },
+      "test_names_id": {
+        "n": 50,
+        "correct": 36,
+        "accuracy": 0.72,
+        "wilson_95": [
+          0.5833461285401034,
+          0.8252598564231963
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 10,
+        "references": {
+          "always_unknown": 10,
+          "most_common": 8,
+          "first_attribute": 28,
+          "last_attribute": 36,
+          "lexical": 40
+        }
+      },
+      "test_templates_en": {
+        "n": 50,
+        "correct": 45,
+        "accuracy": 0.9,
+        "wilson_95": [
+          0.7863950966521162,
+          0.956524876008429
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 10,
+        "references": {
+          "always_unknown": 10,
+          "most_common": 7,
+          "first_attribute": 24,
+          "last_attribute": 40,
+          "lexical": 40
+        }
+      },
+      "test_templates_id": {
+        "n": 50,
+        "correct": 36,
+        "accuracy": 0.72,
+        "wilson_95": [
+          0.5833461285401034,
+          0.8252598564231963
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 10,
+        "references": {
+          "always_unknown": 10,
+          "most_common": 8,
+          "first_attribute": 24,
+          "last_attribute": 40,
+          "lexical": 40
+        }
+      },
+      "test_distractor_en": {
+        "n": 50,
+        "correct": 31,
+        "accuracy": 0.62,
+        "wilson_95": [
+          0.4815019502239357,
+          0.7413740415742278
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 10,
+        "references": {
+          "always_unknown": 10,
+          "most_common": 8,
+          "first_attribute": 12,
+          "last_attribute": 28,
+          "lexical": 40
+        }
+      },
+      "test_distractor_id": {
+        "n": 50,
+        "correct": 30,
+        "accuracy": 0.6,
+        "wilson_95": [
+          0.4618118910275937,
+          0.7239181021375425
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 10,
+        "references": {
+          "always_unknown": 10,
+          "most_common": 8,
+          "first_attribute": 20,
+          "last_attribute": 20,
+          "lexical": 40
+        }
+      },
+      "validation_answerable": {
+        "n": 80,
+        "correct": 68,
+        "accuracy": 0.85,
+        "wilson_95": [
+          0.7558657249889396,
+          0.9120604596258579
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 1,
+        "references": {
+          "always_unknown": 0,
+          "most_common": 13,
+          "first_attribute": 60,
+          "last_attribute": 68,
+          "lexical": 80
+        }
+      },
+      "validation_missing": {
+        "n": 20,
+        "correct": 20,
+        "accuracy": 1.0,
+        "wilson_95": [
+          0.8388698745050667,
+          1.0
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 20,
+        "references": {
+          "always_unknown": 20,
+          "most_common": 0,
+          "first_attribute": 0,
+          "last_attribute": 0,
+          "lexical": 0
+        }
+      },
+      "test_id_answerable": {
+        "n": 80,
+        "correct": 68,
+        "accuracy": 0.85,
+        "wilson_95": [
+          0.7558657249889396,
+          0.9120604596258579
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 0,
+        "references": {
+          "always_unknown": 0,
+          "most_common": 19,
+          "first_attribute": 58,
+          "last_attribute": 70,
+          "lexical": 80
+        }
+      },
+      "test_id_missing": {
+        "n": 20,
+        "correct": 20,
+        "accuracy": 1.0,
+        "wilson_95": [
+          0.8388698745050667,
+          1.0
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 20,
+        "references": {
+          "always_unknown": 20,
+          "most_common": 0,
+          "first_attribute": 0,
+          "last_attribute": 0,
+          "lexical": 0
+        }
+      },
+      "test_combos_answerable": {
+        "n": 80,
+        "correct": 57,
+        "accuracy": 0.7125,
+        "wilson_95": [
+          0.6053944721715182,
+          0.8001321399160374
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 0,
+        "references": {
+          "always_unknown": 0,
+          "most_common": 10,
+          "first_attribute": 64,
+          "last_attribute": 64,
+          "lexical": 80
+        }
+      },
+      "test_combos_missing": {
+        "n": 20,
+        "correct": 20,
+        "accuracy": 1.0,
+        "wilson_95": [
+          0.8388698745050667,
+          1.0
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 20,
+        "references": {
+          "always_unknown": 20,
+          "most_common": 0,
+          "first_attribute": 0,
+          "last_attribute": 0,
+          "lexical": 0
+        }
+      },
+      "test_names_answerable": {
+        "n": 80,
+        "correct": 64,
+        "accuracy": 0.8,
+        "wilson_95": [
+          0.6995355220341885,
+          0.8729726362070666
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 0,
+        "references": {
+          "always_unknown": 0,
+          "most_common": 14,
+          "first_attribute": 58,
+          "last_attribute": 70,
+          "lexical": 80
+        }
+      },
+      "test_names_missing": {
+        "n": 20,
+        "correct": 20,
+        "accuracy": 1.0,
+        "wilson_95": [
+          0.8388698745050667,
+          1.0
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 20,
+        "references": {
+          "always_unknown": 20,
+          "most_common": 0,
+          "first_attribute": 0,
+          "last_attribute": 0,
+          "lexical": 0
+        }
+      },
+      "test_templates_answerable": {
+        "n": 80,
+        "correct": 61,
+        "accuracy": 0.7625,
+        "wilson_95": [
+          0.6585901502919855,
+          0.8423544881691125
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 0,
+        "references": {
+          "always_unknown": 0,
+          "most_common": 15,
+          "first_attribute": 48,
+          "last_attribute": 80,
+          "lexical": 80
+        }
+      },
+      "test_templates_missing": {
+        "n": 20,
+        "correct": 20,
+        "accuracy": 1.0,
+        "wilson_95": [
+          0.8388698745050667,
+          1.0
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 20,
+        "references": {
+          "always_unknown": 20,
+          "most_common": 0,
+          "first_attribute": 0,
+          "last_attribute": 0,
+          "lexical": 0
+        }
+      },
+      "test_distractor_answerable": {
+        "n": 80,
+        "correct": 41,
+        "accuracy": 0.5125,
+        "wilson_95": [
+          0.4049314460370689,
+          0.6189230605563166
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 0,
+        "references": {
+          "always_unknown": 0,
+          "most_common": 16,
+          "first_attribute": 32,
+          "last_attribute": 48,
+          "lexical": 80
+        }
+      },
+      "test_distractor_missing": {
+        "n": 20,
+        "correct": 20,
+        "accuracy": 1.0,
+        "wilson_95": [
+          0.8388698745050667,
+          1.0
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 20,
+        "references": {
+          "always_unknown": 20,
+          "most_common": 0,
+          "first_attribute": 0,
+          "last_attribute": 0,
+          "lexical": 0
+        }
+      },
+      "validation_level1": {
+        "n": 24,
+        "correct": 22,
+        "accuracy": 0.9166666666666666,
+        "wilson_95": [
+          0.741507847985494,
+          0.9768416721570266
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 0,
+        "references": {
+          "always_unknown": 0,
+          "most_common": 4,
+          "first_attribute": 24,
+          "last_attribute": 24,
+          "lexical": 24
+        }
+      },
+      "validation_level2": {
+        "n": 24,
+        "correct": 20,
+        "accuracy": 0.8333333333333334,
+        "wilson_95": [
+          0.6414652961213058,
+          0.9332143199927109
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 0,
+        "references": {
+          "always_unknown": 0,
+          "most_common": 4,
+          "first_attribute": 24,
+          "last_attribute": 24,
+          "lexical": 24
+        }
+      },
+      "validation_level3": {
+        "n": 32,
+        "correct": 26,
+        "accuracy": 0.8125,
+        "wilson_95": [
+          0.6469050424507756,
+          0.9111057606383721
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 1,
+        "references": {
+          "always_unknown": 0,
+          "most_common": 5,
+          "first_attribute": 12,
+          "last_attribute": 20,
+          "lexical": 32
+        }
+      },
+      "validation_level4": {
+        "n": 20,
+        "correct": 20,
+        "accuracy": 1.0,
+        "wilson_95": [
+          0.8388698745050667,
+          1.0
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 20,
+        "references": {
+          "always_unknown": 20,
+          "most_common": 0,
+          "first_attribute": 0,
+          "last_attribute": 0,
+          "lexical": 0
+        }
+      },
+      "test_id_level1": {
+        "n": 24,
+        "correct": 24,
+        "accuracy": 1.0,
+        "wilson_95": [
+          0.8620194241710247,
+          1.0
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 0,
+        "references": {
+          "always_unknown": 0,
+          "most_common": 6,
+          "first_attribute": 24,
+          "last_attribute": 24,
+          "lexical": 24
+        }
+      },
+      "test_id_level2": {
+        "n": 24,
+        "correct": 22,
+        "accuracy": 0.9166666666666666,
+        "wilson_95": [
+          0.741507847985494,
+          0.9768416721570266
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 0,
+        "references": {
+          "always_unknown": 0,
+          "most_common": 5,
+          "first_attribute": 24,
+          "last_attribute": 24,
+          "lexical": 24
+        }
+      },
+      "test_id_level3": {
+        "n": 32,
+        "correct": 22,
+        "accuracy": 0.6875,
+        "wilson_95": [
+          0.514330003019676,
+          0.8204764788338126
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 0,
+        "references": {
+          "always_unknown": 0,
+          "most_common": 8,
+          "first_attribute": 10,
+          "last_attribute": 22,
+          "lexical": 32
+        }
+      },
+      "test_id_level4": {
+        "n": 20,
+        "correct": 20,
+        "accuracy": 1.0,
+        "wilson_95": [
+          0.8388698745050667,
+          1.0
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 20,
+        "references": {
+          "always_unknown": 20,
+          "most_common": 0,
+          "first_attribute": 0,
+          "last_attribute": 0,
+          "lexical": 0
+        }
+      },
+      "test_combos_level1": {
+        "n": 24,
+        "correct": 21,
+        "accuracy": 0.875,
+        "wilson_95": [
+          0.6899571185214243,
+          0.9565574496068442
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 0,
+        "references": {
+          "always_unknown": 0,
+          "most_common": 3,
+          "first_attribute": 24,
+          "last_attribute": 24,
+          "lexical": 24
+        }
+      },
+      "test_combos_level2": {
+        "n": 24,
+        "correct": 18,
+        "accuracy": 0.75,
+        "wilson_95": [
+          0.5510017468789357,
+          0.8800079652065766
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 0,
+        "references": {
+          "always_unknown": 0,
+          "most_common": 3,
+          "first_attribute": 24,
+          "last_attribute": 24,
+          "lexical": 24
+        }
+      },
+      "test_combos_level3": {
+        "n": 32,
+        "correct": 18,
+        "accuracy": 0.5625,
+        "wilson_95": [
+          0.3932530203122613,
+          0.7183491403055682
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 0,
+        "references": {
+          "always_unknown": 0,
+          "most_common": 4,
+          "first_attribute": 16,
+          "last_attribute": 16,
+          "lexical": 32
+        }
+      },
+      "test_combos_level4": {
+        "n": 20,
+        "correct": 20,
+        "accuracy": 1.0,
+        "wilson_95": [
+          0.8388698745050667,
+          1.0
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 20,
+        "references": {
+          "always_unknown": 20,
+          "most_common": 0,
+          "first_attribute": 0,
+          "last_attribute": 0,
+          "lexical": 0
+        }
+      },
+      "test_names_level1": {
+        "n": 24,
+        "correct": 21,
+        "accuracy": 0.875,
+        "wilson_95": [
+          0.6899571185214243,
+          0.9565574496068442
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 0,
+        "references": {
+          "always_unknown": 0,
+          "most_common": 5,
+          "first_attribute": 24,
+          "last_attribute": 24,
+          "lexical": 24
+        }
+      },
+      "test_names_level2": {
+        "n": 24,
+        "correct": 19,
+        "accuracy": 0.7916666666666666,
+        "wilson_95": [
+          0.5952915551476452,
+          0.9075531089521192
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 0,
+        "references": {
+          "always_unknown": 0,
+          "most_common": 4,
+          "first_attribute": 24,
+          "last_attribute": 24,
+          "lexical": 24
+        }
+      },
+      "test_names_level3": {
+        "n": 32,
+        "correct": 24,
+        "accuracy": 0.75,
+        "wilson_95": [
+          0.5789310822975338,
+          0.8674775601737845
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 0,
+        "references": {
+          "always_unknown": 0,
+          "most_common": 5,
+          "first_attribute": 10,
+          "last_attribute": 22,
+          "lexical": 32
+        }
+      },
+      "test_names_level4": {
+        "n": 20,
+        "correct": 20,
+        "accuracy": 1.0,
+        "wilson_95": [
+          0.8388698745050667,
+          1.0
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 20,
+        "references": {
+          "always_unknown": 20,
+          "most_common": 0,
+          "first_attribute": 0,
+          "last_attribute": 0,
+          "lexical": 0
+        }
+      },
+      "test_templates_level1": {
+        "n": 24,
+        "correct": 19,
+        "accuracy": 0.7916666666666666,
+        "wilson_95": [
+          0.5952915551476452,
+          0.9075531089521192
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 0,
+        "references": {
+          "always_unknown": 0,
+          "most_common": 4,
+          "first_attribute": 24,
+          "last_attribute": 24,
+          "lexical": 24
+        }
+      },
+      "test_templates_level2": {
+        "n": 24,
+        "correct": 17,
+        "accuracy": 0.7083333333333334,
+        "wilson_95": [
+          0.508319363412903,
+          0.8508553966583573
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 0,
+        "references": {
+          "always_unknown": 0,
+          "most_common": 4,
+          "first_attribute": 24,
+          "last_attribute": 24,
+          "lexical": 24
+        }
+      },
+      "test_templates_level3": {
+        "n": 32,
+        "correct": 25,
+        "accuracy": 0.78125,
+        "wilson_95": [
+          0.6124466920955516,
+          0.8897630306846815
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 0,
+        "references": {
+          "always_unknown": 0,
+          "most_common": 7,
+          "first_attribute": 0,
+          "last_attribute": 32,
+          "lexical": 32
+        }
+      },
+      "test_templates_level4": {
+        "n": 20,
+        "correct": 20,
+        "accuracy": 1.0,
+        "wilson_95": [
+          0.8388698745050667,
+          1.0
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 20,
+        "references": {
+          "always_unknown": 20,
+          "most_common": 0,
+          "first_attribute": 0,
+          "last_attribute": 0,
+          "lexical": 0
+        }
+      },
+      "test_distractor_level3": {
+        "n": 80,
+        "correct": 41,
+        "accuracy": 0.5125,
+        "wilson_95": [
+          0.4049314460370689,
+          0.6189230605563166
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 0,
+        "references": {
+          "always_unknown": 0,
+          "most_common": 16,
+          "first_attribute": 32,
+          "last_attribute": 48,
+          "lexical": 80
+        }
+      },
+      "test_distractor_level4": {
+        "n": 20,
+        "correct": 20,
+        "accuracy": 1.0,
+        "wilson_95": [
+          0.8388698745050667,
+          1.0
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 20,
+        "references": {
+          "always_unknown": 20,
+          "most_common": 0,
+          "first_attribute": 0,
+          "last_attribute": 0,
+          "lexical": 0
+        }
+      },
+      "validation_pairs": {
+        "n": 40,
+        "both_correct": 29,
+        "paired_accuracy": 0.725,
+        "changed_answer": 38,
+        "changed_fraction": 0.95
+      },
+      "test_id_pairs": {
+        "n": 40,
+        "both_correct": 30,
+        "paired_accuracy": 0.75,
+        "changed_answer": 38,
+        "changed_fraction": 0.95
+      },
+      "test_combos_pairs": {
+        "n": 40,
+        "both_correct": 20,
+        "paired_accuracy": 0.5,
+        "changed_answer": 38,
+        "changed_fraction": 0.95
+      },
+      "test_names_pairs": {
+        "n": 40,
+        "both_correct": 29,
+        "paired_accuracy": 0.725,
+        "changed_answer": 37,
+        "changed_fraction": 0.925
+      },
+      "test_templates_pairs": {
+        "n": 40,
+        "both_correct": 24,
+        "paired_accuracy": 0.6,
+        "changed_answer": 32,
+        "changed_fraction": 0.8
+      },
+      "test_distractor_pairs": {
+        "n": 40,
+        "both_correct": 15,
+        "paired_accuracy": 0.375,
+        "changed_answer": 26,
+        "changed_fraction": 0.65
+      }
+    },
+    "prose": {
+      "en": {
+        "loss": 9.022364139556885,
+        "perplexity": 8286.344016336488,
+        "tokens": 8192
+      },
+      "id": {
+        "loss": 9.094645977020264,
+        "perplexity": 8907.473986042964,
+        "tokens": 8192
+      }
+    }
+  },
+  "arm_b": {
+    "training": {
+      "status": "complete",
+      "checkpoint": "C:\\Users\\Administrator\\Documents\\Codex\\2026-10-11\\project-build-my-own-ultra-efficient\\outputs\\ultra-efficient-llm-lab\\experiments\\evolution\\experiments\\v06-grounded-20261013-a\\arm_b_task_prose\\step_000240.pt",
+      "checkpoint_sha256": "fb32f22c1bda42788276e75b80f1e25dcd03982abe4f99d5a71e89ee62aefa94",
+      "checkpoint_bytes": 63944707,
+      "steps": 240,
+      "duration_seconds": 53.80982390000008,
+      "processed_tokens": 185899,
+      "task_tokens": 139517,
+      "prose_tokens": 46382,
+      "supervised_answer_tokens": 9218,
+      "tokens_per_second": 3454.740910237391,
+      "peak_rss_bytes": 771284992,
+      "plan_sha256": "450dd63b75b2a570938829b51e335eed4332f68d613f65e336e2f6256c031eb8",
+      "dataset_sha256": "926eb0f4297427d80cf155af1f13419578d231e025a2266ae0861e287bd0d249",
+      "settings": {
+        "arm": "task_prose",
+        "steps": 240,
+        "batch_size": 16,
+        "lr": 0.0003,
+        "seed": 606,
+        "threads": 8,
+        "max_seconds": 600.0,
+        "prose_fraction_target": 0.25,
+        "prose_loss_weight": 0.25,
+        "sampling_plan_sha256": "450dd63b75b2a570938829b51e335eed4332f68d613f65e336e2f6256c031eb8",
+        "optimizer_reset": true,
+        "source_sha256": "52e044a21bb89236c2e4e6d75549b5beb65b0669e06be4a01b87a25d8c6f2bd5"
+      },
+      "curve": [
+        {
+          "step": 1,
+          "train_answer_loss": 8.058738708496094,
+          "validation_answer_loss": 7.8219851333404256,
+          "processed_tokens": 803,
+          "task_tokens": 599,
+          "prose_tokens": 204,
+          "supervised_answer_tokens": 37,
+          "elapsed_seconds": 0.5373901000000387,
+          "peak_rss_bytes": 700768256
+        },
+        {
+          "step": 5,
+          "train_answer_loss": 6.7752509117126465,
+          "validation_answer_loss": 6.592103521400523,
+          "processed_tokens": 3942,
+          "task_tokens": 2947,
+          "prose_tokens": 995,
+          "supervised_answer_tokens": 193,
+          "elapsed_seconds": 1.7222986000001583,
+          "peak_rss_bytes": 752525312
+        },
+        {
+          "step": 40,
+          "train_answer_loss": 2.4893412590026855,
+          "validation_answer_loss": 2.4623880921123185,
+          "processed_tokens": 31243,
+          "task_tokens": 23437,
+          "prose_tokens": 7806,
+          "supervised_answer_tokens": 1520,
+          "elapsed_seconds": 9.989757300000065,
+          "peak_rss_bytes": 762388480
+        },
+        {
+          "step": 80,
+          "train_answer_loss": 1.002188801765442,
+          "validation_answer_loss": 1.1133979458675207,
+          "processed_tokens": 62416,
+          "task_tokens": 46877,
+          "prose_tokens": 15539,
+          "supervised_answer_tokens": 3053,
+          "elapsed_seconds": 19.363475000000108,
+          "peak_rss_bytes": 762388480
+        },
+        {
+          "step": 120,
+          "train_answer_loss": 0.6880146861076355,
+          "validation_answer_loss": 0.6351400831035364,
+          "processed_tokens": 93434,
+          "task_tokens": 70170,
+          "prose_tokens": 23264,
+          "supervised_answer_tokens": 4582,
+          "elapsed_seconds": 28.294589700000188,
+          "peak_rss_bytes": 771284992
+        },
+        {
+          "step": 160,
+          "train_answer_loss": 0.5379670858383179,
+          "validation_answer_loss": 0.5243537350792751,
+          "processed_tokens": 124304,
+          "task_tokens": 93301,
+          "prose_tokens": 31003,
+          "supervised_answer_tokens": 6123,
+          "elapsed_seconds": 36.707652800000005,
+          "peak_rss_bytes": 771284992
+        },
+        {
+          "step": 200,
+          "train_answer_loss": 0.30846619606018066,
+          "validation_answer_loss": 0.39399314455896894,
+          "processed_tokens": 155125,
+          "task_tokens": 116443,
+          "prose_tokens": 38682,
+          "supervised_answer_tokens": 7666,
+          "elapsed_seconds": 45.05980260000001,
+          "peak_rss_bytes": 771284992
+        },
+        {
+          "step": 240,
+          "train_answer_loss": 0.2694244980812073,
+          "validation_answer_loss": 0.326035989593494,
+          "processed_tokens": 185899,
+          "task_tokens": 139517,
+          "prose_tokens": 46382,
+          "supervised_answer_tokens": 9218,
+          "elapsed_seconds": 53.74201140000014,
+          "peak_rss_bytes": 771284992
+        }
+      ]
+    },
+    "summary": {
+      "all": {
+        "n": 600,
+        "correct": 412,
+        "accuracy": 0.6866666666666666,
+        "wilson_95": [
+          0.6484626823899043,
+          0.7224955291675638
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 120,
+        "references": {
+          "always_unknown": 120,
+          "most_common": 87,
+          "first_attribute": 320,
+          "last_attribute": 400,
+          "lexical": 480
+        }
+      },
+      "validation": {
+        "n": 100,
+        "correct": 78,
+        "accuracy": 0.78,
+        "wilson_95": [
+          0.6892946528499969,
+          0.849988254963442
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 20,
+        "references": {
+          "always_unknown": 20,
+          "most_common": 13,
+          "first_attribute": 60,
+          "last_attribute": 68,
+          "lexical": 80
+        }
+      },
+      "test_id": {
+        "n": 100,
+        "correct": 75,
+        "accuracy": 0.75,
+        "wilson_95": [
+          0.6569535362992417,
+          0.8245490599627573
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 20,
+        "references": {
+          "always_unknown": 20,
+          "most_common": 19,
+          "first_attribute": 58,
+          "last_attribute": 70,
+          "lexical": 80
+        }
+      },
+      "test_combos": {
+        "n": 100,
+        "correct": 67,
+        "accuracy": 0.67,
+        "wilson_95": [
+          0.5730516033971139,
+          0.7543701620610456
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 20,
+        "references": {
+          "always_unknown": 20,
+          "most_common": 10,
+          "first_attribute": 64,
+          "last_attribute": 64,
+          "lexical": 80
+        }
+      },
+      "test_names": {
+        "n": 100,
+        "correct": 79,
+        "accuracy": 0.79,
+        "wilson_95": [
+          0.7001985069803768,
+          0.8583445046835422
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 20,
+        "references": {
+          "always_unknown": 20,
+          "most_common": 14,
+          "first_attribute": 58,
+          "last_attribute": 70,
+          "lexical": 80
+        }
+      },
+      "test_templates": {
+        "n": 100,
+        "correct": 60,
+        "accuracy": 0.6,
+        "wilson_95": [
+          0.5020007846184025,
+          0.6906002538863971
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 20,
+        "references": {
+          "always_unknown": 20,
+          "most_common": 15,
+          "first_attribute": 48,
+          "last_attribute": 80,
+          "lexical": 80
+        }
+      },
+      "test_distractor": {
+        "n": 100,
+        "correct": 53,
+        "accuracy": 0.53,
+        "wilson_95": [
+          0.4328868313724773,
+          0.6248934801789626
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 20,
+        "references": {
+          "always_unknown": 20,
+          "most_common": 16,
+          "first_attribute": 32,
+          "last_attribute": 48,
+          "lexical": 80
+        }
+      },
+      "validation_en": {
+        "n": 50,
+        "correct": 45,
+        "accuracy": 0.9,
+        "wilson_95": [
+          0.7863950966521162,
+          0.956524876008429
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 10,
+        "references": {
+          "always_unknown": 10,
+          "most_common": 7,
+          "first_attribute": 32,
+          "last_attribute": 32,
+          "lexical": 40
+        }
+      },
+      "validation_id": {
+        "n": 50,
+        "correct": 33,
+        "accuracy": 0.66,
+        "wilson_95": [
+          0.5215356854148285,
+          0.7756323036493895
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 10,
+        "references": {
+          "always_unknown": 10,
+          "most_common": 6,
+          "first_attribute": 28,
+          "last_attribute": 36,
+          "lexical": 40
+        }
+      },
+      "test_id_en": {
+        "n": 50,
+        "correct": 37,
+        "accuracy": 0.74,
+        "wilson_95": [
+          0.6044657801100008,
+          0.8412862034863262
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 10,
+        "references": {
+          "always_unknown": 10,
+          "most_common": 11,
+          "first_attribute": 30,
+          "last_attribute": 34,
+          "lexical": 40
+        }
+      },
+      "test_id_id": {
+        "n": 50,
+        "correct": 38,
+        "accuracy": 0.76,
+        "wilson_95": [
+          0.6258705062480763,
+          0.8570274759812779
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 10,
+        "references": {
+          "always_unknown": 10,
+          "most_common": 8,
+          "first_attribute": 28,
+          "last_attribute": 36,
+          "lexical": 40
+        }
+      },
+      "test_combos_en": {
+        "n": 50,
+        "correct": 37,
+        "accuracy": 0.74,
+        "wilson_95": [
+          0.6044657801100008,
+          0.8412862034863262
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 10,
+        "references": {
+          "always_unknown": 10,
+          "most_common": 6,
+          "first_attribute": 34,
+          "last_attribute": 30,
+          "lexical": 40
+        }
+      },
+      "test_combos_id": {
+        "n": 50,
+        "correct": 30,
+        "accuracy": 0.6,
+        "wilson_95": [
+          0.4618118910275937,
+          0.7239181021375425
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 10,
+        "references": {
+          "always_unknown": 10,
+          "most_common": 4,
+          "first_attribute": 30,
+          "last_attribute": 34,
+          "lexical": 40
+        }
+      },
+      "test_names_en": {
+        "n": 50,
+        "correct": 46,
+        "accuracy": 0.92,
+        "wilson_95": [
+          0.8116149745493629,
+          0.9684509967442093
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 10,
+        "references": {
+          "always_unknown": 10,
+          "most_common": 6,
+          "first_attribute": 30,
+          "last_attribute": 34,
+          "lexical": 40
+        }
+      },
+      "test_names_id": {
+        "n": 50,
+        "correct": 33,
+        "accuracy": 0.66,
+        "wilson_95": [
+          0.5215356854148285,
+          0.7756323036493895
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 10,
+        "references": {
+          "always_unknown": 10,
+          "most_common": 8,
+          "first_attribute": 28,
+          "last_attribute": 36,
+          "lexical": 40
+        }
+      },
+      "test_templates_en": {
+        "n": 50,
+        "correct": 32,
+        "accuracy": 0.64,
+        "wilson_95": [
+          0.5014076201030195,
+          0.7586143703281711
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 10,
+        "references": {
+          "always_unknown": 10,
+          "most_common": 7,
+          "first_attribute": 24,
+          "last_attribute": 40,
+          "lexical": 40
+        }
+      },
+      "test_templates_id": {
+        "n": 50,
+        "correct": 28,
+        "accuracy": 0.56,
+        "wilson_95": [
+          0.4230578680014353,
+          0.6883801278976466
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 10,
+        "references": {
+          "always_unknown": 10,
+          "most_common": 8,
+          "first_attribute": 24,
+          "last_attribute": 40,
+          "lexical": 40
+        }
+      },
+      "test_distractor_en": {
+        "n": 50,
+        "correct": 27,
+        "accuracy": 0.54,
+        "wilson_95": [
+          0.40398634328388083,
+          0.6703056539821737
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 10,
+        "references": {
+          "always_unknown": 10,
+          "most_common": 8,
+          "first_attribute": 12,
+          "last_attribute": 28,
+          "lexical": 40
+        }
+      },
+      "test_distractor_id": {
+        "n": 50,
+        "correct": 26,
+        "accuracy": 0.52,
+        "wilson_95": [
+          0.3851151225880844,
+          0.6520308760449429
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 10,
+        "references": {
+          "always_unknown": 10,
+          "most_common": 8,
+          "first_attribute": 20,
+          "last_attribute": 20,
+          "lexical": 40
+        }
+      },
+      "validation_answerable": {
+        "n": 80,
+        "correct": 58,
+        "accuracy": 0.725,
+        "wilson_95": [
+          0.618557347158301,
+          0.8108237715226401
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 0,
+        "references": {
+          "always_unknown": 0,
+          "most_common": 13,
+          "first_attribute": 60,
+          "last_attribute": 68,
+          "lexical": 80
+        }
+      },
+      "validation_missing": {
+        "n": 20,
+        "correct": 20,
+        "accuracy": 1.0,
+        "wilson_95": [
+          0.8388698745050667,
+          1.0
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 20,
+        "references": {
+          "always_unknown": 20,
+          "most_common": 0,
+          "first_attribute": 0,
+          "last_attribute": 0,
+          "lexical": 0
+        }
+      },
+      "test_id_answerable": {
+        "n": 80,
+        "correct": 55,
+        "accuracy": 0.6875,
+        "wilson_95": [
+          0.5793201821792608,
+          0.7784974167215235
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 0,
+        "references": {
+          "always_unknown": 0,
+          "most_common": 19,
+          "first_attribute": 58,
+          "last_attribute": 70,
+          "lexical": 80
+        }
+      },
+      "test_id_missing": {
+        "n": 20,
+        "correct": 20,
+        "accuracy": 1.0,
+        "wilson_95": [
+          0.8388698745050667,
+          1.0
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 20,
+        "references": {
+          "always_unknown": 20,
+          "most_common": 0,
+          "first_attribute": 0,
+          "last_attribute": 0,
+          "lexical": 0
+        }
+      },
+      "test_combos_answerable": {
+        "n": 80,
+        "correct": 47,
+        "accuracy": 0.5875,
+        "wilson_95": [
+          0.4780384112688303,
+          0.6889431348848691
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 0,
+        "references": {
+          "always_unknown": 0,
+          "most_common": 10,
+          "first_attribute": 64,
+          "last_attribute": 64,
+          "lexical": 80
+        }
+      },
+      "test_combos_missing": {
+        "n": 20,
+        "correct": 20,
+        "accuracy": 1.0,
+        "wilson_95": [
+          0.8388698745050667,
+          1.0
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 20,
+        "references": {
+          "always_unknown": 20,
+          "most_common": 0,
+          "first_attribute": 0,
+          "last_attribute": 0,
+          "lexical": 0
+        }
+      },
+      "test_names_answerable": {
+        "n": 80,
+        "correct": 59,
+        "accuracy": 0.7375,
+        "wilson_95": [
+          0.6318083375343555,
+          0.8214272877399715
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 0,
+        "references": {
+          "always_unknown": 0,
+          "most_common": 14,
+          "first_attribute": 58,
+          "last_attribute": 70,
+          "lexical": 80
+        }
+      },
+      "test_names_missing": {
+        "n": 20,
+        "correct": 20,
+        "accuracy": 1.0,
+        "wilson_95": [
+          0.8388698745050667,
+          1.0
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 20,
+        "references": {
+          "always_unknown": 20,
+          "most_common": 0,
+          "first_attribute": 0,
+          "last_attribute": 0,
+          "lexical": 0
+        }
+      },
+      "test_templates_answerable": {
+        "n": 80,
+        "correct": 40,
+        "accuracy": 0.5,
+        "wilson_95": [
+          0.392972274311075,
+          0.607027725688925
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 0,
+        "references": {
+          "always_unknown": 0,
+          "most_common": 15,
+          "first_attribute": 48,
+          "last_attribute": 80,
+          "lexical": 80
+        }
+      },
+      "test_templates_missing": {
+        "n": 20,
+        "correct": 20,
+        "accuracy": 1.0,
+        "wilson_95": [
+          0.8388698745050667,
+          1.0
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 20,
+        "references": {
+          "always_unknown": 20,
+          "most_common": 0,
+          "first_attribute": 0,
+          "last_attribute": 0,
+          "lexical": 0
+        }
+      },
+      "test_distractor_answerable": {
+        "n": 80,
+        "correct": 33,
+        "accuracy": 0.4125,
+        "wilson_95": [
+          0.31105686511513087,
+          0.5219615887311697
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 0,
+        "references": {
+          "always_unknown": 0,
+          "most_common": 16,
+          "first_attribute": 32,
+          "last_attribute": 48,
+          "lexical": 80
+        }
+      },
+      "test_distractor_missing": {
+        "n": 20,
+        "correct": 20,
+        "accuracy": 1.0,
+        "wilson_95": [
+          0.8388698745050667,
+          1.0
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 20,
+        "references": {
+          "always_unknown": 20,
+          "most_common": 0,
+          "first_attribute": 0,
+          "last_attribute": 0,
+          "lexical": 0
+        }
+      },
+      "validation_level1": {
+        "n": 24,
+        "correct": 18,
+        "accuracy": 0.75,
+        "wilson_95": [
+          0.5510017468789357,
+          0.8800079652065766
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 0,
+        "references": {
+          "always_unknown": 0,
+          "most_common": 4,
+          "first_attribute": 24,
+          "last_attribute": 24,
+          "lexical": 24
+        }
+      },
+      "validation_level2": {
+        "n": 24,
+        "correct": 17,
+        "accuracy": 0.7083333333333334,
+        "wilson_95": [
+          0.508319363412903,
+          0.8508553966583573
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 0,
+        "references": {
+          "always_unknown": 0,
+          "most_common": 4,
+          "first_attribute": 24,
+          "last_attribute": 24,
+          "lexical": 24
+        }
+      },
+      "validation_level3": {
+        "n": 32,
+        "correct": 23,
+        "accuracy": 0.71875,
+        "wilson_95": [
+          0.546251630618882,
+          0.8443559315435214
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 0,
+        "references": {
+          "always_unknown": 0,
+          "most_common": 5,
+          "first_attribute": 12,
+          "last_attribute": 20,
+          "lexical": 32
+        }
+      },
+      "validation_level4": {
+        "n": 20,
+        "correct": 20,
+        "accuracy": 1.0,
+        "wilson_95": [
+          0.8388698745050667,
+          1.0
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 20,
+        "references": {
+          "always_unknown": 20,
+          "most_common": 0,
+          "first_attribute": 0,
+          "last_attribute": 0,
+          "lexical": 0
+        }
+      },
+      "test_id_level1": {
+        "n": 24,
+        "correct": 19,
+        "accuracy": 0.7916666666666666,
+        "wilson_95": [
+          0.5952915551476452,
+          0.9075531089521192
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 0,
+        "references": {
+          "always_unknown": 0,
+          "most_common": 6,
+          "first_attribute": 24,
+          "last_attribute": 24,
+          "lexical": 24
+        }
+      },
+      "test_id_level2": {
+        "n": 24,
+        "correct": 16,
+        "accuracy": 0.6666666666666666,
+        "wilson_95": [
+          0.4670595949408046,
+          0.8202802131162036
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 0,
+        "references": {
+          "always_unknown": 0,
+          "most_common": 5,
+          "first_attribute": 24,
+          "last_attribute": 24,
+          "lexical": 24
+        }
+      },
+      "test_id_level3": {
+        "n": 32,
+        "correct": 20,
+        "accuracy": 0.625,
+        "wilson_95": [
+          0.45254100589525126,
+          0.7706633153404079
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 0,
+        "references": {
+          "always_unknown": 0,
+          "most_common": 8,
+          "first_attribute": 10,
+          "last_attribute": 22,
+          "lexical": 32
+        }
+      },
+      "test_id_level4": {
+        "n": 20,
+        "correct": 20,
+        "accuracy": 1.0,
+        "wilson_95": [
+          0.8388698745050667,
+          1.0
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 20,
+        "references": {
+          "always_unknown": 20,
+          "most_common": 0,
+          "first_attribute": 0,
+          "last_attribute": 0,
+          "lexical": 0
+        }
+      },
+      "test_combos_level1": {
+        "n": 24,
+        "correct": 18,
+        "accuracy": 0.75,
+        "wilson_95": [
+          0.5510017468789357,
+          0.8800079652065766
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 0,
+        "references": {
+          "always_unknown": 0,
+          "most_common": 3,
+          "first_attribute": 24,
+          "last_attribute": 24,
+          "lexical": 24
+        }
+      },
+      "test_combos_level2": {
+        "n": 24,
+        "correct": 12,
+        "accuracy": 0.5,
+        "wilson_95": [
+          0.31427131627763083,
+          0.6857286837223692
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 0,
+        "references": {
+          "always_unknown": 0,
+          "most_common": 3,
+          "first_attribute": 24,
+          "last_attribute": 24,
+          "lexical": 24
+        }
+      },
+      "test_combos_level3": {
+        "n": 32,
+        "correct": 17,
+        "accuracy": 0.53125,
+        "wilson_95": [
+          0.3644923793257382,
+          0.6913087009831766
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 0,
+        "references": {
+          "always_unknown": 0,
+          "most_common": 4,
+          "first_attribute": 16,
+          "last_attribute": 16,
+          "lexical": 32
+        }
+      },
+      "test_combos_level4": {
+        "n": 20,
+        "correct": 20,
+        "accuracy": 1.0,
+        "wilson_95": [
+          0.8388698745050667,
+          1.0
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 20,
+        "references": {
+          "always_unknown": 20,
+          "most_common": 0,
+          "first_attribute": 0,
+          "last_attribute": 0,
+          "lexical": 0
+        }
+      },
+      "test_names_level1": {
+        "n": 24,
+        "correct": 22,
+        "accuracy": 0.9166666666666666,
+        "wilson_95": [
+          0.741507847985494,
+          0.9768416721570266
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 0,
+        "references": {
+          "always_unknown": 0,
+          "most_common": 5,
+          "first_attribute": 24,
+          "last_attribute": 24,
+          "lexical": 24
+        }
+      },
+      "test_names_level2": {
+        "n": 24,
+        "correct": 15,
+        "accuracy": 0.625,
+        "wilson_95": [
+          0.42709619037907065,
+          0.7884086656636855
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 0,
+        "references": {
+          "always_unknown": 0,
+          "most_common": 4,
+          "first_attribute": 24,
+          "last_attribute": 24,
+          "lexical": 24
+        }
+      },
+      "test_names_level3": {
+        "n": 32,
+        "correct": 22,
+        "accuracy": 0.6875,
+        "wilson_95": [
+          0.514330003019676,
+          0.8204764788338126
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 0,
+        "references": {
+          "always_unknown": 0,
+          "most_common": 5,
+          "first_attribute": 10,
+          "last_attribute": 22,
+          "lexical": 32
+        }
+      },
+      "test_names_level4": {
+        "n": 20,
+        "correct": 20,
+        "accuracy": 1.0,
+        "wilson_95": [
+          0.8388698745050667,
+          1.0
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 20,
+        "references": {
+          "always_unknown": 20,
+          "most_common": 0,
+          "first_attribute": 0,
+          "last_attribute": 0,
+          "lexical": 0
+        }
+      },
+      "test_templates_level1": {
+        "n": 24,
+        "correct": 8,
+        "accuracy": 0.3333333333333333,
+        "wilson_95": [
+          0.17971978688379642,
+          0.5329404050591954
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 0,
+        "references": {
+          "always_unknown": 0,
+          "most_common": 4,
+          "first_attribute": 24,
+          "last_attribute": 24,
+          "lexical": 24
+        }
+      },
+      "test_templates_level2": {
+        "n": 24,
+        "correct": 12,
+        "accuracy": 0.5,
+        "wilson_95": [
+          0.31427131627763083,
+          0.6857286837223692
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 0,
+        "references": {
+          "always_unknown": 0,
+          "most_common": 4,
+          "first_attribute": 24,
+          "last_attribute": 24,
+          "lexical": 24
+        }
+      },
+      "test_templates_level3": {
+        "n": 32,
+        "correct": 20,
+        "accuracy": 0.625,
+        "wilson_95": [
+          0.45254100589525126,
+          0.7706633153404079
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 0,
+        "references": {
+          "always_unknown": 0,
+          "most_common": 7,
+          "first_attribute": 0,
+          "last_attribute": 32,
+          "lexical": 32
+        }
+      },
+      "test_templates_level4": {
+        "n": 20,
+        "correct": 20,
+        "accuracy": 1.0,
+        "wilson_95": [
+          0.8388698745050667,
+          1.0
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 20,
+        "references": {
+          "always_unknown": 20,
+          "most_common": 0,
+          "first_attribute": 0,
+          "last_attribute": 0,
+          "lexical": 0
+        }
+      },
+      "test_distractor_level3": {
+        "n": 80,
+        "correct": 33,
+        "accuracy": 0.4125,
+        "wilson_95": [
+          0.31105686511513087,
+          0.5219615887311697
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 0,
+        "references": {
+          "always_unknown": 0,
+          "most_common": 16,
+          "first_attribute": 32,
+          "last_attribute": 48,
+          "lexical": 80
+        }
+      },
+      "test_distractor_level4": {
+        "n": 20,
+        "correct": 20,
+        "accuracy": 1.0,
+        "wilson_95": [
+          0.8388698745050667,
+          1.0
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 20,
+        "references": {
+          "always_unknown": 20,
+          "most_common": 0,
+          "first_attribute": 0,
+          "last_attribute": 0,
+          "lexical": 0
+        }
+      },
+      "validation_pairs": {
+        "n": 40,
+        "both_correct": 20,
+        "paired_accuracy": 0.5,
+        "changed_answer": 33,
+        "changed_fraction": 0.825
+      },
+      "test_id_pairs": {
+        "n": 40,
+        "both_correct": 17,
+        "paired_accuracy": 0.425,
+        "changed_answer": 33,
+        "changed_fraction": 0.825
+      },
+      "test_combos_pairs": {
+        "n": 40,
+        "both_correct": 13,
+        "paired_accuracy": 0.325,
+        "changed_answer": 33,
+        "changed_fraction": 0.825
+      },
+      "test_names_pairs": {
+        "n": 40,
+        "both_correct": 22,
+        "paired_accuracy": 0.55,
+        "changed_answer": 32,
+        "changed_fraction": 0.8
+      },
+      "test_templates_pairs": {
+        "n": 40,
+        "both_correct": 6,
+        "paired_accuracy": 0.15,
+        "changed_answer": 23,
+        "changed_fraction": 0.575
+      },
+      "test_distractor_pairs": {
+        "n": 40,
+        "both_correct": 10,
+        "paired_accuracy": 0.25,
+        "changed_answer": 25,
+        "changed_fraction": 0.625
+      }
+    },
+    "prose": {
+      "en": {
+        "loss": 6.511087656021118,
+        "perplexity": 672.5575311672995,
+        "tokens": 8192
+      },
+      "id": {
+        "loss": 6.850807428359985,
+        "perplexity": 944.6433306440214,
+        "tokens": 8192
+      }
+    }
+  },
+  "confirmation": {
+    "summary": {
+      "all": {
+        "n": 100,
+        "correct": 84,
+        "accuracy": 0.84,
+        "wilson_95": [
+          0.7557955544110557,
+          0.8990479765052628
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 21,
+        "references": {
+          "always_unknown": 20,
+          "most_common": 15,
+          "first_attribute": 56,
+          "last_attribute": 72,
+          "lexical": 80
+        }
+      },
+      "confirmation": {
+        "n": 100,
+        "correct": 84,
+        "accuracy": 0.84,
+        "wilson_95": [
+          0.7557955544110557,
+          0.8990479765052628
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 21,
+        "references": {
+          "always_unknown": 20,
+          "most_common": 15,
+          "first_attribute": 56,
+          "last_attribute": 72,
+          "lexical": 80
+        }
+      },
+      "confirmation_en": {
+        "n": 50,
+        "correct": 46,
+        "accuracy": 0.92,
+        "wilson_95": [
+          0.8116149745493629,
+          0.9684509967442093
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 10,
+        "references": {
+          "always_unknown": 10,
+          "most_common": 9,
+          "first_attribute": 30,
+          "last_attribute": 34,
+          "lexical": 40
+        }
+      },
+      "confirmation_id": {
+        "n": 50,
+        "correct": 38,
+        "accuracy": 0.76,
+        "wilson_95": [
+          0.6258705062480763,
+          0.8570274759812779
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 11,
+        "references": {
+          "always_unknown": 10,
+          "most_common": 6,
+          "first_attribute": 26,
+          "last_attribute": 38,
+          "lexical": 40
+        }
+      },
+      "confirmation_answerable": {
+        "n": 80,
+        "correct": 64,
+        "accuracy": 0.8,
+        "wilson_95": [
+          0.6995355220341885,
+          0.8729726362070666
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 1,
+        "references": {
+          "always_unknown": 0,
+          "most_common": 15,
+          "first_attribute": 56,
+          "last_attribute": 72,
+          "lexical": 80
+        }
+      },
+      "confirmation_missing": {
+        "n": 20,
+        "correct": 20,
+        "accuracy": 1.0,
+        "wilson_95": [
+          0.8388698745050667,
+          1.0
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 20,
+        "references": {
+          "always_unknown": 20,
+          "most_common": 0,
+          "first_attribute": 0,
+          "last_attribute": 0,
+          "lexical": 0
+        }
+      },
+      "confirmation_level1": {
+        "n": 24,
+        "correct": 24,
+        "accuracy": 1.0,
+        "wilson_95": [
+          0.8620194241710247,
+          1.0
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 0,
+        "references": {
+          "always_unknown": 0,
+          "most_common": 5,
+          "first_attribute": 24,
+          "last_attribute": 24,
+          "lexical": 24
+        }
+      },
+      "confirmation_level2": {
+        "n": 24,
+        "correct": 22,
+        "accuracy": 0.9166666666666666,
+        "wilson_95": [
+          0.741507847985494,
+          0.9768416721570266
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 0,
+        "references": {
+          "always_unknown": 0,
+          "most_common": 2,
+          "first_attribute": 24,
+          "last_attribute": 24,
+          "lexical": 24
+        }
+      },
+      "confirmation_level3": {
+        "n": 32,
+        "correct": 18,
+        "accuracy": 0.5625,
+        "wilson_95": [
+          0.3932530203122613,
+          0.7183491403055682
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 1,
+        "references": {
+          "always_unknown": 0,
+          "most_common": 8,
+          "first_attribute": 8,
+          "last_attribute": 24,
+          "lexical": 32
+        }
+      },
+      "confirmation_level4": {
+        "n": 20,
+        "correct": 20,
+        "accuracy": 1.0,
+        "wilson_95": [
+          0.8388698745050667,
+          1.0
+        ],
+        "exact": 0,
+        "empty": 0,
+        "invalid": 0,
+        "unknown_predictions": 20,
+        "references": {
+          "always_unknown": 20,
+          "most_common": 0,
+          "first_attribute": 0,
+          "last_attribute": 0,
+          "lexical": 0
+        }
+      },
+      "confirmation_pairs": {
+        "n": 40,
+        "both_correct": 28,
+        "paired_accuracy": 0.7,
+        "changed_answer": 37,
+        "changed_fraction": 0.925
+      }
+    },
+    "prose": {
+      "en": {
+        "loss": 9.022364139556885,
+        "perplexity": 8286.344016336488,
+        "tokens": 8192
+      },
+      "id": {
+        "loss": 9.094645977020264,
+        "perplexity": 8907.473986042964,
+        "tokens": 8192
+      }
+    }
+  },
+  "decision": {
+    "decision": "rejected",
+    "checks": {
+      "validation_accuracy": true,
+      "validation_answerable": true,
+      "validation_pair": true,
+      "above_unknown": true,
+      "above_last_color": true,
+      "not_unknown_prior": true,
+      "confirmation_accuracy": true,
+      "confirmation_pair": true,
+      "validation_improved": true,
+      "english_prose": false,
+      "indonesian_prose": false,
+      "integrity": true,
+      "resource_limit": true,
+      "regressions": true
+    },
+    "thresholds": {
+      "minimum_validation_accuracy": 0.6,
+      "minimum_validation_answerable_accuracy": 0.5,
+      "minimum_validation_paired_accuracy": 0.35,
+      "minimum_confirmation_accuracy": 0.6,
+      "minimum_confirmation_paired_accuracy": 0.35,
+      "minimum_over_always_unknown": 0.25,
+      "minimum_over_last_attribute": 0.05,
+      "maximum_answerable_unknown_fraction": 0.1,
+      "maximum_en_prose_loss_increase": 0.3,
+      "maximum_id_prose_loss_increase": 0.3,
+      "maximum_peak_ram_bytes": 2147483648
+    }
+  },
+  "regressions": {
+    "evolution": {
+      "exit_code": 0,
+      "output": "..............                                                           [100%]\n14 passed in 4.26s\n"
+    },
+    "tinylm": {
+      "exit_code": 0,
+      "output": "...........................                                              [100%]\n27 passed in 6.41s\n"
+    },
+    "desktop": {
+      "exit_code": 0,
+      "output": "----------------------------------------------------------------------\nRan 20 tests in 10.964s\n\nOK\n"
+    }
+  }
+}

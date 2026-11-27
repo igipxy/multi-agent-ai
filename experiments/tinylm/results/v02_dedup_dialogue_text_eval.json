@@ -1,0 +1,19 @@
+{
+  "checkpoint": "C:\\Users\\Administrator\\Documents\\Codex\\2026-10-11\\project-build-my-own-ultra-efficient\\outputs\\ultra-efficient-llm-lab\\experiments\\tinylm\\results\\runs\\v02-books-pilot-20261012\\step_000300.pt",
+  "dialogue_manifest_sha256": "a302e0041b2924fba22c76ccc14d0bcf52323ec7765111f4687656703d7b3cd9",
+  "losses": {
+    "validation": {
+      "cross_entropy": 7.292192140393775,
+      "perplexity": 1468.7869578887673,
+      "accepted": 100,
+      "skipped_context": 0
+    },
+    "test": {
+      "cross_entropy": 7.276669624094236,
+      "perplexity": 1446.163727377555,
+      "accepted": 99,
+      "skipped_context": 1
+    }
+  },
+  "license": "CC BY-NC-SA 4.0; noncommercial and share-alike restrictions apply"
+}

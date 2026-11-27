@@ -1,0 +1,16 @@
+{
+  "name": "50m",
+  "test_prose": {
+    "en": {
+      "cross_entropy": 7.566186904907227,
+      "perplexity": 1931.7602346192948,
+      "tokens": 2048
+    },
+    "id": {
+      "cross_entropy": 7.3850555419921875,
+      "perplexity": 1611.7173104980084,
+      "tokens": 2048
+    }
+  },
+  "context_confirmation_sealed": true
+}

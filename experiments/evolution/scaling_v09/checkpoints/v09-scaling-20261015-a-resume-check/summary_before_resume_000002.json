@@ -1,0 +1,50 @@
+{
+  "name": "5m",
+  "run_id": "v09-scaling-20261015-a-resume-check",
+  "status": "pilot_stop",
+  "steps": 2,
+  "planned_steps": 195,
+  "parameters": 5322240,
+  "processed_tokens": 1024,
+  "unique_training_tokens_exposed": 1024,
+  "english_training_tokens": 512,
+  "indonesian_training_tokens": 512,
+  "training_seconds": 0.23174789999757195,
+  "tokens_per_second": 4418.5945158973545,
+  "peak_rss_bytes": 561213440,
+  "initial_validation": {
+    "en": {
+      "loss": 9.058803796768188,
+      "perplexity": 8593.864494599631,
+      "tokens": 2048
+    },
+    "id": {
+      "loss": 9.063157320022583,
+      "perplexity": 8631.359642299749,
+      "tokens": 2048
+    }
+  },
+  "final_validation": {
+    "en": {
+      "loss": 8.938196182250977,
+      "perplexity": 7617.444174526361,
+      "tokens": 2048
+    },
+    "id": {
+      "loss": 8.949840068817139,
+      "perplexity": 7706.659227416713,
+      "tokens": 2048
+    }
+  },
+  "checkpoint": "C:\\Users\\Administrator\\Documents\\Codex\\2026-10-11\\project-build-my-own-ultra-efficient\\outputs\\ultra-efficient-llm-lab\\experiments\\evolution\\scaling_v09\\checkpoints\\v09-scaling-20261015-a-resume-check\\step_000002.pt",
+  "checkpoint_sha256": "1a93ef8053a98d032d4b18d0e20fc20e6257b7e092c8e94156e86c119993c5ec",
+  "checkpoint_bytes": 63943811,
+  "estimated_flops": 35921068032,
+  "threads": 16,
+  "start_resources": {
+    "rss_bytes": 224206848,
+    "available_system_bytes": 4414492672,
+    "free_disk_bytes": 54191484928
+  },
+  "test_sealed": true
+}

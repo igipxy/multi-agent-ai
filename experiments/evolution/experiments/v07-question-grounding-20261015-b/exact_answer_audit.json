@@ -1,0 +1,101 @@
+{
+  "definition": "Remove only <|endofdoc|>; preserve case, whitespace, punctuation",
+  "results": {
+    "baseline_validation.json": {
+      "validation": {
+        "n": 523,
+        "correct": 0
+      }
+    },
+    "v06_a_validation.json": {
+      "validation": {
+        "n": 523,
+        "correct": 295
+      }
+    },
+    "v06_b_validation.json": {
+      "validation": {
+        "n": 523,
+        "correct": 284
+      }
+    },
+    "arm_a_validation_tests.json": {
+      "test_combinations": {
+        "n": 158,
+        "correct": 94
+      },
+      "test_distractors": {
+        "n": 157,
+        "correct": 86
+      },
+      "test_id": {
+        "n": 156,
+        "correct": 86
+      },
+      "test_names": {
+        "n": 158,
+        "correct": 89
+      },
+      "test_templates": {
+        "n": 156,
+        "correct": 83
+      },
+      "validation": {
+        "n": 523,
+        "correct": 315
+      }
+    },
+    "arm_b_validation_tests.json": {
+      "test_combinations": {
+        "n": 158,
+        "correct": 73
+      },
+      "test_distractors": {
+        "n": 157,
+        "correct": 84
+      },
+      "test_id": {
+        "n": 156,
+        "correct": 77
+      },
+      "test_names": {
+        "n": 158,
+        "correct": 76
+      },
+      "test_templates": {
+        "n": 156,
+        "correct": 70
+      },
+      "validation": {
+        "n": 523,
+        "correct": 288
+      }
+    },
+    "arm_c_validation_tests.json": {
+      "test_combinations": {
+        "n": 158,
+        "correct": 76
+      },
+      "test_distractors": {
+        "n": 157,
+        "correct": 84
+      },
+      "test_id": {
+        "n": 156,
+        "correct": 83
+      },
+      "test_names": {
+        "n": 158,
+        "correct": 75
+      },
+      "test_templates": {
+        "n": 156,
+        "correct": 77
+      },
+      "validation": {
+        "n": 523,
+        "correct": 282
+      }
+    }
+  }
+}

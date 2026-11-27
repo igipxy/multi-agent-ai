@@ -1,0 +1,15 @@
+{
+  "arm": "task_only",
+  "steps": 5,
+  "batch_size": 16,
+  "lr": 0.0003,
+  "seed": 707,
+  "threads": 8,
+  "max_seconds": 120,
+  "prose_fraction_target": 0.0,
+  "prose_examples_per_step": 0,
+  "prose_loss_weight": 0.25,
+  "sampling_plan_sha256": "25c8a36d2b3fc749867b0fec713273520b4cd8a0640417a8b8e31d7d833c4c6a",
+  "optimizer_reset": true,
+  "source_sha256": "52e044a21bb89236c2e4e6d75549b5beb65b0669e06be4a01b87a25d8c6f2bd5"
+}

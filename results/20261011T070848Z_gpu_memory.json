@@ -1,0 +1,91 @@
+{
+  "process_id": 13884,
+  "sample_count": 16,
+  "windows_gpu_dedicated_peak_sample_bytes": 182841344,
+  "limitation": "WDDM process counters are sampled and may miss brief peaks; dedicated usage on an iGPU is still system RAM. This is separate from timing tests.",
+  "timestamp_utc": "2026-10-11T07:09:13.5759692Z",
+  "model_path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-10-11\\project-build-my-own-ultra-efficient\\work\\models\\Qwen3-4B-Q4_K_M.gguf",
+  "samples": [
+    {
+      "shared_bytes": 3221188608,
+      "dedicated_bytes": 182841344,
+      "local_time": "2026-10-11T14:08:55.1208619+07:00"
+    },
+    {
+      "shared_bytes": 3221188608,
+      "dedicated_bytes": 182841344,
+      "local_time": "2026-10-11T14:08:56.3753670+07:00"
+    },
+    {
+      "shared_bytes": 3221188608,
+      "dedicated_bytes": 182841344,
+      "local_time": "2026-10-11T14:08:57.5885674+07:00"
+    },
+    {
+      "shared_bytes": 3221188608,
+      "dedicated_bytes": 182841344,
+      "local_time": "2026-10-11T14:08:58.7997102+07:00"
+    },
+    {
+      "shared_bytes": 3221188608,
+      "dedicated_bytes": 182841344,
+      "local_time": "2026-10-11T14:09:00.0118559+07:00"
+    },
+    {
+      "shared_bytes": 3221188608,
+      "dedicated_bytes": 182841344,
+      "local_time": "2026-10-11T14:09:01.2230111+07:00"
+    },
+    {
+      "shared_bytes": 3221188608,
+      "dedicated_bytes": 182841344,
+      "local_time": "2026-10-11T14:09:02.4346454+07:00"
+    },
+    {
+      "shared_bytes": 3221188608,
+      "dedicated_bytes": 182841344,
+      "local_time": "2026-10-11T14:09:03.6465852+07:00"
+    },
+    {
+      "shared_bytes": 3221188608,
+      "dedicated_bytes": 182841344,
+      "local_time": "2026-10-11T14:09:04.8683767+07:00"
+    },
+    {
+      "shared_bytes": 3221188608,
+      "dedicated_bytes": 182841344,
+      "local_time": "2026-10-11T14:09:06.0784192+07:00"
+    },
+    {
+      "shared_bytes": 3221188608,
+      "dedicated_bytes": 182841344,
+      "local_time": "2026-10-11T14:09:07.2887796+07:00"
+    },
+    {
+      "shared_bytes": 3221188608,
+      "dedicated_bytes": 182841344,
+      "local_time": "2026-10-11T14:09:08.5117665+07:00"
+    },
+    {
+      "shared_bytes": 3221188608,
+      "dedicated_bytes": 182841344,
+      "local_time": "2026-10-11T14:09:09.7228163+07:00"
+    },
+    {
+      "shared_bytes": 3221188608,
+      "dedicated_bytes": 182841344,
+      "local_time": "2026-10-11T14:09:10.9327527+07:00"
+    },
+    {
+      "shared_bytes": 3221188608,
+      "dedicated_bytes": 182841344,
+      "local_time": "2026-10-11T14:09:12.1413372+07:00"
+    },
+    {
+      "shared_bytes": 3221188608,
+      "dedicated_bytes": 182841344,
+      "local_time": "2026-10-11T14:09:13.3511513+07:00"
+    }
+  ],
+  "windows_gpu_shared_peak_sample_bytes": 3221188608
+}

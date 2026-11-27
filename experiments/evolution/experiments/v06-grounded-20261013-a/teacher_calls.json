@@ -1,0 +1,86 @@
+[
+  {
+    "content": "{\n  \"language\": \"en\",\n  \"level\": 1,\n  \"facts\": {\n    \"person\": \"Citra\",\n    \"other\": \"Kiki\",\n    \"object\": 1,\n    \"other_object\": 2,\n    \"color\": 2,\n    \"other_color\": 4\n  },\n  \"template\": 1,\n  \"context\": \"Near Kiki's cup, Citra sees a green book.\",\n  \"question\": \"What color is the book that Citra sees?\",\n  \"answer\": \"green\"\n}",
+    "content_sha256": "4f5e6875c9ce08e7441b28ef64fa91f2db2c8103f2afb5d2935acf03f98f94b4",
+    "prompt_sha256": "b49518d51d3d702511ce184529a692fa0ae9172c1e6ff3fcaa215e637ff55b84",
+    "prompt_version": "constrained-paraphrase-v1",
+    "model_path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-10-11\\project-build-my-own-ultra-efficient\\work\\models\\Qwen3.5-2B-Q4_K_M.gguf",
+    "model_sha256": "aaf42c8b7c3cab2bf3d69c355048d4a0ee9973d48f16c731c0520ee914699223",
+    "inference": {
+      "temperature": 0.2,
+      "top_p": 0.9,
+      "max_tokens": 256,
+      "seed": 505,
+      "response_format": {
+        "type": "json_object"
+      }
+    },
+    "request_attempts": 1,
+    "elapsed_seconds": 4.3593687000000045,
+    "created_utc": "2026-10-13T01:57:20.569887+00:00",
+    "base_id": "train-00004"
+  },
+  {
+    "content": "{\n  \"language\": \"en\",\n  \"level\": 1,\n  \"facts\": {\n    \"person\": \"Citra\",\n    \"other\": \"Kiki\",\n    \"object\": 1,\n    \"other_object\": 2,\n    \"color\": 5,\n    \"other_color\": 4\n  },\n  \"template\": 1,\n  \"context\": \"Near Kiki's cup, Citra sees a white book.\",\n  \"question\": \"What color is the book that Citra sees?\",\n  \"answer\": \"white\"\n}",
+    "content_sha256": "d816da3689819cae9a4f250ca78b663c0386dc5f825da83afd566e4e801ea5b5",
+    "prompt_sha256": "f1284d426a6c1ad33a618ec606db6f0bdbe85b865c4e91a2b05871ea14da2826",
+    "prompt_version": "constrained-paraphrase-v1",
+    "model_path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-10-11\\project-build-my-own-ultra-efficient\\work\\models\\Qwen3.5-2B-Q4_K_M.gguf",
+    "model_sha256": "aaf42c8b7c3cab2bf3d69c355048d4a0ee9973d48f16c731c0520ee914699223",
+    "inference": {
+      "temperature": 0.2,
+      "top_p": 0.9,
+      "max_tokens": 256,
+      "seed": 505,
+      "response_format": {
+        "type": "json_object"
+      }
+    },
+    "request_attempts": 1,
+    "elapsed_seconds": 4.491324000000077,
+    "created_utc": "2026-10-13T01:57:25.061355+00:00",
+    "base_id": "train-00005"
+  },
+  {
+    "content": "{\n  \"language\": \"en\",\n  \"level\": 2,\n  \"facts\": {\n    \"person\": \"Gita\",\n    \"other\": \"Bima\",\n    \"object\": 3,\n    \"other_object\": 4,\n    \"color\": 2,\n    \"other_color\": 4\n  },\n  \"template\": 1,\n  \"context\": \"Near Bima's box, Gita sees a green hat.\",\n  \"question\": \"What color is the hat that Gita sees?\",\n  \"answer\": \"green\"\n}",
+    "content_sha256": "a9ce2a166f1630806905d82071af969f2d0fd14ca31a6f83727e808424fbaba5",
+    "prompt_sha256": "4550982a70793b55e56bec6069e4cc8db7ea7f58768343f645d99aa71705f203",
+    "prompt_version": "constrained-paraphrase-v1",
+    "model_path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-10-11\\project-build-my-own-ultra-efficient\\work\\models\\Qwen3.5-2B-Q4_K_M.gguf",
+    "model_sha256": "aaf42c8b7c3cab2bf3d69c355048d4a0ee9973d48f16c731c0520ee914699223",
+    "inference": {
+      "temperature": 0.2,
+      "top_p": 0.9,
+      "max_tokens": 256,
+      "seed": 505,
+      "response_format": {
+        "type": "json_object"
+      }
+    },
+    "request_attempts": 1,
+    "elapsed_seconds": 4.472492000000102,
+    "created_utc": "2026-10-13T01:57:29.534065+00:00",
+    "base_id": "train-00008"
+  },
+  {
+    "content": "{\n  \"language\": \"en\",\n  \"level\": 2,\n  \"facts\": {\n    \"person\": \"Gita\",\n    \"other\": \"Bima\",\n    \"object\": 3,\n    \"other_object\": 4,\n    \"color\": 5,\n    \"other_color\": 4\n  },\n  \"template\": 1,\n  \"context\": \"Near Bima's box, Gita sees a white hat.\",\n  \"question\": \"What color is the hat that Gita sees?\",\n  \"answer\": \"white\"\n}",
+    "content_sha256": "eb56a82dc1ef86d7a327057ad76934af50b83423b387c46b0bacb9571ad27ada",
+    "prompt_sha256": "1561ba05fa9a24aefb28bf4493a36c33babaea2bfd5d534ee40cbc33be1e66f8",
+    "prompt_version": "constrained-paraphrase-v1",
+    "model_path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-10-11\\project-build-my-own-ultra-efficient\\work\\models\\Qwen3.5-2B-Q4_K_M.gguf",
+    "model_sha256": "aaf42c8b7c3cab2bf3d69c355048d4a0ee9973d48f16c731c0520ee914699223",
+    "inference": {
+      "temperature": 0.2,
+      "top_p": 0.9,
+      "max_tokens": 256,
+      "seed": 505,
+      "response_format": {
+        "type": "json_object"
+      }
+    },
+    "request_attempts": 1,
+    "elapsed_seconds": 4.428533499999958,
+    "created_utc": "2026-10-13T01:57:33.962743+00:00",
+    "base_id": "train-00009"
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "measured_smoke_seconds": {
+    "a": 3.7250643000006676,
+    "b": 4.525657299996965
+  },
+  "conservative_estimated_seconds_per_arm": {
+    "a": 357.6061728000641,
+    "b": 434.4631007997086
+  },
+  "smoke_peak_rss_bytes": 919461888,
+  "estimated_checkpoint_bytes_per_arm": 63944771,
+  "free_disk_bytes": 55573721088,
+  "hard_cap_seconds_per_arm": 600
+}

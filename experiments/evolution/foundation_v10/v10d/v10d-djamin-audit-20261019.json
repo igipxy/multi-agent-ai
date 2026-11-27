@@ -1,0 +1,111 @@
+{
+  "old_manifest_sha256": "c2397f659aba06ad7e57babcdfca2113ec842972e7c4be823afd2aba3320c7ee",
+  "new_manifest_sha256": "65edc68062f09b070f410fc9f1017beaa03c7dc7449b6413f991649b722f95b8",
+  "old_tokenizer_sha256": "5d6caa41314ca174a4aef07000078b94973572c198dde1177d6fdcedc105b8d7",
+  "new_candidate_tokenizer_sha256": "7053aff6a7fb8c2d6b519b871e7b0fa64f8553c888f421e0fee456e1e1f533f0",
+  "old_reported_train_tokens": 1928532,
+  "v10d_train_tokens_under_frozen_v10c_tokenizer": 1999384,
+  "frozen_tokenizer_delta": 70852,
+  "added_train_tokens_under_frozen_v10c_tokenizer": 70852,
+  "new_corpus_candidate_tokenizer_train_tokens": 1988327,
+  "added_train_documents": 7,
+  "split_comparison": {
+    "train": {
+      "prior_documents": 6316,
+      "added_documents": 7,
+      "added_ids": [
+        "si-djamin-si-djohan-1918-wikisource:section:1",
+        "si-djamin-si-djohan-1918-wikisource:section:2",
+        "si-djamin-si-djohan-1918-wikisource:section:3",
+        "si-djamin-si-djohan-1918-wikisource:section:4",
+        "si-djamin-si-djohan-1918-wikisource:section:5",
+        "si-djamin-si-djohan-1918-wikisource:section:6",
+        "si-djamin-si-djohan-1918-wikisource:section:7"
+      ]
+    },
+    "validation": {
+      "prior_documents": 881,
+      "added_documents": 0,
+      "added_ids": []
+    },
+    "test": {
+      "prior_documents": 449,
+      "added_documents": 0,
+      "added_ids": []
+    }
+  },
+  "narrative_tokenizer_comparison": {
+    "v10c_tokens": 70852,
+    "v10d_candidate_tokens": 54585,
+    "v10c_tokens_per_word": 2.7311695320329967,
+    "v10d_tokens_per_word": 2.1041168761082414,
+    "v10c_tokens_per_character": 0.3697063304877794,
+    "v10d_tokens_per_character": 0.2848249879985807,
+    "characters": 191644,
+    "words": 25942
+  },
+  "indonesian_spot_token_counts": {
+    "membacakan": {
+      "v10c": 4,
+      "v10d_candidate": 4,
+      "roundtrip_v10c": true,
+      "roundtrip_v10d": true
+    },
+    "berjalan": {
+      "v10c": 3,
+      "v10d_candidate": 2,
+      "roundtrip_v10c": true,
+      "roundtrip_v10d": true
+    },
+    "menyampaikan": {
+      "v10c": 4,
+      "v10d_candidate": 4,
+      "roundtrip_v10c": true,
+      "roundtrip_v10d": true
+    },
+    "Mariamin": {
+      "v10c": 2,
+      "v10d_candidate": 2,
+      "roundtrip_v10c": true,
+      "roundtrip_v10d": true
+    },
+    "Sipirok": {
+      "v10c": 4,
+      "v10d_candidate": 4,
+      "roundtrip_v10c": true,
+      "roundtrip_v10d": true
+    },
+    "\"Halo,\" katanya.": {
+      "v10c": 8,
+      "v10d_candidate": 8,
+      "roundtrip_v10c": true,
+      "roundtrip_v10d": true
+    },
+    "Café 🌿": {
+      "v10c": 8,
+      "v10d_candidate": 8,
+      "roundtrip_v10c": true,
+      "roundtrip_v10d": true
+    }
+  },
+  "narrative_paragraph_sequence_tokens_v10c": {
+    "count": 635,
+    "median": 81,
+    "p95": 298
+  },
+  "train_language_tokens": {
+    "en": 1022244,
+    "id": 977140
+  },
+  "train_genre_tokens": {
+    "encyclopedia": 1762047,
+    "narrative": 120581,
+    "conversation": 58711,
+    "everyday_statement": 58045
+  },
+  "manual_review_samples": [
+    "BAGIAN KA I.\n\nDOEWA ORANG SAUDARA JANG MALANG.\n\n————\n\nDitepi Prinseslaan, di Taman Sari, adalah seboewah roemah, jang soedah setengah toewa, berdindingkan papan, beratapkan genting. Bila kita perhatikan dinding roemah itoe, jang tjatnja tijada tentoe warnanja lagi dan halamannja, kitapoen mengertilah, bahwa jang mendijami roemah itoe orang miskin adanja.\n\nPada soewatoe hari, ketika matahari hendak masoek keperadoeannja, hawa jang panaspoen bertoekarlah mendjadi agak sedjoek, dan angin jang lemah",
+    "BAGIAN KE II.\n\nPIKIR DAHOELOE PENDAPATAN, SESAL KEMOEDIJAN TIJADA BERGOENA.\n\n——————\n\n„Ada ija tidoer semalam?\" tanja toewan dokter dengan soewara perlahan-lahan, kepada mandoer jang berdiri didekat seboewah tempat-tidoer. Diatas tempat-tidoer itoe terhantar seorang-orang sakit. Moekanja poetjat, kepala dan dadanja berlilit dengan kain poetih.\n\n„Ja, toewan,\" djawab mandoer itoe dengan hormatnja; dari poekoel sembilan sampai poekoel doewa; dari poekoel doewa sampai poekoel tiga léwat ija mengadoeh"
+  ],
+  "vocab_size": 8192
+}

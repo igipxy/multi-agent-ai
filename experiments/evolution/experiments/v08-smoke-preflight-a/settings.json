@@ -1,0 +1,14 @@
+{
+  "steps": 1,
+  "seed": 808,
+  "threads": 8,
+  "lr": 0.0003,
+  "max_seconds": 120,
+  "prose_ratio": 0.25,
+  "prose_loss_weight": 0.25,
+  "contrast_weight": 0.5,
+  "contrast_temperature": 1.0,
+  "plan_sha256": "9e9321a489498cf77aad1c0ee05541bf423c688a4602323d77f5b94ba46bf51a",
+  "source_sha256": "52e044a21bb89236c2e4e6d75549b5beb65b0669e06be4a01b87a25d8c6f2bd5",
+  "optimizer_reset": true
+}

@@ -1,0 +1,12 @@
+{
+  "status": "verified_slice_only",
+  "baseline_manifest_sha256": "c2397f659aba06ad7e57babcdfca2113ec842972e7c4be823afd2aba3320c7ee",
+  "input_sha256": "9ef3efb7660de17c002912447e03e59a8f87183cb0801b1019bf6da1a55a23ca",
+  "rights_sha256": "120dc61d6bcec125fffab217e2e59f4ff3d21ca76e06383319a7421972a5326c",
+  "output_sha256": "0ca9ba4bc4091abd9d030468c43af23eefbd6ca701a82a7f7b78641215b2a86e",
+  "accepted": 9,
+  "rejected": {},
+  "accepted_work_ids": [
+    "azab-dan-sengsara-1920-wikisource"
+  ]
+}

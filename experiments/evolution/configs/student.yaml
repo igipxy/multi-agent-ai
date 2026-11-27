@@ -1,0 +1,11 @@
+baseline_checkpoint: ../tinylm/results/runs/v03-miracl-5m-20261012/step_000403.pt
+foundation_manifest: ../tinylm/data/processed/v03_miracl_20190201_20261012_c/manifest.json
+steps: 120
+batch_size: 16
+learning_rate: 0.0003
+threads: 8
+seed: 505
+general_prose_fraction: 0.1
+max_training_seconds: 480
+max_peak_ram_bytes: 2147483648
+max_disk_bytes: 536870912

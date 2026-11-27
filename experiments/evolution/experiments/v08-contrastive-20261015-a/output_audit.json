@@ -1,0 +1,163 @@
+{
+  "definition": "Exact removes only the generated <|endofdoc|> protocol terminator; case, whitespace and punctuation remain unchanged. Descriptive post-training audit, not a promotion metric.",
+  "models": {
+    "baseline": {
+      "exact_by_split_language": {
+        "validation_en": {
+          "correct": 0,
+          "n": 260
+        },
+        "validation_id": {
+          "correct": 0,
+          "n": 259
+        }
+      },
+      "validation_question_pairs_by_language": {
+        "en": {
+          "both_correct": 0,
+          "both_exact": 0,
+          "changed_answer": 31,
+          "n": 100
+        },
+        "id": {
+          "both_correct": 0,
+          "both_exact": 0,
+          "changed_answer": 15,
+          "n": 100
+        }
+      }
+    },
+    "a": {
+      "exact_by_split_language": {
+        "test_combinations_en": {
+          "correct": 45,
+          "n": 78
+        },
+        "test_combinations_id": {
+          "correct": 38,
+          "n": 79
+        },
+        "test_distractors_en": {
+          "correct": 41,
+          "n": 79
+        },
+        "test_distractors_id": {
+          "correct": 40,
+          "n": 79
+        },
+        "test_id_en": {
+          "correct": 48,
+          "n": 78
+        },
+        "test_id_id": {
+          "correct": 47,
+          "n": 79
+        },
+        "test_names_en": {
+          "correct": 51,
+          "n": 79
+        },
+        "test_names_id": {
+          "correct": 47,
+          "n": 79
+        },
+        "test_templates_en": {
+          "correct": 48,
+          "n": 79
+        },
+        "test_templates_id": {
+          "correct": 39,
+          "n": 78
+        },
+        "validation_en": {
+          "correct": 164,
+          "n": 260
+        },
+        "validation_id": {
+          "correct": 139,
+          "n": 259
+        }
+      },
+      "validation_question_pairs_by_language": {
+        "en": {
+          "both_correct": 14,
+          "both_exact": 14,
+          "changed_answer": 23,
+          "n": 100
+        },
+        "id": {
+          "both_correct": 6,
+          "both_exact": 6,
+          "changed_answer": 20,
+          "n": 100
+        }
+      }
+    },
+    "b": {
+      "exact_by_split_language": {
+        "test_combinations_en": {
+          "correct": 37,
+          "n": 78
+        },
+        "test_combinations_id": {
+          "correct": 35,
+          "n": 79
+        },
+        "test_distractors_en": {
+          "correct": 39,
+          "n": 79
+        },
+        "test_distractors_id": {
+          "correct": 38,
+          "n": 79
+        },
+        "test_id_en": {
+          "correct": 49,
+          "n": 78
+        },
+        "test_id_id": {
+          "correct": 49,
+          "n": 79
+        },
+        "test_names_en": {
+          "correct": 48,
+          "n": 79
+        },
+        "test_names_id": {
+          "correct": 49,
+          "n": 79
+        },
+        "test_templates_en": {
+          "correct": 46,
+          "n": 79
+        },
+        "test_templates_id": {
+          "correct": 41,
+          "n": 78
+        },
+        "validation_en": {
+          "correct": 161,
+          "n": 260
+        },
+        "validation_id": {
+          "correct": 148,
+          "n": 259
+        }
+      },
+      "validation_question_pairs_by_language": {
+        "en": {
+          "both_correct": 15,
+          "both_exact": 15,
+          "changed_answer": 35,
+          "n": 100
+        },
+        "id": {
+          "both_correct": 16,
+          "both_exact": 16,
+          "changed_answer": 36,
+          "n": 100
+        }
+      }
+    }
+  }
+}

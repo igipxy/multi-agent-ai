@@ -1,0 +1,64 @@
+{
+  "corpus_manifest_sha256": "1ab391f45e994f628fc657e1cd4682d4f09c49288fbbf4d540632973f50c47ee",
+  "corpus_tokenizer_sha256": "1e9df5bd540ded96f2632c5502d01b0af5bd95ed9684f934d252814714e5bb31",
+  "tokenizers": {
+    "v10_existing": {
+      "en:encyclopedia": {
+        "documents": 200,
+        "characters": 311842,
+        "words": 50859,
+        "tokens": 88053,
+        "tokens_per_character": 0.28236414594570325,
+        "tokens_per_word": 1.7313159912699818
+      },
+      "en:narrative": {
+        "documents": 52,
+        "characters": 235269,
+        "words": 43807,
+        "tokens": 72702,
+        "tokens_per_character": 0.3090164875100417,
+        "tokens_per_word": 1.6595977811765243
+      },
+      "id:encyclopedia": {
+        "documents": 200,
+        "characters": 269600,
+        "words": 37594,
+        "tokens": 68725,
+        "tokens_per_character": 0.2549146884272997,
+        "tokens_per_word": 1.8280842687662926
+      },
+      "roundtrip": true,
+      "sha256": "efa3d21569f694d76dcfc749e666281b7592c1b9ed46713b1f725cf3f92c01c8",
+      "vocab_size": 8192
+    },
+    "v10b_candidate": {
+      "en:encyclopedia": {
+        "documents": 200,
+        "characters": 311842,
+        "words": 50859,
+        "tokens": 86922,
+        "tokens_per_character": 0.2787373092784166,
+        "tokens_per_word": 1.7090780392850824
+      },
+      "en:narrative": {
+        "documents": 52,
+        "characters": 235269,
+        "words": 43807,
+        "tokens": 76983,
+        "tokens_per_character": 0.32721267995358505,
+        "tokens_per_word": 1.7573218891957907
+      },
+      "id:encyclopedia": {
+        "documents": 200,
+        "characters": 269600,
+        "words": 37594,
+        "tokens": 67234,
+        "tokens_per_character": 0.24938427299703264,
+        "tokens_per_word": 1.7884236846305261
+      },
+      "roundtrip": true,
+      "sha256": "1e9df5bd540ded96f2632c5502d01b0af5bd95ed9684f934d252814714e5bb31",
+      "vocab_size": 8192
+    }
+  }
+}

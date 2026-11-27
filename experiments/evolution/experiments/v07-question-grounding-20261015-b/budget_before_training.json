@@ -1,0 +1,10 @@
+{
+  "smoke_seconds": 3.4431653000010556,
+  "steps_per_arm": 240,
+  "estimated_seconds_per_arm_conservative": 330.54386880010134,
+  "estimated_all_arms_seconds": 991.631606400304,
+  "smoke_peak_rss_bytes": 715055104,
+  "estimated_checkpoint_bytes_per_arm": 63944771,
+  "free_disk_bytes": 56473563136,
+  "hard_cap_seconds_per_arm": 600
+}

@@ -1,0 +1,18 @@
+{
+  "created_utc": "2026-10-15T06:44:25.769813+00:00",
+  "pair_manifest_sha256": "4d6ecf7d11eb79aa7182e375e066bbda9e794016181c7ea7cb71f74096e337f7",
+  "row_manifest_sha256": "c1d4b3a1f5ecb63fea40ba91ccdc92e507acf8fde3bb69b01ecd45e4290a33ce",
+  "splits": {
+    "train": "ec1f3fe52f60b740dadac0c3361c275b44054a096ae9b44fdfd676eae6058ea4",
+    "validation": "5dd8c8e481e67d81d814495ef4950f153c837c09fe795acffe7f8623d5abb249",
+    "test_id": "858a58dad4eb3f7a90836783cc05b4d218d99b14a3aeb0e746ebc762a3966f35",
+    "test_combinations": "8c455456af458ec6454156234138c424f546554b884b7848ddf57bf6493a1b56",
+    "test_names": "a0840d79ceb4c9891886e5454171231f302293f82f8b40475e59e3542d12051b",
+    "test_templates": "9543cb635f5321c82abc16d3f7b038d74454f242f94cac553df240a1c403959a",
+    "test_distractors": "e599c40efc6570369eb13d6764dd3efa4d6e20d13f471ec780e84829b6d57355",
+    "confirmation": "ccc44a805e283f2bed05488c694a4518f1535f11bcb6ae05b5130bc500c18ba8"
+  },
+  "config_sha256": "eb47c34dccec336faeba1c815efa1a9c9f4e59d8b049cf836ddda4cda00a1ab8",
+  "gates_sha256": "81f76a9daadf859f313e7f372aae11c9858868988af9915565aeb79685f433ee",
+  "confirmation_sealed": true
+}

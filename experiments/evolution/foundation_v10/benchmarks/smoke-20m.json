@@ -1,0 +1,140 @@
+{
+  "run_id": "v10-foundation-20261015-a-smoke-20m",
+  "name": "20m",
+  "status": "complete",
+  "steps": 24,
+  "processed_tokens": 12288,
+  "unique_training_tokens_exposed": 12288,
+  "english_training_tokens": 6144,
+  "indonesian_training_tokens": 6144,
+  "training_seconds": 12.531037599999763,
+  "tokens_per_second": 980.6051495687981,
+  "peak_rss_bytes": 799928320,
+  "initial_validation": {
+    "en": {
+      "loss": 9.094087839126587,
+      "perplexity": 8902.503774435158,
+      "tokens": 2048
+    },
+    "id": {
+      "loss": 9.08795714378357,
+      "perplexity": 8848.092196830165,
+      "tokens": 2048
+    }
+  },
+  "final_validation": {
+    "en": {
+      "loss": 7.708501577377319,
+      "perplexity": 2227.202466040099,
+      "tokens": 2048
+    },
+    "id": {
+      "loss": 8.121588945388794,
+      "perplexity": 3366.3654686068726,
+      "tokens": 2048
+    }
+  },
+  "loss_curve": [
+    {
+      "step": 1,
+      "loss": 9.09023380279541
+    },
+    {
+      "step": 2,
+      "loss": 8.90912914276123
+    },
+    {
+      "step": 3,
+      "loss": 8.699972152709961
+    },
+    {
+      "step": 4,
+      "loss": 8.598448753356934
+    },
+    {
+      "step": 5,
+      "loss": 8.467000961303711
+    },
+    {
+      "step": 6,
+      "loss": 8.351556777954102
+    },
+    {
+      "step": 7,
+      "loss": 8.319005012512207
+    },
+    {
+      "step": 8,
+      "loss": 8.165847778320312
+    },
+    {
+      "step": 9,
+      "loss": 8.043746948242188
+    },
+    {
+      "step": 10,
+      "loss": 7.84992790222168
+    },
+    {
+      "step": 11,
+      "loss": 7.804974555969238
+    },
+    {
+      "step": 12,
+      "loss": 7.717465400695801
+    },
+    {
+      "step": 13,
+      "loss": 7.7320966720581055
+    },
+    {
+      "step": 14,
+      "loss": 7.730227947235107
+    },
+    {
+      "step": 15,
+      "loss": 7.878127098083496
+    },
+    {
+      "step": 16,
+      "loss": 7.851629257202148
+    },
+    {
+      "step": 17,
+      "loss": 7.948928356170654
+    },
+    {
+      "step": 18,
+      "loss": 7.8277058601379395
+    },
+    {
+      "step": 19,
+      "loss": 7.736441135406494
+    },
+    {
+      "step": 20,
+      "loss": 7.666651725769043
+    },
+    {
+      "step": 21,
+      "loss": 7.517503261566162
+    },
+    {
+      "step": 22,
+      "loss": 7.767580032348633
+    },
+    {
+      "step": 23,
+      "loss": 7.593681812286377
+    },
+    {
+      "step": 24,
+      "loss": 7.609272480010986
+    }
+  ],
+  "checkpoint": "C:\\Users\\Administrator\\Documents\\Codex\\2026-10-11\\project-build-my-own-ultra-efficient\\outputs\\ultra-efficient-llm-lab\\experiments\\evolution\\foundation_v10\\checkpoints\\v10-foundation-20261015-a-smoke-20m\\step_000024.pt",
+  "checkpoint_sha256": "65c172f50717b5a697dc20e950c2195d442d1418f44642b094da662b996ec2df",
+  "checkpoint_bytes": 252034371,
+  "estimated_flops": 1692464578560,
+  "confirmation_sealed": true
+}

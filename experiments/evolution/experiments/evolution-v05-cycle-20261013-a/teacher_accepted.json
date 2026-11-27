@@ -1,0 +1,74 @@
+[
+  {
+    "id": "teacher-train-0000",
+    "track": "qwen_assisted_verified",
+    "split": "train",
+    "task": "attribute",
+    "language": "en",
+    "facts": {
+      "person": "Citra",
+      "other": "Eka",
+      "object": 2,
+      "other_object": 5,
+      "color": 3,
+      "other_color": 3,
+      "pet_name": "Lulu",
+      "other_pet_name": "Nala"
+    },
+    "scenario_sha256": "8386180c4889688db4f3b0f01f227f48559c35d92491cc560bd86f41b32c23a9",
+    "template": 3,
+    "context": "Citra carries a yellow cup, while Eka carries a yellow shoe.",
+    "question": "What color is Citra's cup?",
+    "answer": "yellow",
+    "validation": "exact reviewed grammar and independent fact rule",
+    "teacher_output_sha256": "c8ee3a7e42aa8420438fed83f8a260eb1157432f346411b1f40dfbc275d3ed75"
+  },
+  {
+    "id": "teacher-train-0300",
+    "track": "qwen_assisted_verified",
+    "split": "train",
+    "task": "attribute",
+    "language": "en",
+    "facts": {
+      "person": "Gita",
+      "other": "Ari",
+      "object": 1,
+      "other_object": 0,
+      "color": 3,
+      "other_color": 2,
+      "pet_name": "Miko",
+      "other_pet_name": "Boni"
+    },
+    "scenario_sha256": "bbfdb695530b2c7511101bf99c22473c7455a187e2c393110c4e70558805a04e",
+    "template": 3,
+    "context": "Gita carries a yellow book, while Ari carries a green bag.",
+    "question": "What color is Gita's book?",
+    "answer": "yellow",
+    "validation": "exact reviewed grammar and independent fact rule",
+    "teacher_output_sha256": "7ca8130ea0e1a0dec69b9c7e0ca1afa1f2b02eb104791696abfb557f43153944"
+  },
+  {
+    "id": "teacher-train-0450",
+    "track": "qwen_assisted_verified",
+    "split": "train",
+    "task": "attribute",
+    "language": "en",
+    "facts": {
+      "person": "Citra",
+      "other": "Iwan",
+      "object": 3,
+      "other_object": 5,
+      "color": 0,
+      "other_color": 3,
+      "pet_name": "Koko",
+      "other_pet_name": "Lulu"
+    },
+    "scenario_sha256": "74be46cdf524cd5eda14a4161ce38d6b79874174a51defb3907fc1be37ddb2fd",
+    "template": 3,
+    "context": "Citra carries a red hat, while Iwan carries a yellow shoe.",
+    "question": "What color is Citra's hat?",
+    "answer": "red",
+    "validation": "exact reviewed grammar and independent fact rule",
+    "teacher_output_sha256": "c68982a2dee8ab4fa2ce3b8dc5c07e65fc9d0bab7db2049472c7e7d6b1b7cb03"
+  }
+]

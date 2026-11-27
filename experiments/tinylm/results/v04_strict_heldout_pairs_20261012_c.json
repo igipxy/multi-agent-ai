@@ -1,0 +1,98 @@
+{
+  "v04_baseline_context_20261012_c.json": {
+    "color_all": {
+      "correct": 0,
+      "n": 14,
+      "last_color": 9
+    },
+    "color_en": {
+      "correct": 0,
+      "n": 8,
+      "last_color": 4
+    },
+    "color_id": {
+      "correct": 0,
+      "n": 6,
+      "last_color": 5
+    },
+    "owner_all": {
+      "correct": 0,
+      "n": 9,
+      "last_color": 0
+    },
+    "owner_en": {
+      "correct": 0,
+      "n": 5,
+      "last_color": 0
+    },
+    "owner_id": {
+      "correct": 0,
+      "n": 4,
+      "last_color": 0
+    }
+  },
+  "v04_pretrained_context_20261012_c.json": {
+    "color_all": {
+      "correct": 0,
+      "n": 14,
+      "last_color": 9
+    },
+    "color_en": {
+      "correct": 0,
+      "n": 8,
+      "last_color": 4
+    },
+    "color_id": {
+      "correct": 0,
+      "n": 6,
+      "last_color": 5
+    },
+    "owner_all": {
+      "correct": 5,
+      "n": 9,
+      "last_color": 0
+    },
+    "owner_en": {
+      "correct": 5,
+      "n": 5,
+      "last_color": 0
+    },
+    "owner_id": {
+      "correct": 0,
+      "n": 4,
+      "last_color": 0
+    }
+  },
+  "v04_random_context_20261012_c.json": {
+    "color_all": {
+      "correct": 2,
+      "n": 14,
+      "last_color": 9
+    },
+    "color_en": {
+      "correct": 1,
+      "n": 8,
+      "last_color": 4
+    },
+    "color_id": {
+      "correct": 1,
+      "n": 6,
+      "last_color": 5
+    },
+    "owner_all": {
+      "correct": 2,
+      "n": 9,
+      "last_color": 0
+    },
+    "owner_en": {
+      "correct": 1,
+      "n": 5,
+      "last_color": 0
+    },
+    "owner_id": {
+      "correct": 1,
+      "n": 4,
+      "last_color": 0
+    }
+  }
+}

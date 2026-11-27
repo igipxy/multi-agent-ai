@@ -1,0 +1,12 @@
+[
+  {
+    "base_id": "train-00011",
+    "reason": "schema_mismatch",
+    "raw_content": "{\n  \"language\": \"en\",\n  \"facts\": {\n    \"entries\": [\n      {\n        \"person\": \"Eka\",\n        \"object\": 3,\n        \"color\": 1\n      },\n      {\n        \"person\": \"Bima\",\n        \"object\": 4,\n        \"color\": 3\n      }\n    ],\n    \"target\": 0,\n    \"template\": 1,\n    \"context\": \"Bima carries a yellow box. Eka carries a blue hat.\",\n    \"question\": \"What color is Eka's hat?\",\n    \"answer\": \"blue\"\n  }\n}"
+  },
+  {
+    "base_id": "train-00016",
+    "reason": "schema_mismatch",
+    "raw_content": "{\n  \"language\": \"id\",\n  \"facts\": {\n    \"entries\": [\n      {\n        \"person\": \"Kiki\",\n        \"object\": 2,\n        \"color\": 1\n      },\n      {\n        \"person\": \"Bima\",\n        \"object\": 4,\n        \"color\": 3\n      }\n    ],\n    \"target\": 0,\n    \"template\": 1,\n    \"context\": \"Bima membawa kotak kuning. Kiki membawa cangkir biru.\",\n    \"question\": \"Apa warna cangkir milik Kiki?\",\n    \"answer\": \"biru\"\n  }\n}"
+  }
+]

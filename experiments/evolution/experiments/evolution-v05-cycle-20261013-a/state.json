@@ -1,0 +1,53 @@
+{
+  "experiment_id": "evolution-v05-cycle-20261013-a",
+  "status": "REJECTED",
+  "history": [
+    {
+      "status": "IDLE",
+      "at": "2026-10-13T01:37:13.437858+00:00"
+    },
+    {
+      "status": "PREPARING_DATA",
+      "at": "2026-10-13T01:37:13.634555+00:00"
+    },
+    {
+      "status": "VERIFYING_DATA",
+      "at": "2026-10-13T01:37:13.689126+00:00"
+    },
+    {
+      "status": "READY_TO_TRAIN",
+      "at": "2026-10-13T01:38:20.615339+00:00"
+    },
+    {
+      "status": "TRAINING",
+      "at": "2026-10-13T01:38:20.618654+00:00"
+    },
+    {
+      "status": "EVALUATING",
+      "at": "2026-10-13T01:38:53.594556+00:00"
+    },
+    {
+      "status": "AWAITING_APPROVAL",
+      "at": "2026-10-13T01:39:25.648530+00:00"
+    },
+    {
+      "status": "REJECTED",
+      "at": "2026-10-13T01:39:25.974831+00:00"
+    }
+  ],
+  "config_hashes": {
+    "experiment": "7d32dc45e8180e3e72ff9acc76c5d663b80f56b7763e14ed6bcc54b2328f7028",
+    "student": "efe43bb555c55cecbe6ef45a39a058f37b0a3fda3f8bb11e9a2d63c46ae3a5be",
+    "teacher": "c5dfb4cef8dbf470fb636853336a6a55325d3c252757767458b294963b47059e",
+    "promotion": "3f99c649f9305430cd9d85ad78aa8bd5ff1e2fc934643b5df8ce5d6b558ba60a"
+  },
+  "data_manifest_sha256": "38277bc08564a055fc4a3936545f716f1cfe371bd92886303b950ea9f598bc4a",
+  "detail": {
+    "failed_checks": [
+      "validation_above_heuristic",
+      "final_attribute_accuracy",
+      "prose_en",
+      "prose_id"
+    ]
+  }
+}

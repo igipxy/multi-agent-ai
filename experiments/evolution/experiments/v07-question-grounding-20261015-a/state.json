@@ -1,0 +1,23 @@
+{
+  "state": "FAILED",
+  "history": [
+    {
+      "state": "PREPARING_DATA",
+      "at": "2026-10-15T02:47:14.081641+00:00"
+    },
+    {
+      "state": "DIAGNOSING",
+      "at": "2026-10-15T02:47:14.544661+00:00"
+    },
+    {
+      "state": "TEACHER_DATA",
+      "at": "2026-10-15T02:48:18.473103+00:00"
+    },
+    {
+      "state": "FAILED",
+      "at": "2026-10-15T02:48:18.484573+00:00"
+    }
+  ],
+  "config_sha256": "1f5ee0a976a6bf4845f1fc426445d24cc4f45efc1a2aebb769d1d1c7d28a09ea",
+  "gate_sha256": "b682687892e790efd0e0fc66056b278051fbadc0c3b610d19311f628217f47a0"
+}

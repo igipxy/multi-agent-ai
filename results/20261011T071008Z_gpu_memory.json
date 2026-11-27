@@ -1,0 +1,47 @@
+{
+  "timestamp_utc": "2026-10-11T07:10:18.9406952Z",
+  "windows_gpu_dedicated_peak_sample_bytes": 140615680,
+  "windows_gpu_shared_peak_sample_bytes": 1074823168,
+  "limitation": "WDDM process counters are sampled and may miss brief peaks; dedicated usage on an iGPU is still system RAM. This is separate from timing tests.",
+  "samples": [
+    {
+      "shared_bytes": 1074761728,
+      "dedicated_bytes": 140615680,
+      "local_time": "2026-10-11T14:10:11.4257247+07:00"
+    },
+    {
+      "shared_bytes": 1074761728,
+      "dedicated_bytes": 140615680,
+      "local_time": "2026-10-11T14:10:12.6671376+07:00"
+    },
+    {
+      "shared_bytes": 1074761728,
+      "dedicated_bytes": 140615680,
+      "local_time": "2026-10-11T14:10:13.8768395+07:00"
+    },
+    {
+      "shared_bytes": 1074823168,
+      "dedicated_bytes": 140615680,
+      "local_time": "2026-10-11T14:10:15.0886525+07:00"
+    },
+    {
+      "shared_bytes": 1074823168,
+      "dedicated_bytes": 140615680,
+      "local_time": "2026-10-11T14:10:16.2968653+07:00"
+    },
+    {
+      "shared_bytes": 1074823168,
+      "dedicated_bytes": 140615680,
+      "local_time": "2026-10-11T14:10:17.5048474+07:00"
+    },
+    {
+      "shared_bytes": 1074823168,
+      "dedicated_bytes": 140615680,
+      "local_time": "2026-10-11T14:10:18.7298685+07:00"
+    }
+  ],
+  "process_id": 13900,
+  "request_count": 3,
+  "sample_count": 7,
+  "model_path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-10-11\\project-build-my-own-ultra-efficient\\work\\models\\Qwen3-0.6B-Q8_0.gguf"
+}

@@ -1,0 +1,121 @@
+{
+  "status": "complete",
+  "checkpoint": "C:\\Users\\Administrator\\Documents\\Codex\\2026-10-11\\project-build-my-own-ultra-efficient\\outputs\\ultra-efficient-llm-lab\\experiments\\evolution\\experiments\\v07-question-grounding-20261015-b\\arm_c\\step_000240.pt",
+  "checkpoint_sha256": "b1c37451dbe4b4e93ce984b1edcf366ce2184b448f13b0c57edd35b3dff4ea8a",
+  "checkpoint_bytes": 63944707,
+  "steps": 240,
+  "duration_seconds": 65.86660370000027,
+  "processed_tokens": 184318,
+  "task_tokens": 161035,
+  "prose_tokens": 23283,
+  "supervised_answer_tokens": 10644,
+  "tokens_per_second": 2798.352877575184,
+  "peak_rss_bytes": 822599680,
+  "plan_sha256": "236d02d7de13a3124e628e6d7315781859966bbcc2fb988f58213b9d50eaa22e",
+  "dataset_sha256": "9d5ffd534ce937e982d936df44856ae9b7e01d3ecf7f22fe8a438bf0c526884d",
+  "settings": {
+    "arm": "task_prose",
+    "steps": 240,
+    "batch_size": 16,
+    "lr": 0.0003,
+    "seed": 707,
+    "threads": 8,
+    "max_seconds": 600.0,
+    "prose_fraction_target": 0.125,
+    "prose_examples_per_step": 2,
+    "prose_loss_weight": 0.25,
+    "sampling_plan_sha256": "236d02d7de13a3124e628e6d7315781859966bbcc2fb988f58213b9d50eaa22e",
+    "optimizer_reset": true,
+    "source_sha256": "52e044a21bb89236c2e4e6d75549b5beb65b0669e06be4a01b87a25d8c6f2bd5"
+  },
+  "curve": [
+    {
+      "step": 1,
+      "train_answer_loss": 8.182271957397461,
+      "validation_answer_loss": 7.819037659083657,
+      "processed_tokens": 733,
+      "task_tokens": 637,
+      "prose_tokens": 96,
+      "supervised_answer_tokens": 43,
+      "elapsed_seconds": 1.5703085000004648,
+      "peak_rss_bytes": 746528768
+    },
+    {
+      "step": 5,
+      "train_answer_loss": 6.645414352416992,
+      "validation_answer_loss": 6.6488353516492085,
+      "processed_tokens": 3665,
+      "task_tokens": 3225,
+      "prose_tokens": 440,
+      "supervised_answer_tokens": 230,
+      "elapsed_seconds": 3.8003702000005433,
+      "peak_rss_bytes": 798932992
+    },
+    {
+      "step": 40,
+      "train_answer_loss": 2.1287057399749756,
+      "validation_answer_loss": 2.927102984108985,
+      "processed_tokens": 29139,
+      "task_tokens": 25533,
+      "prose_tokens": 3606,
+      "supervised_answer_tokens": 1834,
+      "elapsed_seconds": 12.630885900000067,
+      "peak_rss_bytes": 805199872
+    },
+    {
+      "step": 80,
+      "train_answer_loss": 1.3180606365203857,
+      "validation_answer_loss": 1.3822091750473555,
+      "processed_tokens": 58907,
+      "task_tokens": 51465,
+      "prose_tokens": 7442,
+      "supervised_answer_tokens": 3625,
+      "elapsed_seconds": 23.05886459999965,
+      "peak_rss_bytes": 813170688
+    },
+    {
+      "step": 120,
+      "train_answer_loss": 0.6875450015068054,
+      "validation_answer_loss": 0.7083924503765118,
+      "processed_tokens": 89503,
+      "task_tokens": 78270,
+      "prose_tokens": 11233,
+      "supervised_answer_tokens": 5432,
+      "elapsed_seconds": 33.50139239999953,
+      "peak_rss_bytes": 821837824
+    },
+    {
+      "step": 160,
+      "train_answer_loss": 0.6166072487831116,
+      "validation_answer_loss": 0.5400341391133315,
+      "processed_tokens": 120974,
+      "task_tokens": 105887,
+      "prose_tokens": 15087,
+      "supervised_answer_tokens": 7202,
+      "elapsed_seconds": 44.54716860000008,
+      "peak_rss_bytes": 821837824
+    },
+    {
+      "step": 200,
+      "train_answer_loss": 0.433193564414978,
+      "validation_answer_loss": 0.48507613162283286,
+      "processed_tokens": 152607,
+      "task_tokens": 133398,
+      "prose_tokens": 19209,
+      "supervised_answer_tokens": 8923,
+      "elapsed_seconds": 55.27548519999982,
+      "peak_rss_bytes": 822599680
+    },
+    {
+      "step": 240,
+      "train_answer_loss": 0.4594143331050873,
+      "validation_answer_loss": 0.45759346298044584,
+      "processed_tokens": 184318,
+      "task_tokens": 161035,
+      "prose_tokens": 23283,
+      "supervised_answer_tokens": 10644,
+      "elapsed_seconds": 65.8057546,
+      "peak_rss_bytes": 822599680
+    }
+  ]
+}

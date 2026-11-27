@@ -1,0 +1,992 @@
+{
+  "model": "50m",
+  "dataset_sha256": "58196bb193ff829a2da173f38c25955d3c49754cf08356484e0193fd370253d9",
+  "validation_pairs_sha256": "7aef3303612e2681eb74e6c40719542fbfad6d7ae2ad936aad8c02d8377b30ac",
+  "checkpoint_sha256": "d4bb3b95846afe7cea7918f4965ba6ae1a3f03c7741cf09feba47c9f9d27a26b",
+  "settings": {
+    "greedy": true,
+    "max_new_tokens": 12,
+    "pairs_per_language": 10
+  },
+  "counts": {
+    "pairs": 20,
+    "questions": 40,
+    "both_correct": 0,
+    "individual_correct": 0,
+    "english_pairs": 10,
+    "indonesian_pairs": 10
+  },
+  "samples": [
+    {
+      "prompt": "The little girl walked",
+      "raw_output": ",,,,,,,,,,,,,,,,,,,,,,,,"
+    },
+    {
+      "prompt": "Pada suatu pagi",
+      "raw_output": ",,,,,,,,,,,,,,,,,,,,,,,,"
+    }
+  ],
+  "rows": [
+    {
+      "id": "validation-group-00000-context-0",
+      "language": "en",
+      "context": "Fajar has a red shoe. Gita has a green box. Citra has a black shoe.",
+      "predictions": [
+        {
+          "question": "What color is Fajar's shoe?",
+          "expected": "red",
+          "raw_output": ",,,,,,,,,,,,",
+          "generated_ids": [
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15
+          ],
+          "correct": false
+        },
+        {
+          "question": "What color is Gita's box?",
+          "expected": "green",
+          "raw_output": ",,,,,,,,,,,,",
+          "generated_ids": [
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15
+          ],
+          "correct": false
+        }
+      ],
+      "both_correct": false
+    },
+    {
+      "id": "validation-group-00000-context-1",
+      "language": "en",
+      "context": "Fajar has a yellow shoe. Gita has a green box. Citra has a black shoe.",
+      "predictions": [
+        {
+          "question": "What color is Fajar's shoe?",
+          "expected": "yellow",
+          "raw_output": ",,,,,,,,,,,,",
+          "generated_ids": [
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15
+          ],
+          "correct": false
+        },
+        {
+          "question": "What color is Gita's box?",
+          "expected": "green",
+          "raw_output": ",,,,,,,,,,,,",
+          "generated_ids": [
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15
+          ],
+          "correct": false
+        }
+      ],
+      "both_correct": false
+    },
+    {
+      "id": "validation-group-00001-context-0",
+      "language": "id",
+      "context": "Hana memiliki tas biru. Bima memiliki sepatu kuning. Fajar memiliki sepatu putih.",
+      "predictions": [
+        {
+          "question": "Apa warna tas milik Hana?",
+          "expected": "biru",
+          "raw_output": ",,,,,,,,,,,,",
+          "generated_ids": [
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15
+          ],
+          "correct": false
+        },
+        {
+          "question": "Apa warna sepatu milik Bima?",
+          "expected": "kuning",
+          "raw_output": ",,,,,,,,,,,,",
+          "generated_ids": [
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15
+          ],
+          "correct": false
+        }
+      ],
+      "both_correct": false
+    },
+    {
+      "id": "validation-group-00001-context-1",
+      "language": "id",
+      "context": "Hana memiliki tas hitam. Bima memiliki sepatu kuning. Fajar memiliki sepatu putih.",
+      "predictions": [
+        {
+          "question": "Apa warna tas milik Hana?",
+          "expected": "hitam",
+          "raw_output": ",,,,,,,,,,,,",
+          "generated_ids": [
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15
+          ],
+          "correct": false
+        },
+        {
+          "question": "Apa warna sepatu milik Bima?",
+          "expected": "kuning",
+          "raw_output": ",,,,,,,,,,,,",
+          "generated_ids": [
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15
+          ],
+          "correct": false
+        }
+      ],
+      "both_correct": false
+    },
+    {
+      "id": "validation-group-00002-context-0",
+      "language": "en",
+      "context": "A blue hat belongs to Joko. A yellow cup belongs to Kiki.",
+      "predictions": [
+        {
+          "question": "What color is Joko's hat?",
+          "expected": "blue",
+          "raw_output": ",,,,,,,,,,,,",
+          "generated_ids": [
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15
+          ],
+          "correct": false
+        },
+        {
+          "question": "What color is Kiki's cup?",
+          "expected": "yellow",
+          "raw_output": ",,,,,,,,,,,,",
+          "generated_ids": [
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15
+          ],
+          "correct": false
+        }
+      ],
+      "both_correct": false
+    },
+    {
+      "id": "validation-group-00002-context-1",
+      "language": "en",
+      "context": "A black hat belongs to Joko. A yellow cup belongs to Kiki.",
+      "predictions": [
+        {
+          "question": "What color is Joko's hat?",
+          "expected": "black",
+          "raw_output": ",,,,,,,,,,,,",
+          "generated_ids": [
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15
+          ],
+          "correct": false
+        },
+        {
+          "question": "What color is Kiki's cup?",
+          "expected": "yellow",
+          "raw_output": ",,,,,,,,,,,,",
+          "generated_ids": [
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15
+          ],
+          "correct": false
+        }
+      ],
+      "both_correct": false
+    },
+    {
+      "id": "validation-group-00003-context-0",
+      "language": "id",
+      "context": "Ari memiliki buku hijau. Kiki memiliki sepatu hitam.",
+      "predictions": [
+        {
+          "question": "Apa warna buku milik Ari?",
+          "expected": "hijau",
+          "raw_output": ",,,,,,,,,,,,",
+          "generated_ids": [
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15
+          ],
+          "correct": false
+        },
+        {
+          "question": "Apa warna sepatu milik Kiki?",
+          "expected": "hitam",
+          "raw_output": ",,,,,,,,,,,,",
+          "generated_ids": [
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15
+          ],
+          "correct": false
+        }
+      ],
+      "both_correct": false
+    },
+    {
+      "id": "validation-group-00003-context-1",
+      "language": "id",
+      "context": "Ari memiliki buku putih. Kiki memiliki sepatu hitam.",
+      "predictions": [
+        {
+          "question": "Apa warna buku milik Ari?",
+          "expected": "putih",
+          "raw_output": ",,,,,,,,,,,,",
+          "generated_ids": [
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15
+          ],
+          "correct": false
+        },
+        {
+          "question": "Apa warna sepatu milik Kiki?",
+          "expected": "hitam",
+          "raw_output": ",,,,,,,,,,,,",
+          "generated_ids": [
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15
+          ],
+          "correct": false
+        }
+      ],
+      "both_correct": false
+    },
+    {
+      "id": "validation-group-00004-context-0",
+      "language": "en",
+      "context": "Gita carries a white bag. Iwan carries a yellow cup.",
+      "predictions": [
+        {
+          "question": "What color is Iwan's cup?",
+          "expected": "yellow",
+          "raw_output": ",,,,,,,,,,,,",
+          "generated_ids": [
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15
+          ],
+          "correct": false
+        },
+        {
+          "question": "What color is Gita's bag?",
+          "expected": "white",
+          "raw_output": ",,,,,,,,,,,,",
+          "generated_ids": [
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15
+          ],
+          "correct": false
+        }
+      ],
+      "both_correct": false
+    },
+    {
+      "id": "validation-group-00004-context-1",
+      "language": "en",
+      "context": "Gita carries a white bag. Iwan carries a red cup.",
+      "predictions": [
+        {
+          "question": "What color is Iwan's cup?",
+          "expected": "red",
+          "raw_output": ",,,,,,,,,,,,",
+          "generated_ids": [
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15
+          ],
+          "correct": false
+        },
+        {
+          "question": "What color is Gita's bag?",
+          "expected": "white",
+          "raw_output": ",,,,,,,,,,,,",
+          "generated_ids": [
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15
+          ],
+          "correct": false
+        }
+      ],
+      "both_correct": false
+    },
+    {
+      "id": "validation-group-00005-context-0",
+      "language": "id",
+      "context": "Kiki memiliki topi hijau. Iwan memiliki cangkir hitam.",
+      "predictions": [
+        {
+          "question": "Apa warna topi milik Kiki?",
+          "expected": "hijau",
+          "raw_output": ",,,,,,,,,,,,",
+          "generated_ids": [
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15
+          ],
+          "correct": false
+        },
+        {
+          "question": "Apa warna cangkir milik Iwan?",
+          "expected": "hitam",
+          "raw_output": ",,,,,,,,,,,,",
+          "generated_ids": [
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15
+          ],
+          "correct": false
+        }
+      ],
+      "both_correct": false
+    },
+    {
+      "id": "validation-group-00005-context-1",
+      "language": "id",
+      "context": "Kiki memiliki topi putih. Iwan memiliki cangkir hitam.",
+      "predictions": [
+        {
+          "question": "Apa warna topi milik Kiki?",
+          "expected": "putih",
+          "raw_output": ",,,,,,,,,,,,",
+          "generated_ids": [
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15
+          ],
+          "correct": false
+        },
+        {
+          "question": "Apa warna cangkir milik Iwan?",
+          "expected": "hitam",
+          "raw_output": ",,,,,,,,,,,,",
+          "generated_ids": [
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15
+          ],
+          "correct": false
+        }
+      ],
+      "both_correct": false
+    },
+    {
+      "id": "validation-group-00006-context-0",
+      "language": "en",
+      "context": "Ari has a yellow box. Kiki has a red shoe.",
+      "predictions": [
+        {
+          "question": "What color is Ari's box?",
+          "expected": "yellow",
+          "raw_output": ",,,,,,,,,,,,",
+          "generated_ids": [
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15
+          ],
+          "correct": false
+        },
+        {
+          "question": "What color is Kiki's shoe?",
+          "expected": "red",
+          "raw_output": ",,,,,,,,,,,,",
+          "generated_ids": [
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15
+          ],
+          "correct": false
+        }
+      ],
+      "both_correct": false
+    },
+    {
+      "id": "validation-group-00006-context-1",
+      "language": "en",
+      "context": "Ari has a blue box. Kiki has a red shoe.",
+      "predictions": [
+        {
+          "question": "What color is Ari's box?",
+          "expected": "blue",
+          "raw_output": ",,,,,,,,,,,,",
+          "generated_ids": [
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15
+          ],
+          "correct": false
+        },
+        {
+          "question": "What color is Kiki's shoe?",
+          "expected": "red",
+          "raw_output": ",,,,,,,,,,,,",
+          "generated_ids": [
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15
+          ],
+          "correct": false
+        }
+      ],
+      "both_correct": false
+    },
+    {
+      "id": "validation-group-00007-context-0",
+      "language": "id",
+      "context": "Iwan membawa cangkir putih. Bima membawa tas kuning.",
+      "predictions": [
+        {
+          "question": "Apa warna tas milik Bima?",
+          "expected": "kuning",
+          "raw_output": ",,,,,,,,,,,,",
+          "generated_ids": [
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15
+          ],
+          "correct": false
+        },
+        {
+          "question": "Apa warna cangkir milik Iwan?",
+          "expected": "putih",
+          "raw_output": ",,,,,,,,,,,,",
+          "generated_ids": [
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15
+          ],
+          "correct": false
+        }
+      ],
+      "both_correct": false
+    },
+    {
+      "id": "validation-group-00007-context-1",
+      "language": "id",
+      "context": "Iwan membawa cangkir putih. Bima membawa tas biru.",
+      "predictions": [
+        {
+          "question": "Apa warna tas milik Bima?",
+          "expected": "biru",
+          "raw_output": ",,,,,,,,,,,,",
+          "generated_ids": [
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15
+          ],
+          "correct": false
+        },
+        {
+          "question": "Apa warna cangkir milik Iwan?",
+          "expected": "putih",
+          "raw_output": ",,,,,,,,,,,,",
+          "generated_ids": [
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15
+          ],
+          "correct": false
+        }
+      ],
+      "both_correct": false
+    },
+    {
+      "id": "validation-group-00008-context-0",
+      "language": "en",
+      "context": "Bima carries a green shoe. Hana carries a red cup. Lina carries a black shoe.",
+      "predictions": [
+        {
+          "question": "What color is Lina's shoe?",
+          "expected": "black",
+          "raw_output": ",,,,,,,,,,,,",
+          "generated_ids": [
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15
+          ],
+          "correct": false
+        },
+        {
+          "question": "What color is Hana's cup?",
+          "expected": "red",
+          "raw_output": ",,,,,,,,,,,,",
+          "generated_ids": [
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15
+          ],
+          "correct": false
+        }
+      ],
+      "both_correct": false
+    },
+    {
+      "id": "validation-group-00008-context-1",
+      "language": "en",
+      "context": "Bima carries a green shoe. Hana carries a red cup. Lina carries a blue shoe.",
+      "predictions": [
+        {
+          "question": "What color is Lina's shoe?",
+          "expected": "blue",
+          "raw_output": ",,,,,,,,,,,,",
+          "generated_ids": [
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15
+          ],
+          "correct": false
+        },
+        {
+          "question": "What color is Hana's cup?",
+          "expected": "red",
+          "raw_output": ",,,,,,,,,,,,",
+          "generated_ids": [
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15
+          ],
+          "correct": false
+        }
+      ],
+      "both_correct": false
+    },
+    {
+      "id": "validation-group-00009-context-0",
+      "language": "id",
+      "context": "tas hitam itu milik Kiki. kotak merah itu milik Bima. buku hijau itu milik Dewi.",
+      "predictions": [
+        {
+          "question": "Apa warna tas milik Kiki?",
+          "expected": "hitam",
+          "raw_output": ",,,,,,,,,,,,",
+          "generated_ids": [
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15
+          ],
+          "correct": false
+        },
+        {
+          "question": "Apa warna kotak milik Bima?",
+          "expected": "merah",
+          "raw_output": ",,,,,,,,,,,,",
+          "generated_ids": [
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15
+          ],
+          "correct": false
+        }
+      ],
+      "both_correct": false
+    },
+    {
+      "id": "validation-group-00009-context-1",
+      "language": "id",
+      "context": "tas biru itu milik Kiki. kotak merah itu milik Bima. buku hijau itu milik Dewi.",
+      "predictions": [
+        {
+          "question": "Apa warna tas milik Kiki?",
+          "expected": "biru",
+          "raw_output": ",,,,,,,,,,,,",
+          "generated_ids": [
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15
+          ],
+          "correct": false
+        },
+        {
+          "question": "Apa warna kotak milik Bima?",
+          "expected": "merah",
+          "raw_output": ",,,,,,,,,,,,",
+          "generated_ids": [
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15
+          ],
+          "correct": false
+        }
+      ],
+      "both_correct": false
+    }
+  ],
+  "confirmation_sealed": true
+}

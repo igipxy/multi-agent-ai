@@ -1,0 +1,22 @@
+{
+  "task_input_tokens": {
+    "en": 92518,
+    "id": 92460
+  },
+  "task_supervised_answer_tokens": {
+    "en": 5369,
+    "id": 6940
+  },
+  "replay_input_tokens_by_prefix_provenance": {
+    "en": 35292,
+    "id": 26354,
+    "ambiguous_or_boundary": 14
+  },
+  "replay_windows": {
+    "en": 201,
+    "id": 165,
+    "ambiguous_or_boundary": 12
+  },
+  "method": "Exact 16-token prefix match against frozen train_en/train_id streams; ambiguous and cross-document windows remain unassigned",
+  "caveat": "A matched prefix cannot prove the entire replay window is monolingual."
+}

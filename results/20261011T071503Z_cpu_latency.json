@@ -1,0 +1,71 @@
+{
+  "timestamp_utc": "2026-10-11T07:15:17.972046+00:00",
+  "backend_requested": "cpu",
+  "model_path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-10-11\\project-build-my-own-ultra-efficient\\work\\models\\Qwen3.5-2B-Q4_K_M.gguf",
+  "model_sha256": "aaf42c8b7c3cab2bf3d69c355048d4a0ee9973d48f16c731c0520ee914699223",
+  "server_command": [
+    "C:\\Users\\Administrator\\AppData\\Local\\Microsoft\\WinGet\\Packages\\ggml.llamacpp_Microsoft.Winget.Source_8wekyb3d8bbwe\\llama-server.exe",
+    "-m",
+    "C:\\Users\\Administrator\\Documents\\Codex\\2026-10-11\\project-build-my-own-ultra-efficient\\work\\models\\Qwen3.5-2B-Q4_K_M.gguf",
+    "-ngl",
+    "0",
+    "-t",
+    "8",
+    "-c",
+    "2048",
+    "-fa",
+    "off",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "18089",
+    "--parallel",
+    "1",
+    "--no-cache-prompt",
+    "--no-webui"
+  ],
+  "startup_to_health_seconds": 3.5515226000006805,
+  "first_request_ttft_seconds": 0.44031600000016624,
+  "warm_request_ttft_median_seconds": 0.4514824999996563,
+  "spaced_request_ttft_median_seconds": 0.42531045000032464,
+  "process_peak_working_set_bytes": 1746735104,
+  "requests": [
+    {
+      "request_index": 1,
+      "ttft_visible_seconds": 0.44031600000016624,
+      "request_total_seconds": 0.9076113999999507,
+      "response": "7 plus 5 equals 12."
+    },
+    {
+      "request_index": 2,
+      "ttft_visible_seconds": 0.4488272999988112,
+      "request_total_seconds": 0.8871168999994552,
+      "response": "7 plus 5 equals 12."
+    },
+    {
+      "request_index": 3,
+      "ttft_visible_seconds": 0.45413770000050135,
+      "request_total_seconds": 0.9099953000004462,
+      "response": "7 plus 5 equals 12."
+    }
+  ],
+  "spaced_requests_after_3s_idle": [
+    {
+      "request_index": 4,
+      "ttft_visible_seconds": 0.42903690000093775,
+      "request_total_seconds": 0.8673235000005661,
+      "response": "7 plus 5 equals 12."
+    },
+    {
+      "request_index": 5,
+      "ttft_visible_seconds": 0.4215839999997115,
+      "request_total_seconds": 0.8573323000000528,
+      "response": "7 plus 5 equals 12."
+    }
+  ],
+  "limitations": [
+    "Startup-to-health includes process startup and model initialization, not only disk loading.",
+    "TTFT is first visible answer content over loopback HTTP, including network and chat-template overhead.",
+    "Peak working set is process memory; GPU shared memory is not measured here."
+  ]
+}

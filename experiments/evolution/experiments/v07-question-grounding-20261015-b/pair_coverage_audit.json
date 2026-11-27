@@ -1,0 +1,17 @@
+{
+  "a": {
+    "selected_question_pair_rows": 2880,
+    "rows_with_partner_in_same_batch": 2880,
+    "fraction": 1.0
+  },
+  "b": {
+    "selected_question_pair_rows": 2146,
+    "rows_with_partner_in_same_batch": 1554,
+    "fraction": 0.7241379310344828
+  },
+  "c": {
+    "selected_question_pair_rows": 2514,
+    "rows_with_partner_in_same_batch": 2166,
+    "fraction": 0.8615751789976134
+  }
+}

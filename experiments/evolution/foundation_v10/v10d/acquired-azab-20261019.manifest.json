@@ -1,0 +1,82 @@
+{
+  "work_id": "azab-dan-sengsara-1920-wikisource",
+  "requests_this_run": 17,
+  "bytes_transferred_this_run": 560762,
+  "chapters": [
+    {
+      "chapter": 1,
+      "revision": 26589,
+      "raw_sha256": "500d30c0403a43d39803b9f4424c126c2c2de5b09347654260ba6f221d36fe07",
+      "text_sha256": "5bd14a11f34bcae4111a82b33de223a88b537a308304439ce8ae564cc4688267",
+      "characters": 25329,
+      "url": "https://id.wikisource.org/w/index.php?title=Azab_dan_Sengsara/Bab_1&oldid=26589"
+    },
+    {
+      "chapter": 2,
+      "revision": 26591,
+      "raw_sha256": "e79bbb77af8a1a5024eb608bad0d6dbccf093f1fc3a59c1b5a5a1f363842f370",
+      "text_sha256": "85e92541e9f02e3c5e6ca0de0e2348fa5523ca329b8c4a30ab70cabedd55468a",
+      "characters": 31831,
+      "url": "https://id.wikisource.org/w/index.php?title=Azab_dan_Sengsara/Bab_2&oldid=26591"
+    },
+    {
+      "chapter": 3,
+      "revision": 26592,
+      "raw_sha256": "83634318a4ec6fa25ad0905987e887e3d3d09c5bbe02ac9f274cf0ad4f778a5c",
+      "text_sha256": "0d38ac5ef63d8ab6159b5a6c282e531160feda7f1ca3f1998ffb3c6ce61766c5",
+      "characters": 27866,
+      "url": "https://id.wikisource.org/w/index.php?title=Azab_dan_Sengsara/Bab_3&oldid=26592"
+    },
+    {
+      "chapter": 4,
+      "revision": 30785,
+      "raw_sha256": "cfeac0ce817bb3d7b9097b88d5d4c25d1d36e52d11c508cdc933b37f02e177c2",
+      "text_sha256": "21f76734fcbb38f96d2f6c41badcf8f99c7c542708422f9c7178742b807a0327",
+      "characters": 50158,
+      "url": "https://id.wikisource.org/w/index.php?title=Azab_dan_Sengsara/Bab_4&oldid=30785"
+    },
+    {
+      "chapter": 5,
+      "revision": 26594,
+      "raw_sha256": "40fdfc964ec609394a2e33d2fca9db404852e7b09a8ca8443710a2cb0f1ffe1d",
+      "text_sha256": "df14904a5c7d7cf07c54f28eebbbff3c02c91a2613a24a98bd840261d4ce1973",
+      "characters": 57217,
+      "url": "https://id.wikisource.org/w/index.php?title=Azab_dan_Sengsara/Bab_5&oldid=26594"
+    },
+    {
+      "chapter": 6,
+      "revision": 43973,
+      "raw_sha256": "e14b24a46159d900f7169b860fe0da2228e8a4dff0594f2e413716cb9640be94",
+      "text_sha256": "b5b1218e8cd90722ab9ce64d4914414833b54ba00116df195f13dfa1155df643",
+      "characters": 53730,
+      "url": "https://id.wikisource.org/w/index.php?title=Azab_dan_Sengsara/Bab_6&oldid=43973"
+    },
+    {
+      "chapter": 7,
+      "revision": 43974,
+      "raw_sha256": "cb5ef1a41d7f2044cf3953f44829ecf4f74e52c10c46bbbdf6a038f606851657",
+      "text_sha256": "9935d10cda84ee66525a91c39dbda536ff6d7438488c26f04738273fcadd6c1d",
+      "characters": 14701,
+      "url": "https://id.wikisource.org/w/index.php?title=Azab_dan_Sengsara/Bab_7&oldid=43974"
+    },
+    {
+      "chapter": 8,
+      "revision": 43975,
+      "raw_sha256": "2727376a2b458639a5939936a71dc4cfc9703d9d89daf6835bbd3967d6ca9e67",
+      "text_sha256": "626c6b7c780042791f46083a5c495089cb87ad0f210455debb6a2a18db501da1",
+      "characters": 21031,
+      "url": "https://id.wikisource.org/w/index.php?title=Azab_dan_Sengsara/Bab_8&oldid=43975"
+    },
+    {
+      "chapter": 9,
+      "revision": 26598,
+      "raw_sha256": "0db0769f431356ec065b450ee11e721c97f5e3e2642fb2019e6cd55bd11da01a",
+      "text_sha256": "78f28cc3297ca4c332a4200fb89228d5e61582dfde10d44e30397b976a90495a",
+      "characters": 3449,
+      "url": "https://id.wikisource.org/w/index.php?title=Azab_dan_Sengsara/Bab_9&oldid=26598"
+    }
+  ],
+  "output_sha256": "9ef3efb7660de17c002912447e03e59a8f87183cb0801b1019bf6da1a55a23ca",
+  "source": "Indonesian Wikisource official API",
+  "license_note": "Original work PD Indonesia; site transcription CC BY-SA 4.0; preserve revision/history URLs and cleaning notice"
+}

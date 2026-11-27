@@ -1,0 +1,14 @@
+{
+  "selected": "a",
+  "rule": "validation paired, answerable, overall; ties favor A",
+  "a": [
+    0.725,
+    0.85,
+    0.88
+  ],
+  "b": [
+    0.5,
+    0.725,
+    0.78
+  ]
+}

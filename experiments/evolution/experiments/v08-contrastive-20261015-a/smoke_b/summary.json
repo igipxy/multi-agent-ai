@@ -1,0 +1,63 @@
+{
+  "status": "complete",
+  "checkpoint": "C:\\Users\\Administrator\\Documents\\Codex\\2026-10-11\\project-build-my-own-ultra-efficient\\outputs\\ultra-efficient-llm-lab\\experiments\\evolution\\experiments\\v08-contrastive-20261015-a\\smoke_b\\step_000005.pt",
+  "checkpoint_sha256": "6448c59e86164a16b4f0f31fc3419e257595ba3cf79092c13487f6d343fbc439",
+  "checkpoint_bytes": 63944579,
+  "steps": 5,
+  "duration_seconds": 4.525657299996965,
+  "task_tokens": 3806,
+  "prose_tokens": 1269,
+  "processed_tokens": 5075,
+  "negative_scoring_tokens": 3006,
+  "supervised_answer_tokens": 257,
+  "complete_pairs": 30,
+  "unique_pair_groups": 28,
+  "pair_completeness": 1.0,
+  "tokens_per_second": 1121.3840694485204,
+  "peak_rss_bytes": 919461888,
+  "plan_sha256": "c8c2f103002bd99ad1ce62a77e6cc9dcac6beffc9022ec87bb7840eeaa99d11a",
+  "settings": {
+    "steps": 5,
+    "seed": 808,
+    "threads": 8,
+    "lr": 0.0003,
+    "max_seconds": 600.0,
+    "prose_ratio": 0.25,
+    "prose_loss_weight": 0.25,
+    "contrast_weight": 0.5,
+    "contrast_temperature": 1.0,
+    "plan_sha256": "c8c2f103002bd99ad1ce62a77e6cc9dcac6beffc9022ec87bb7840eeaa99d11a",
+    "source_sha256": "52e044a21bb89236c2e4e6d75549b5beb65b0669e06be4a01b87a25d8c6f2bd5",
+    "optimizer_reset": true
+  },
+  "curve": [
+    {
+      "step": 1,
+      "train_answer_loss": 7.878839492797852,
+      "train_contrast_loss": 0.4310480058193207,
+      "train_mean_margin": 0.0075734457932412624,
+      "validation_answer_loss": 6.9781786872189375,
+      "task_tokens": 732,
+      "prose_tokens": 244,
+      "negative_scoring_tokens": 577,
+      "supervised_answer_tokens": 52,
+      "complete_pairs": 6,
+      "elapsed_seconds": 1.5157392999972217,
+      "peak_rss_bytes": 859643904
+    },
+    {
+      "step": 5,
+      "train_answer_loss": 5.774481296539307,
+      "train_contrast_loss": 0.34632471203804016,
+      "train_mean_margin": 0.0226820707321167,
+      "validation_answer_loss": 5.756559975808167,
+      "task_tokens": 3806,
+      "prose_tokens": 1269,
+      "negative_scoring_tokens": 3006,
+      "supervised_answer_tokens": 257,
+      "complete_pairs": 30,
+      "elapsed_seconds": 4.455958399998053,
+      "peak_rss_bytes": 919461888
+    }
+  ]
+}

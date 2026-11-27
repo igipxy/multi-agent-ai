@@ -1,0 +1,77 @@
+{
+  "offline_guard": "Parent Qt process restricted to loopback sockets",
+  "tiny_initial_load": {
+    "type": "ready",
+    "context_length": 128,
+    "parameter_count": 937472,
+    "load_seconds": 0.050056799999765644,
+    "checkpoint_bytes": 11298115,
+    "peak_ram_bytes": 236687360,
+    "model_switch_seconds": 3.308640000000196,
+    "warning_visible": true
+  },
+  "tiny_chat": {
+    "response": "\n\n\n\n““\n“ a\n\n“s a\n\nI\n\n“\n“\nI",
+    "stopped": false,
+    "ttft_visible_seconds": 0.03356320000057167,
+    "usage": {
+      "generated_tokens": 24,
+      "generation_seconds": 0.04723429999921791,
+      "peak_ram_bytes": 262303744,
+      "prompt_tokens": 4,
+      "stopped": false,
+      "tokens_per_second": 508.1053387135489,
+      "truncated_prompt_tokens": 0,
+      "type": "done"
+    },
+    "wall_seconds": 0.052236500000617525,
+    "ui_visible_ttft_seconds": 0.04004739999982121
+  },
+  "history_reopened": true,
+  "tiny_stop": {
+    "response": " of the\n\n\n\n\n“\n\n\n“s",
+    "stopped": true,
+    "ttft_visible_seconds": 0.006351999999424152,
+    "usage": {
+      "generated_tokens": 13,
+      "generation_seconds": 0.05565999999998894,
+      "peak_ram_bytes": 262307840,
+      "prompt_tokens": 7,
+      "stopped": true,
+      "tokens_per_second": 233.5609054977108,
+      "truncated_prompt_tokens": 0,
+      "type": "done"
+    },
+    "wall_seconds": 0.06063799999992625,
+    "ui_visible_ttft_seconds": 0.04349709999951301
+  },
+  "qwen_switch_seconds": 18.41362669999944,
+  "tiny_released_for_qwen": true,
+  "qwen_chat": {
+    "response": "Ready.",
+    "server_timings": {
+      "cache_n": 0,
+      "predicted_ms": 65.101,
+      "predicted_n": 3,
+      "predicted_per_second": 30.721494293482436,
+      "predicted_per_token_ms": 32.5505,
+      "prompt_ms": 149.74,
+      "prompt_n": 18,
+      "prompt_per_second": 120.20836115934286,
+      "prompt_per_token_ms": 8.318888888888889
+    },
+    "stopped": false,
+    "ttft_visible_seconds": 0.22341860000051383,
+    "usage": null,
+    "wall_seconds": 0.3480680000002394,
+    "ui_visible_ttft_seconds": 0.23096320000058768
+  },
+  "qwen_process_peak_bytes": 1426776064,
+  "tiny_reload_seconds": 3.563032499999281,
+  "qwen_released_for_tiny": true,
+  "gui_process_peak_bytes": 76738560,
+  "shutdown": {
+    "tiny_stopped": true,
+    "qwen_stopped": true
+  }
+}

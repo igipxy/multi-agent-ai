@@ -1,0 +1,122 @@
+{
+  "baseline": {
+    "en": {
+      "pairs": 100,
+      "both_correct": 0,
+      "changed_answer": 32,
+      "wilson_95": [
+        0.0,
+        0.03699480747600191
+      ]
+    },
+    "id": {
+      "pairs": 100,
+      "both_correct": 0,
+      "changed_answer": 12,
+      "wilson_95": [
+        0.0,
+        0.03699480747600191
+      ]
+    }
+  },
+  "v06_a": {
+    "en": {
+      "pairs": 100,
+      "both_correct": 4,
+      "changed_answer": 9,
+      "wilson_95": [
+        0.015663050551848016,
+        0.09837217232607373
+      ]
+    },
+    "id": {
+      "pairs": 100,
+      "both_correct": 5,
+      "changed_answer": 16,
+      "wilson_95": [
+        0.02154336145631356,
+        0.11175196527208817
+      ]
+    }
+  },
+  "v06_b": {
+    "en": {
+      "pairs": 100,
+      "both_correct": 5,
+      "changed_answer": 19,
+      "wilson_95": [
+        0.02154336145631356,
+        0.11175196527208817
+      ]
+    },
+    "id": {
+      "pairs": 100,
+      "both_correct": 4,
+      "changed_answer": 14,
+      "wilson_95": [
+        0.015663050551848016,
+        0.09837217232607373
+      ]
+    }
+  },
+  "arm_a": {
+    "en": {
+      "pairs": 100,
+      "both_correct": 7,
+      "changed_answer": 19,
+      "wilson_95": [
+        0.034318824364064096,
+        0.13749671006529757
+      ]
+    },
+    "id": {
+      "pairs": 100,
+      "both_correct": 11,
+      "changed_answer": 27,
+      "wilson_95": [
+        0.06254131955225126,
+        0.18631463027903022
+      ]
+    }
+  },
+  "arm_b": {
+    "en": {
+      "pairs": 100,
+      "both_correct": 9,
+      "changed_answer": 23,
+      "wilson_95": [
+        0.04807199516388488,
+        0.16226374696643667
+      ]
+    },
+    "id": {
+      "pairs": 100,
+      "both_correct": 2,
+      "changed_answer": 23,
+      "wilson_95": [
+        0.005501852234968185,
+        0.07001316294199365
+      ]
+    }
+  },
+  "arm_c": {
+    "en": {
+      "pairs": 100,
+      "both_correct": 5,
+      "changed_answer": 25,
+      "wilson_95": [
+        0.02154336145631356,
+        0.11175196527208817
+      ]
+    },
+    "id": {
+      "pairs": 100,
+      "both_correct": 4,
+      "changed_answer": 16,
+      "wilson_95": [
+        0.015663050551848016,
+        0.09837217232607373
+      ]
+    }
+  }
+}

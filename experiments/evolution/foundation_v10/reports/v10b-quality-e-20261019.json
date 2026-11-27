@@ -1,0 +1,76 @@
+{
+  "manifest_sha256": "1ab391f45e994f628fc657e1cd4682d4f09c49288fbbf4d540632973f50c47ee",
+  "train_split_sha256": "dc07ecd0afebffcbc4ad4567cf4c24c99ef452d27a6ae420b6b914fe749380aa",
+  "tokenizer_sha256": "1e9df5bd540ded96f2632c5502d01b0af5bd95ed9684f934d252814714e5bb31",
+  "tokenizer_count_note": "Document encodings omit packed end-of-document separators; compare packed totals separately.",
+  "genre_language_counts": {
+    "empty_parentheses": 133,
+    "en:encyclopedia:characters": 3529962,
+    "en:encyclopedia:documents": 3253,
+    "en:encyclopedia:tokens": 961413,
+    "en:narrative:characters": 149784,
+    "en:narrative:documents": 37,
+    "en:narrative:tokens": 49435,
+    "id:encyclopedia:characters": 3256014,
+    "id:encyclopedia:documents": 2835,
+    "id:encyclopedia:tokens": 789851
+  },
+  "genre_token_proportions": {
+    "en:encyclopedia": 0.5339109978958171,
+    "id:encyclopedia": 0.43863577421878946,
+    "en:narrative": 0.027453227885393394
+  },
+  "train_only_samples": {
+    "en:encyclopedia": [
+      {
+        "document_id": "wiki:en:39",
+        "url": "https://en.wikipedia.org/wiki/Albedo",
+        "preview": "Albedo () (, meaning 'whiteness') is the measure of the diffuse reflection of solar radiation out of the total solar radiation received by an astronomical body (e.g. a planet like Earth). It is dimensionless and measured on a scale from 0 ("
+      },
+      {
+        "document_id": "wiki:en:290",
+        "url": "https://en.wikipedia.org/wiki/A",
+        "preview": "A (named , plural \"As\", \"A's\", \"a\"s, \"a's\" or \"aes\") is the first letter and the first vowel of the modern English alphabet and the ISO basic Latin alphabet. It is similar to the Ancient Greek letter alpha, from which it derives. The upperc"
+      },
+      {
+        "document_id": "wiki:en:303",
+        "url": "https://en.wikipedia.org/wiki/Alabama",
+        "preview": "Alabama is a state in the southeastern region of the United States. It is bordered by Tennessee to the north, Georgia to the east, Florida and the Gulf of Mexico to the south, and Mississippi to the west. Alabama is the 30th largest by area"
+      }
+    ],
+    "id:encyclopedia": [
+      {
+        "document_id": "wiki:id:1",
+        "url": "https://id.wikipedia.org/wiki/Asam_deoksiribonukleat",
+        "preview": "Asam deoksiribonukleat, lebih dikenal dengan singkatan DNA (bahasa Inggris: \"deoxyribonucleic acid\"), adalah sejenis biomolekul yang menyimpan dan menyandi instruksi-instruksi genetika setiap organisme dan banyak jenis virus. Instruksi-inst"
+      },
+      {
+        "document_id": "wiki:id:4",
+        "url": "https://id.wikipedia.org/wiki/Azhar_Mansor",
+        "preview": "Datuk Azhar Mansor adalah orang Malaysia pertama yang berhasil mengelilingi dunia dengan berlayar. Mulanya ia merencanakan untuk melakukan pelayaran tersebut dalam waktu kurang dari 100 hari, tetapi ia menghadapi masalah dengan tiang layar "
+      },
+      {
+        "document_id": "wiki:id:5",
+        "url": "https://id.wikipedia.org/wiki/Arkeologi",
+        "preview": "Arkeologi atau ilmu kepurbakalaan berasal dari bahasa Indonesia , \"archaeo\" yang berarti \"kuno\" dan \"logos\", \"ilmu\". Nama alternatif arkeologi adalah ilmu sejarah kebudayaan material. Arkeologi adalah ilmu yang mempelajari kebudayaan (manus"
+      }
+    ],
+    "en:narrative": [
+      {
+        "document_id": "gutenberg:11:1",
+        "url": "https://www.gutenberg.org/ebooks/11",
+        "preview": "[Illustration]\n\nAlice’s Adventures in Wonderland\n\nby Lewis Carroll\n\nTHE MILLENNIUM FULCRUM EDITION 3.0\n\nContents\n\n CHAPTER I. Down the Rabbit-Hole\n CHAPTER II. The Pool of Tears\n CHAPTER III. A Caucus-Race and a Long Tale\n CHAPTER IV. The R"
+      },
+      {
+        "document_id": "gutenberg:11:2",
+        "url": "https://www.gutenberg.org/ebooks/11",
+        "preview": "Down, down, down. There was nothing else to do, so Alice soon began\ntalking again. “Dinah’ll miss me very much to-night, I should think!”\n(Dinah was the cat.) “I hope they’ll remember her saucer of milk at\ntea-time. Dinah my dear! I wish yo"
+      },
+      {
+        "document_id": "gutenberg:11:3",
+        "url": "https://www.gutenberg.org/ebooks/11",
+        "preview": "However, this bottle was _not_ marked “poison,” so Alice ventured to\ntaste it, and finding it very nice, (it had, in fact, a sort of mixed\nflavour of cherry-tart, custard, pine-apple, roast turkey, toffee, and\nhot buttered toast,) she very "
+      }
+    ]
+  }
+}

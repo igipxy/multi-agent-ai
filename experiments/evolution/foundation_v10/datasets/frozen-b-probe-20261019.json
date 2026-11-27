@@ -1,0 +1,18 @@
+{
+  "id": "v10-foundation-20261019-b-probe",
+  "study_config_sha256": "366aa17c578fd0d7e8490bdb5a50176722ec490d6ed634377ab3decb9474c536",
+  "corpus_manifest_sha256": "58196bb193ff829a2da173f38c25955d3c49754cf08356484e0193fd370253d9",
+  "tokenizer_sha256": "efa3d21569f694d76dcfc749e666281b7592c1b9ed46713b1f725cf3f92c01c8",
+  "prose_validation_sha256": {
+    "en": "48e956a879a493279c1543cc56cbdc6a8064bdc17e4bf191c0bd53655b408aca",
+    "id": "8ef685b07622855f3e13458105adcda50bd70b6585483988e192b88949fd513b"
+  },
+  "prose_test_sha256": {
+    "en": "82c856085ff5ae277801e7cabfb6572b2d9d7634067f70835ea91c6e857f12e6",
+    "id": "4739491629554608da43ad60d8212f78a1b1cdb9bf526b44a12d75e03359065b"
+  },
+  "context_rows_manifest_sha256": "111a9a7bf072e9497439bb444e894e931d765082743a8928c3c9c16a69b7099a",
+  "context_pairs_manifest_sha256": "284f90b527c2decd4d35fda915f7d2f82d147bf9de3fa292e2fee1b003eeae2e",
+  "confirmation_sealed": true,
+  "selection_policy": "Validation only: prefer lower mean bilingual held-out loss; require each language not worse than 5M by more than 0.05 for larger-model practical recommendation; contextual accuracy, RAM and speed are independent costs. Open test once after selection. No desktop promotion."
+}

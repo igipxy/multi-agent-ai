@@ -1,0 +1,14 @@
+{
+  "evolution": {
+    "exit_code": 0,
+    "output": "..............                                                           [100%]\n14 passed in 4.26s\n"
+  },
+  "tinylm": {
+    "exit_code": 0,
+    "output": "...........................                                              [100%]\n27 passed in 6.41s\n"
+  },
+  "desktop": {
+    "exit_code": 0,
+    "output": "----------------------------------------------------------------------\nRan 20 tests in 10.964s\n\nOK\n"
+  }
+}

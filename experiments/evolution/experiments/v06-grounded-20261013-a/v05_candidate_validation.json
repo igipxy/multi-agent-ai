@@ -1,0 +1,3959 @@
+{
+  "checkpoint": "C:\\Users\\Administrator\\Documents\\Codex\\2026-10-11\\project-build-my-own-ultra-efficient\\outputs\\ultra-efficient-llm-lab\\experiments\\evolution\\experiments\\evolution-v05-cycle-20261013-a\\training\\step_000120.pt",
+  "load_seconds": 0.19513459999984661,
+  "checkpoint_bytes": 63944771,
+  "duration_seconds": 4.137020599999914,
+  "inference_tokens_per_second_median": 152.35928354060408,
+  "settings": {
+    "greedy": true,
+    "max_new_tokens": 12,
+    "stop_on_eod": true,
+    "threads": 8
+  },
+  "summary": {
+    "all": {
+      "n": 100,
+      "correct": 20,
+      "accuracy": 0.2,
+      "wilson_95": [
+        0.1333659225590988,
+        0.28883096192650237
+      ],
+      "exact": 0,
+      "empty": 0,
+      "invalid": 28,
+      "unknown_predictions": 72,
+      "references": {
+        "always_unknown": 20,
+        "most_common": 13,
+        "first_attribute": 60,
+        "last_attribute": 68,
+        "lexical": 80
+      }
+    },
+    "validation": {
+      "n": 100,
+      "correct": 20,
+      "accuracy": 0.2,
+      "wilson_95": [
+        0.1333659225590988,
+        0.28883096192650237
+      ],
+      "exact": 0,
+      "empty": 0,
+      "invalid": 28,
+      "unknown_predictions": 72,
+      "references": {
+        "always_unknown": 20,
+        "most_common": 13,
+        "first_attribute": 60,
+        "last_attribute": 68,
+        "lexical": 80
+      }
+    },
+    "validation_en": {
+      "n": 50,
+      "correct": 10,
+      "accuracy": 0.2,
+      "wilson_95": [
+        0.11243629945973886,
+        0.3303737210448524
+      ],
+      "exact": 0,
+      "empty": 0,
+      "invalid": 0,
+      "unknown_predictions": 50,
+      "references": {
+        "always_unknown": 10,
+        "most_common": 7,
+        "first_attribute": 32,
+        "last_attribute": 32,
+        "lexical": 40
+      }
+    },
+    "validation_id": {
+      "n": 50,
+      "correct": 10,
+      "accuracy": 0.2,
+      "wilson_95": [
+        0.11243629945973886,
+        0.3303737210448524
+      ],
+      "exact": 0,
+      "empty": 0,
+      "invalid": 28,
+      "unknown_predictions": 22,
+      "references": {
+        "always_unknown": 10,
+        "most_common": 6,
+        "first_attribute": 28,
+        "last_attribute": 36,
+        "lexical": 40
+      }
+    },
+    "validation_answerable": {
+      "n": 80,
+      "correct": 0,
+      "accuracy": 0.0,
+      "wilson_95": [
+        0.0,
+        0.0458197362645751
+      ],
+      "exact": 0,
+      "empty": 0,
+      "invalid": 28,
+      "unknown_predictions": 52,
+      "references": {
+        "always_unknown": 0,
+        "most_common": 13,
+        "first_attribute": 60,
+        "last_attribute": 68,
+        "lexical": 80
+      }
+    },
+    "validation_missing": {
+      "n": 20,
+      "correct": 20,
+      "accuracy": 1.0,
+      "wilson_95": [
+        0.8388698745050667,
+        1.0
+      ],
+      "exact": 0,
+      "empty": 0,
+      "invalid": 0,
+      "unknown_predictions": 20,
+      "references": {
+        "always_unknown": 20,
+        "most_common": 0,
+        "first_attribute": 0,
+        "last_attribute": 0,
+        "lexical": 0
+      }
+    },
+    "validation_level1": {
+      "n": 24,
+      "correct": 0,
+      "accuracy": 0.0,
+      "wilson_95": [
+        0.0,
+        0.13798057582897535
+      ],
+      "exact": 0,
+      "empty": 0,
+      "invalid": 2,
+      "unknown_predictions": 22,
+      "references": {
+        "always_unknown": 0,
+        "most_common": 4,
+        "first_attribute": 24,
+        "last_attribute": 24,
+        "lexical": 24
+      }
+    },
+    "validation_level2": {
+      "n": 24,
+      "correct": 0,
+      "accuracy": 0.0,
+      "wilson_95": [
+        0.0,
+        0.13798057582897535
+      ],
+      "exact": 0,
+      "empty": 0,
+      "invalid": 10,
+      "unknown_predictions": 14,
+      "references": {
+        "always_unknown": 0,
+        "most_common": 4,
+        "first_attribute": 24,
+        "last_attribute": 24,
+        "lexical": 24
+      }
+    },
+    "validation_level3": {
+      "n": 32,
+      "correct": 0,
+      "accuracy": 0.0,
+      "wilson_95": [
+        0.0,
+        0.1071827150573635
+      ],
+      "exact": 0,
+      "empty": 0,
+      "invalid": 16,
+      "unknown_predictions": 16,
+      "references": {
+        "always_unknown": 0,
+        "most_common": 5,
+        "first_attribute": 12,
+        "last_attribute": 20,
+        "lexical": 32
+      }
+    },
+    "validation_level4": {
+      "n": 20,
+      "correct": 20,
+      "accuracy": 1.0,
+      "wilson_95": [
+        0.8388698745050667,
+        1.0
+      ],
+      "exact": 0,
+      "empty": 0,
+      "invalid": 0,
+      "unknown_predictions": 20,
+      "references": {
+        "always_unknown": 20,
+        "most_common": 0,
+        "first_attribute": 0,
+        "last_attribute": 0,
+        "lexical": 0
+      }
+    },
+    "validation_pairs": {
+      "n": 40,
+      "both_correct": 0,
+      "paired_accuracy": 0.0,
+      "changed_answer": 8,
+      "changed_fraction": 0.2
+    }
+  },
+  "prose": {
+    "en": {
+      "loss": 6.735351204872131,
+      "perplexity": 841.639019911649,
+      "tokens": 8192
+    },
+    "id": {
+      "loss": 7.114805817604065,
+      "perplexity": 1230.0447349757337,
+      "tokens": 8192
+    }
+  },
+  "samples": [
+    {
+      "prompt": "The small dog walked",
+      "raw_output": " the\najar<|endofdoc|>"
+    },
+    {
+      "prompt": "Pada pagi hari",
+      "raw_output": ".\n\n\nKoki<|endofdoc|>"
+    }
+  ],
+  "rows": [
+    {
+      "id": "validation-00000",
+      "split": "validation",
+      "language": "en",
+      "level": 1,
+      "pair_id": "validation-pair-00000",
+      "variant": 0,
+      "prompt": "<|user|>Context: Iwan found a shoe colored red next to Lina's hat.\nQuestion: What color is the shoe that Iwan sees?\nAnswer:<|assistant|>",
+      "expected": "red",
+      "raw_output": "unknown<|endofdoc|>",
+      "generated_ids": [
+        285,
+        5209,
+        0
+      ],
+      "seconds": 0.024116100000128426,
+      "normalized_output": "unknown",
+      "normalized_correct": false,
+      "exact_correct": false,
+      "predicted_unknown": true,
+      "empty": false,
+      "invalid": false,
+      "references": {
+        "always_unknown": false,
+        "most_common": true,
+        "first_attribute": true,
+        "last_attribute": true,
+        "lexical": true
+      },
+      "logits": {
+        "first_answer_token_probability": 0.004602472297847271,
+        "first_unknown_token_probability": 0.19592329859733582,
+        "first_token_entropy_nats": 4.563774108886719,
+        "prompt_tokens": 47,
+        "answer_token_count": 1
+      }
+    },
+    {
+      "id": "validation-00001",
+      "split": "validation",
+      "language": "en",
+      "level": 1,
+      "pair_id": "validation-pair-00000",
+      "variant": 1,
+      "prompt": "<|user|>Context: Iwan found a shoe colored yellow next to Lina's hat.\nQuestion: What color is the shoe that Iwan sees?\nAnswer:<|assistant|>",
+      "expected": "yellow",
+      "raw_output": "unknown<|endofdoc|>",
+      "generated_ids": [
+        285,
+        5209,
+        0
+      ],
+      "seconds": 0.02064210000003186,
+      "normalized_output": "unknown",
+      "normalized_correct": false,
+      "exact_correct": false,
+      "predicted_unknown": true,
+      "empty": false,
+      "invalid": false,
+      "references": {
+        "always_unknown": false,
+        "most_common": false,
+        "first_attribute": true,
+        "last_attribute": true,
+        "lexical": true
+      },
+      "logits": {
+        "first_answer_token_probability": 0.02282533049583435,
+        "first_unknown_token_probability": 0.2499368041753769,
+        "first_token_entropy_nats": 4.611265659332275,
+        "prompt_tokens": 48,
+        "answer_token_count": 2
+      }
+    },
+    {
+      "id": "validation-00002",
+      "split": "validation",
+      "language": "id",
+      "level": 1,
+      "pair_id": "validation-pair-00001",
+      "variant": 0,
+      "prompt": "<|user|>Context: Fajar berkata tas itu berwarna biru di dekat buku milik Ari.\nQuestion: Apa warna tas yang dilihat Fajar?\nAnswer:<|assistant|>",
+      "expected": "biru",
+      "raw_output": "tidak diketahui<|endofdoc|>",
+      "generated_ids": [
+        6552,
+        3021,
+        0
+      ],
+      "seconds": 0.019667799999979252,
+      "normalized_output": "tidak diketahui",
+      "normalized_correct": false,
+      "exact_correct": false,
+      "predicted_unknown": true,
+      "empty": false,
+      "invalid": false,
+      "references": {
+        "always_unknown": false,
+        "most_common": false,
+        "first_attribute": true,
+        "last_attribute": true,
+        "lexical": true
+      },
+      "logits": {
+        "first_answer_token_probability": 0.012956769205629826,
+        "first_unknown_token_probability": 0.15537191927433014,
+        "first_token_entropy_nats": 5.4126410484313965,
+        "prompt_tokens": 46,
+        "answer_token_count": 3
+      }
+    },
+    {
+      "id": "validation-00003",
+      "split": "validation",
+      "language": "id",
+      "level": 1,
+      "pair_id": "validation-pair-00001",
+      "variant": 1,
+      "prompt": "<|user|>Context: Fajar berkata tas itu berwarna hitam di dekat buku milik Ari.\nQuestion: Apa warna tas yang dilihat Fajar?\nAnswer:<|assistant|>",
+      "expected": "hitam",
+      "raw_output": "tidak diketahui<|endofdoc|>",
+      "generated_ids": [
+        6552,
+        3021,
+        0
+      ],
+      "seconds": 0.019880999999941196,
+      "normalized_output": "tidak diketahui",
+      "normalized_correct": false,
+      "exact_correct": false,
+      "predicted_unknown": true,
+      "empty": false,
+      "invalid": false,
+      "references": {
+        "always_unknown": false,
+        "most_common": false,
+        "first_attribute": true,
+        "last_attribute": true,
+        "lexical": true
+      },
+      "logits": {
+        "first_answer_token_probability": 0.0289640873670578,
+        "first_unknown_token_probability": 0.14696010947227478,
+        "first_token_entropy_nats": 5.398341655731201,
+        "prompt_tokens": 46,
+        "answer_token_count": 3
+      }
+    },
+    {
+      "id": "validation-00004",
+      "split": "validation",
+      "language": "en",
+      "level": 1,
+      "pair_id": "validation-pair-00002",
+      "variant": 0,
+      "prompt": "<|user|>Context: Fajar found a cup colored blue next to Dewi's box.\nQuestion: What color is the cup that Fajar sees?\nAnswer:<|assistant|>",
+      "expected": "blue",
+      "raw_output": "unknown<|endofdoc|>",
+      "generated_ids": [
+        285,
+        5209,
+        0
+      ],
+      "seconds": 0.020099399999935486,
+      "normalized_output": "unknown",
+      "normalized_correct": false,
+      "exact_correct": false,
+      "predicted_unknown": true,
+      "empty": false,
+      "invalid": false,
+      "references": {
+        "always_unknown": false,
+        "most_common": false,
+        "first_attribute": true,
+        "last_attribute": true,
+        "lexical": true
+      },
+      "logits": {
+        "first_answer_token_probability": 0.008631608448922634,
+        "first_unknown_token_probability": 0.2683965265750885,
+        "first_token_entropy_nats": 4.606006622314453,
+        "prompt_tokens": 48,
+        "answer_token_count": 2
+      }
+    },
+    {
+      "id": "validation-00005",
+      "split": "validation",
+      "language": "en",
+      "level": 1,
+      "pair_id": "validation-pair-00002",
+      "variant": 1,
+      "prompt": "<|user|>Context: Fajar found a cup colored black next to Dewi's box.\nQuestion: What color is the cup that Fajar sees?\nAnswer:<|assistant|>",
+      "expected": "black",
+      "raw_output": "unknown<|endofdoc|>",
+      "generated_ids": [
+        285,
+        5209,
+        0
+      ],
+      "seconds": 0.020305500000176835,
+      "normalized_output": "unknown",
+      "normalized_correct": false,
+      "exact_correct": false,
+      "predicted_unknown": true,
+      "empty": false,
+      "invalid": false,
+      "references": {
+        "always_unknown": false,
+        "most_common": false,
+        "first_attribute": true,
+        "last_attribute": true,
+        "lexical": true
+      },
+      "logits": {
+        "first_answer_token_probability": 0.006566107738763094,
+        "first_unknown_token_probability": 0.19503165781497955,
+        "first_token_entropy_nats": 4.58457612991333,
+        "prompt_tokens": 47,
+        "answer_token_count": 2
+      }
+    },
+    {
+      "id": "validation-00006",
+      "split": "validation",
+      "language": "id",
+      "level": 2,
+      "pair_id": "validation-pair-00003",
+      "variant": 0,
+      "prompt": "<|user|>Context: Di dekat topi milik Kiki, Bima melihat buku hijau.\nQuestion: Apa warna buku yang dilihat Bima?\nAnswer:<|assistant|>",
+      "expected": "hijau",
+      "raw_output": "tidak diketahui<|endofdoc|>",
+      "generated_ids": [
+        6552,
+        3021,
+        0
+      ],
+      "seconds": 0.019186200000149256,
+      "normalized_output": "tidak diketahui",
+      "normalized_correct": false,
+      "exact_correct": false,
+      "predicted_unknown": true,
+      "empty": false,
+      "invalid": false,
+      "references": {
+        "always_unknown": false,
+        "most_common": false,
+        "first_attribute": true,
+        "last_attribute": true,
+        "lexical": true
+      },
+      "logits": {
+        "first_answer_token_probability": 0.020412353798747063,
+        "first_unknown_token_probability": 0.2129838615655899,
+        "first_token_entropy_nats": 5.617915630340576,
+        "prompt_tokens": 41,
+        "answer_token_count": 3
+      }
+    },
+    {
+      "id": "validation-00007",
+      "split": "validation",
+      "language": "id",
+      "level": 2,
+      "pair_id": "validation-pair-00003",
+      "variant": 1,
+      "prompt": "<|user|>Context: Di dekat topi milik Kiki, Bima melihat buku putih.\nQuestion: Apa warna buku yang dilihat Bima?\nAnswer:<|assistant|>",
+      "expected": "putih",
+      "raw_output": "tidak diketahui<|endofdoc|>",
+      "generated_ids": [
+        6552,
+        3021,
+        0
+      ],
+      "seconds": 0.02022139999985484,
+      "normalized_output": "tidak diketahui",
+      "normalized_correct": false,
+      "exact_correct": false,
+      "predicted_unknown": true,
+      "empty": false,
+      "invalid": false,
+      "references": {
+        "always_unknown": false,
+        "most_common": false,
+        "first_attribute": true,
+        "last_attribute": true,
+        "lexical": true
+      },
+      "logits": {
+        "first_answer_token_probability": 0.0075671556405723095,
+        "first_unknown_token_probability": 0.3027810752391815,
+        "first_token_entropy_nats": 5.612304210662842,
+        "prompt_tokens": 39,
+        "answer_token_count": 2
+      }
+    },
+    {
+      "id": "validation-00008",
+      "split": "validation",
+      "language": "en",
+      "level": 2,
+      "pair_id": "validation-pair-00004",
+      "variant": 0,
+      "prompt": "<|user|>Context: Ari found a bag colored green next to Bima's book.\nQuestion: What color is the bag that Ari sees?\nAnswer:<|assistant|>",
+      "expected": "green",
+      "raw_output": "unknown<|endofdoc|>",
+      "generated_ids": [
+        285,
+        5209,
+        0
+      ],
+      "seconds": 0.02018580000003567,
+      "normalized_output": "unknown",
+      "normalized_correct": false,
+      "exact_correct": false,
+      "predicted_unknown": true,
+      "empty": false,
+      "invalid": false,
+      "references": {
+        "always_unknown": false,
+        "most_common": false,
+        "first_attribute": true,
+        "last_attribute": true,
+        "lexical": true
+      },
+      "logits": {
+        "first_answer_token_probability": 0.01815318875014782,
+        "first_unknown_token_probability": 0.2937949001789093,
+        "first_token_entropy_nats": 4.686670780181885,
+        "prompt_tokens": 46,
+        "answer_token_count": 2
+      }
+    },
+    {
+      "id": "validation-00009",
+      "split": "validation",
+      "language": "en",
+      "level": 2,
+      "pair_id": "validation-pair-00004",
+      "variant": 1,
+      "prompt": "<|user|>Context: Ari found a bag colored white next to Bima's book.\nQuestion: What color is the bag that Ari sees?\nAnswer:<|assistant|>",
+      "expected": "white",
+      "raw_output": "unknown<|endofdoc|>",
+      "generated_ids": [
+        285,
+        5209,
+        0
+      ],
+      "seconds": 0.021393699999862292,
+      "normalized_output": "unknown",
+      "normalized_correct": false,
+      "exact_correct": false,
+      "predicted_unknown": true,
+      "empty": false,
+      "invalid": false,
+      "references": {
+        "always_unknown": false,
+        "most_common": false,
+        "first_attribute": true,
+        "last_attribute": true,
+        "lexical": true
+      },
+      "logits": {
+        "first_answer_token_probability": 0.0022761754225939512,
+        "first_unknown_token_probability": 0.2213900089263916,
+        "first_token_entropy_nats": 4.676596164703369,
+        "prompt_tokens": 45,
+        "answer_token_count": 2
+      }
+    },
+    {
+      "id": "validation-00010",
+      "split": "validation",
+      "language": "id",
+      "level": 2,
+      "pair_id": "validation-pair-00005",
+      "variant": 0,
+      "prompt": "<|user|>Context: Joko berkata buku itu berwarna hijau di dekat tas milik Ari.\nQuestion: Apa warna buku yang dilihat Joko?\nAnswer:<|assistant|>",
+      "expected": "hijau",
+      "raw_output": "Boko<|endofdoc|>",
+      "generated_ids": [
+        37,
+        470,
+        82,
+        0
+      ],
+      "seconds": 0.02826709999999366,
+      "normalized_output": "boko",
+      "normalized_correct": false,
+      "exact_correct": false,
+      "predicted_unknown": false,
+      "empty": false,
+      "invalid": true,
+      "references": {
+        "always_unknown": false,
+        "most_common": false,
+        "first_attribute": true,
+        "last_attribute": true,
+        "lexical": true
+      },
+      "logits": {
+        "first_answer_token_probability": 0.038778435438871384,
+        "first_unknown_token_probability": 0.038265716284513474,
+        "first_token_entropy_nats": 4.858204364776611,
+        "prompt_tokens": 48,
+        "answer_token_count": 3
+      }
+    },
+    {
+      "id": "validation-00011",
+      "split": "validation",
+      "language": "id",
+      "level": 2,
+      "pair_id": "validation-pair-00005",
+      "variant": 1,
+      "prompt": "<|user|>Context: Joko berkata buku itu berwarna putih di dekat tas milik Ari.\nQuestion: Apa warna buku yang dilihat Joko?\nAnswer:<|assistant|>",
+      "expected": "putih",
+      "raw_output": "tidak diketahui<|endofdoc|>",
+      "generated_ids": [
+        6552,
+        3021,
+        0
+      ],
+      "seconds": 0.019357500000069194,
+      "normalized_output": "tidak diketahui",
+      "normalized_correct": false,
+      "exact_correct": false,
+      "predicted_unknown": true,
+      "empty": false,
+      "invalid": false,
+      "references": {
+        "always_unknown": false,
+        "most_common": false,
+        "first_attribute": true,
+        "last_attribute": true,
+        "lexical": true
+      },
+      "logits": {
+        "first_answer_token_probability": 0.014327367767691612,
+        "first_unknown_token_probability": 0.16091182827949524,
+        "first_token_entropy_nats": 5.493367671966553,
+        "prompt_tokens": 46,
+        "answer_token_count": 2
+      }
+    },
+    {
+      "id": "validation-00012",
+      "split": "validation",
+      "language": "en",
+      "level": 3,
+      "pair_id": "validation-pair-00006",
+      "variant": 0,
+      "prompt": "<|user|>Context: The book of Citra is white; the cup of Joko is yellow.\nQuestion: What color is Joko's cup?\nAnswer:<|assistant|>",
+      "expected": "yellow",
+      "raw_output": "unknown<|endofdoc|>",
+      "generated_ids": [
+        285,
+        5209,
+        0
+      ],
+      "seconds": 0.021535800000037852,
+      "normalized_output": "unknown",
+      "normalized_correct": false,
+      "exact_correct": false,
+      "predicted_unknown": true,
+      "empty": false,
+      "invalid": false,
+      "references": {
+        "always_unknown": false,
+        "most_common": false,
+        "first_attribute": false,
+        "last_attribute": true,
+        "lexical": true
+      },
+      "logits": {
+        "first_answer_token_probability": 0.026233315467834473,
+        "first_unknown_token_probability": 0.36920836567878723,
+        "first_token_entropy_nats": 4.5307464599609375,
+        "prompt_tokens": 48,
+        "answer_token_count": 2
+      }
+    },
+    {
+      "id": "validation-00013",
+      "split": "validation",
+      "language": "en",
+      "level": 3,
+      "pair_id": "validation-pair-00006",
+      "variant": 1,
+      "prompt": "<|user|>Context: The book of Citra is white; the cup of Joko is red.\nQuestion: What color is Joko's cup?\nAnswer:<|assistant|>",
+      "expected": "red",
+      "raw_output": "unknown<|endofdoc|>",
+      "generated_ids": [
+        285,
+        5209,
+        0
+      ],
+      "seconds": 0.023641499999939697,
+      "normalized_output": "unknown",
+      "normalized_correct": false,
+      "exact_correct": false,
+      "predicted_unknown": true,
+      "empty": false,
+      "invalid": false,
+      "references": {
+        "always_unknown": false,
+        "most_common": true,
+        "first_attribute": false,
+        "last_attribute": true,
+        "lexical": true
+      },
+      "logits": {
+        "first_answer_token_probability": 0.008283674716949463,
+        "first_unknown_token_probability": 0.3713368773460388,
+        "first_token_entropy_nats": 4.4861907958984375,
+        "prompt_tokens": 47,
+        "answer_token_count": 1
+      }
+    },
+    {
+      "id": "validation-00014",
+      "split": "validation",
+      "language": "id",
+      "level": 3,
+      "pair_id": "validation-pair-00007",
+      "variant": 0,
+      "prompt": "<|user|>Context: Iwan memiliki sepatu kuning. Citra memiliki kotak putih.\nQuestion: Apa warna sepatu milik Iwan?\nAnswer:<|assistant|>",
+      "expected": "kuning",
+      "raw_output": "Lina<|endofdoc|>",
+      "generated_ids": [
+        47,
+        1157,
+        0
+      ],
+      "seconds": 0.019332000000076732,
+      "normalized_output": "lina",
+      "normalized_correct": false,
+      "exact_correct": false,
+      "predicted_unknown": false,
+      "empty": false,
+      "invalid": true,
+      "references": {
+        "always_unknown": false,
+        "most_common": false,
+        "first_attribute": true,
+        "last_attribute": false,
+        "lexical": true
+      },
+      "logits": {
+        "first_answer_token_probability": 0.016075080260634422,
+        "first_unknown_token_probability": 0.014793502166867256,
+        "first_token_entropy_nats": 4.3735151290893555,
+        "prompt_tokens": 45,
+        "answer_token_count": 3
+      }
+    },
+    {
+      "id": "validation-00015",
+      "split": "validation",
+      "language": "id",
+      "level": 3,
+      "pair_id": "validation-pair-00007",
+      "variant": 1,
+      "prompt": "<|user|>Context: Iwan memiliki sepatu merah. Citra memiliki kotak putih.\nQuestion: Apa warna sepatu milik Iwan?\nAnswer:<|assistant|>",
+      "expected": "merah",
+      "raw_output": "Lina<|endofdoc|>",
+      "generated_ids": [
+        47,
+        1157,
+        0
+      ],
+      "seconds": 0.019772699999975885,
+      "normalized_output": "lina",
+      "normalized_correct": false,
+      "exact_correct": false,
+      "predicted_unknown": false,
+      "empty": false,
+      "invalid": true,
+      "references": {
+        "always_unknown": false,
+        "most_common": true,
+        "first_attribute": true,
+        "last_attribute": false,
+        "lexical": true
+      },
+      "logits": {
+        "first_answer_token_probability": 0.025606079027056694,
+        "first_unknown_token_probability": 0.014818701893091202,
+        "first_token_entropy_nats": 4.370854377746582,
+        "prompt_tokens": 43,
+        "answer_token_count": 2
+      }
+    },
+    {
+      "id": "validation-00016",
+      "split": "validation",
+      "language": "en",
+      "level": 3,
+      "pair_id": "validation-pair-00008",
+      "variant": 0,
+      "prompt": "<|user|>Context: Bima has a black book. Gita has a red box.\nQuestion: What color is Bima's book?\nAnswer:<|assistant|>",
+      "expected": "black",
+      "raw_output": "unknown<|endofdoc|>",
+      "generated_ids": [
+        285,
+        5209,
+        0
+      ],
+      "seconds": 0.018905800000084128,
+      "normalized_output": "unknown",
+      "normalized_correct": false,
+      "exact_correct": false,
+      "predicted_unknown": true,
+      "empty": false,
+      "invalid": false,
+      "references": {
+        "always_unknown": false,
+        "most_common": false,
+        "first_attribute": true,
+        "last_attribute": false,
+        "lexical": true
+      },
+      "logits": {
+        "first_answer_token_probability": 0.013135506771504879,
+        "first_unknown_token_probability": 0.3456360101699829,
+        "first_token_entropy_nats": 5.074199199676514,
+        "prompt_tokens": 39,
+        "answer_token_count": 2
+      }
+    },
+    {
+      "id": "validation-00017",
+      "split": "validation",
+      "language": "en",
+      "level": 3,
+      "pair_id": "validation-pair-00008",
+      "variant": 1,
+      "prompt": "<|user|>Context: Bima has a green book. Gita has a red box.\nQuestion: What color is Bima's book?\nAnswer:<|assistant|>",
+      "expected": "green",
+      "raw_output": "unknown<|endofdoc|>",
+      "generated_ids": [
+        285,
+        5209,
+        0
+      ],
+      "seconds": 0.018073499999900378,
+      "normalized_output": "unknown",
+      "normalized_correct": false,
+      "exact_correct": false,
+      "predicted_unknown": true,
+      "empty": false,
+      "invalid": false,
+      "references": {
+        "always_unknown": false,
+        "most_common": false,
+        "first_attribute": true,
+        "last_attribute": false,
+        "lexical": true
+      },
+      "logits": {
+        "first_answer_token_probability": 0.011520287953317165,
+        "first_unknown_token_probability": 0.3831605613231659,
+        "first_token_entropy_nats": 4.855782508850098,
+        "prompt_tokens": 40,
+        "answer_token_count": 2
+      }
+    },
+    {
+      "id": "validation-00018",
+      "split": "validation",
+      "language": "id",
+      "level": 3,
+      "pair_id": "validation-pair-00009",
+      "variant": 0,
+      "prompt": "<|user|>Context: Joko punya sepatu merah. Kiki punya cangkir hitam.\nQuestion: Apa warna cangkir milik Kiki?\nAnswer:<|assistant|>",
+      "expected": "hitam",
+      "raw_output": "Loko<|endofdoc|>",
+      "generated_ids": [
+        47,
+        470,
+        82,
+        0
+      ],
+      "seconds": 0.025296000000025742,
+      "normalized_output": "loko",
+      "normalized_correct": false,
+      "exact_correct": false,
+      "predicted_unknown": false,
+      "empty": false,
+      "invalid": true,
+      "references": {
+        "always_unknown": false,
+        "most_common": false,
+        "first_attribute": false,
+        "last_attribute": true,
+        "lexical": true
+      },
+      "logits": {
+        "first_answer_token_probability": 0.032140154391527176,
+        "first_unknown_token_probability": 0.013109004124999046,
+        "first_token_entropy_nats": 4.418237686157227,
+        "prompt_tokens": 47,
+        "answer_token_count": 3
+      }
+    },
+    {
+      "id": "validation-00019",
+      "split": "validation",
+      "language": "id",
+      "level": 3,
+      "pair_id": "validation-pair-00009",
+      "variant": 1,
+      "prompt": "<|user|>Context: Joko punya sepatu merah. Kiki punya cangkir biru.\nQuestion: Apa warna cangkir milik Kiki?\nAnswer:<|assistant|>",
+      "expected": "biru",
+      "raw_output": "Lina<|endofdoc|>",
+      "generated_ids": [
+        47,
+        1157,
+        0
+      ],
+      "seconds": 0.019235499999922467,
+      "normalized_output": "lina",
+      "normalized_correct": false,
+      "exact_correct": false,
+      "predicted_unknown": false,
+      "empty": false,
+      "invalid": true,
+      "references": {
+        "always_unknown": false,
+        "most_common": false,
+        "first_attribute": false,
+        "last_attribute": true,
+        "lexical": true
+      },
+      "logits": {
+        "first_answer_token_probability": 0.02281329222023487,
+        "first_unknown_token_probability": 0.012929943390190601,
+        "first_token_entropy_nats": 4.413197040557861,
+        "prompt_tokens": 47,
+        "answer_token_count": 3
+      }
+    },
+    {
+      "id": "validation-00020",
+      "split": "validation",
+      "language": "en",
+      "level": 1,
+      "pair_id": "validation-pair-00010",
+      "variant": 0,
+      "prompt": "<|user|>Context: Iwan found a book colored white next to Kiki's cup.\nQuestion: What color is the book that Iwan sees?\nAnswer:<|assistant|>",
+      "expected": "white",
+      "raw_output": "unknown<|endofdoc|>",
+      "generated_ids": [
+        285,
+        5209,
+        0
+      ],
+      "seconds": 0.018802600000071834,
+      "normalized_output": "unknown",
+      "normalized_correct": false,
+      "exact_correct": false,
+      "predicted_unknown": true,
+      "empty": false,
+      "invalid": false,
+      "references": {
+        "always_unknown": false,
+        "most_common": false,
+        "first_attribute": true,
+        "last_attribute": true,
+        "lexical": true
+      },
+      "logits": {
+        "first_answer_token_probability": 0.0022327937185764313,
+        "first_unknown_token_probability": 0.26522618532180786,
+        "first_token_entropy_nats": 4.623684883117676,
+        "prompt_tokens": 45,
+        "answer_token_count": 2
+      }
+    },
+    {
+      "id": "validation-00021",
+      "split": "validation",
+      "language": "en",
+      "level": 1,
+      "pair_id": "validation-pair-00010",
+      "variant": 1,
+      "prompt": "<|user|>Context: Iwan found a book colored green next to Kiki's cup.\nQuestion: What color is the book that Iwan sees?\nAnswer:<|assistant|>",
+      "expected": "green",
+      "raw_output": "unknown<|endofdoc|>",
+      "generated_ids": [
+        285,
+        5209,
+        0
+      ],
+      "seconds": 0.01846809999983634,
+      "normalized_output": "unknown",
+      "normalized_correct": false,
+      "exact_correct": false,
+      "predicted_unknown": true,
+      "empty": false,
+      "invalid": false,
+      "references": {
+        "always_unknown": false,
+        "most_common": false,
+        "first_attribute": true,
+        "last_attribute": true,
+        "lexical": true
+      },
+      "logits": {
+        "first_answer_token_probability": 0.017702613025903702,
+        "first_unknown_token_probability": 0.2177119106054306,
+        "first_token_entropy_nats": 4.596738815307617,
+        "prompt_tokens": 46,
+        "answer_token_count": 2
+      }
+    },
+    {
+      "id": "validation-00022",
+      "split": "validation",
+      "language": "id",
+      "level": 1,
+      "pair_id": "validation-pair-00011",
+      "variant": 0,
+      "prompt": "<|user|>Context: Di dekat sepatu milik Joko, Ari melihat topi putih.\nQuestion: Apa warna topi yang dilihat Ari?\nAnswer:<|assistant|>",
+      "expected": "putih",
+      "raw_output": "Boko<|endofdoc|>",
+      "generated_ids": [
+        37,
+        470,
+        82,
+        0
+      ],
+      "seconds": 0.02444429999991371,
+      "normalized_output": "boko",
+      "normalized_correct": false,
+      "exact_correct": false,
+      "predicted_unknown": false,
+      "empty": false,
+      "invalid": true,
+      "references": {
+        "always_unknown": false,
+        "most_common": false,
+        "first_attribute": true,
+        "last_attribute": true,
+        "lexical": true
+      },
+      "logits": {
+        "first_answer_token_probability": 0.01978125236928463,
+        "first_unknown_token_probability": 0.04808029532432556,
+        "first_token_entropy_nats": 4.87402868270874,
+        "prompt_tokens": 44,
+        "answer_token_count": 2
+      }
+    },
+    {
+      "id": "validation-00023",
+      "split": "validation",
+      "language": "id",
+      "level": 1,
+      "pair_id": "validation-pair-00011",
+      "variant": 1,
+      "prompt": "<|user|>Context: Di dekat sepatu milik Joko, Ari melihat topi hijau.\nQuestion: Apa warna topi yang dilihat Ari?\nAnswer:<|assistant|>",
+      "expected": "hijau",
+      "raw_output": "Boko<|endofdoc|>",
+      "generated_ids": [
+        37,
+        470,
+        82,
+        0
+      ],
+      "seconds": 0.029729699999961667,
+      "normalized_output": "boko",
+      "normalized_correct": false,
+      "exact_correct": false,
+      "predicted_unknown": false,
+      "empty": false,
+      "invalid": true,
+      "references": {
+        "always_unknown": false,
+        "most_common": false,
+        "first_attribute": true,
+        "last_attribute": true,
+        "lexical": true
+      },
+      "logits": {
+        "first_answer_token_probability": 0.034230250865221024,
+        "first_unknown_token_probability": 0.03927711397409439,
+        "first_token_entropy_nats": 4.773868083953857,
+        "prompt_tokens": 46,
+        "answer_token_count": 3
+      }
+    },
+    {
+      "id": "validation-00024",
+      "split": "validation",
+      "language": "en",
+      "level": 1,
+      "pair_id": "validation-pair-00012",
+      "variant": 0,
+      "prompt": "<|user|>Context: Gita found a shoe colored red next to Lina's box.\nQuestion: What color is the shoe that Gita sees?\nAnswer:<|assistant|>",
+      "expected": "red",
+      "raw_output": "unknown<|endofdoc|>",
+      "generated_ids": [
+        285,
+        5209,
+        0
+      ],
+      "seconds": 0.02387419999990925,
+      "normalized_output": "unknown",
+      "normalized_correct": false,
+      "exact_correct": false,
+      "predicted_unknown": true,
+      "empty": false,
+      "invalid": false,
+      "references": {
+        "always_unknown": false,
+        "most_common": true,
+        "first_attribute": true,
+        "last_attribute": true,
+        "lexical": true
+      },
+      "logits": {
+        "first_answer_token_probability": 0.004699361510574818,
+        "first_unknown_token_probability": 0.1922033578157425,
+        "first_token_entropy_nats": 4.581834316253662,
+        "prompt_tokens": 47,
+        "answer_token_count": 1
+      }
+    },
+    {
+      "id": "validation-00025",
+      "split": "validation",
+      "language": "en",
+      "level": 1,
+      "pair_id": "validation-pair-00012",
+      "variant": 1,
+      "prompt": "<|user|>Context: Gita found a shoe colored yellow next to Lina's box.\nQuestion: What color is the shoe that Gita sees?\nAnswer:<|assistant|>",
+      "expected": "yellow",
+      "raw_output": "unknown<|endofdoc|>",
+      "generated_ids": [
+        285,
+        5209,
+        0
+      ],
+      "seconds": 0.020882699999901888,
+      "normalized_output": "unknown",
+      "normalized_correct": false,
+      "exact_correct": false,
+      "predicted_unknown": true,
+      "empty": false,
+      "invalid": false,
+      "references": {
+        "always_unknown": false,
+        "most_common": false,
+        "first_attribute": true,
+        "last_attribute": true,
+        "lexical": true
+      },
+      "logits": {
+        "first_answer_token_probability": 0.02313477359712124,
+        "first_unknown_token_probability": 0.24291960895061493,
+        "first_token_entropy_nats": 4.648056983947754,
+        "prompt_tokens": 48,
+        "answer_token_count": 2
+      }
+    },
+    {
+      "id": "validation-00026",
+      "split": "validation",
+      "language": "id",
+      "level": 2,
+      "pair_id": "validation-pair-00013",
+      "variant": 0,
+      "prompt": "<|user|>Context: Hana menemukan cangkir berwarna merah di samping kotak milik Citra.\nQuestion: Apa warna cangkir yang dilihat Hana?\nAnswer:<|assistant|>",
+      "expected": "merah",
+      "raw_output": "tidak diketahui<|endofdoc|>",
+      "generated_ids": [
+        6552,
+        3021,
+        0
+      ],
+      "seconds": 0.020586299999877156,
+      "normalized_output": "tidak diketahui",
+      "normalized_correct": false,
+      "exact_correct": false,
+      "predicted_unknown": true,
+      "empty": false,
+      "invalid": false,
+      "references": {
+        "always_unknown": false,
+        "most_common": true,
+        "first_attribute": true,
+        "last_attribute": true,
+        "lexical": true
+      },
+      "logits": {
+        "first_answer_token_probability": 0.026765957474708557,
+        "first_unknown_token_probability": 0.06005920097231865,
+        "first_token_entropy_nats": 4.991034507751465,
+        "prompt_tokens": 50,
+        "answer_token_count": 2
+      }
+    },
+    {
+      "id": "validation-00027",
+      "split": "validation",
+      "language": "id",
+      "level": 2,
+      "pair_id": "validation-pair-00013",
+      "variant": 1,
+      "prompt": "<|user|>Context: Hana menemukan cangkir berwarna kuning di samping kotak milik Citra.\nQuestion: Apa warna cangkir yang dilihat Hana?\nAnswer:<|assistant|>",
+      "expected": "kuning",
+      "raw_output": "Lina<|endofdoc|>",
+      "generated_ids": [
+        47,
+        1157,
+        0
+      ],
+      "seconds": 0.019850700000006327,
+      "normalized_output": "lina",
+      "normalized_correct": false,
+      "exact_correct": false,
+      "predicted_unknown": false,
+      "empty": false,
+      "invalid": true,
+      "references": {
+        "always_unknown": false,
+        "most_common": false,
+        "first_attribute": true,
+        "last_attribute": true,
+        "lexical": true
+      },
+      "logits": {
+        "first_answer_token_probability": 0.017354154959321022,
+        "first_unknown_token_probability": 0.02754080854356289,
+        "first_token_entropy_nats": 4.613533020019531,
+        "prompt_tokens": 52,
+        "answer_token_count": 3
+      }
+    },
+    {
+      "id": "validation-00028",
+      "split": "validation",
+      "language": "en",
+      "level": 2,
+      "pair_id": "validation-pair-00014",
+      "variant": 0,
+      "prompt": "<|user|>Context: Lina says the bag is blue beside Joko's hat.\nQuestion: What color is the bag that Lina sees?\nAnswer:<|assistant|>",
+      "expected": "blue",
+      "raw_output": "unknown<|endofdoc|>",
+      "generated_ids": [
+        285,
+        5209,
+        0
+      ],
+      "seconds": 0.020871799999895302,
+      "normalized_output": "unknown",
+      "normalized_correct": false,
+      "exact_correct": false,
+      "predicted_unknown": true,
+      "empty": false,
+      "invalid": false,
+      "references": {
+        "always_unknown": false,
+        "most_common": false,
+        "first_attribute": true,
+        "last_attribute": true,
+        "lexical": true
+      },
+      "logits": {
+        "first_answer_token_probability": 0.009543928317725658,
+        "first_unknown_token_probability": 0.3089836537837982,
+        "first_token_entropy_nats": 4.60414457321167,
+        "prompt_tokens": 50,
+        "answer_token_count": 2
+      }
+    },
+    {
+      "id": "validation-00029",
+      "split": "validation",
+      "language": "en",
+      "level": 2,
+      "pair_id": "validation-pair-00014",
+      "variant": 1,
+      "prompt": "<|user|>Context: Lina says the bag is black beside Joko's hat.\nQuestion: What color is the bag that Lina sees?\nAnswer:<|assistant|>",
+      "expected": "black",
+      "raw_output": "unknown<|endofdoc|>",
+      "generated_ids": [
+        285,
+        5209,
+        0
+      ],
+      "seconds": 0.021137700000053883,
+      "normalized_output": "unknown",
+      "normalized_correct": false,
+      "exact_correct": false,
+      "predicted_unknown": true,
+      "empty": false,
+      "invalid": false,
+      "references": {
+        "always_unknown": false,
+        "most_common": false,
+        "first_attribute": true,
+        "last_attribute": true,
+        "lexical": true
+      },
+      "logits": {
+        "first_answer_token_probability": 0.009182966314256191,
+        "first_unknown_token_probability": 0.2960889935493469,
+        "first_token_entropy_nats": 4.599518299102783,
+        "prompt_tokens": 49,
+        "answer_token_count": 2
+      }
+    },
+    {
+      "id": "validation-00030",
+      "split": "validation",
+      "language": "id",
+      "level": 2,
+      "pair_id": "validation-pair-00015",
+      "variant": 0,
+      "prompt": "<|user|>Context: Ari menemukan cangkir berwarna biru di samping sepatu milik Citra.\nQuestion: Apa warna cangkir yang dilihat Ari?\nAnswer:<|assistant|>",
+      "expected": "biru",
+      "raw_output": "Lina<|endofdoc|>",
+      "generated_ids": [
+        47,
+        1157,
+        0
+      ],
+      "seconds": 0.02130299999998897,
+      "normalized_output": "lina",
+      "normalized_correct": false,
+      "exact_correct": false,
+      "predicted_unknown": false,
+      "empty": false,
+      "invalid": true,
+      "references": {
+        "always_unknown": false,
+        "most_common": false,
+        "first_attribute": true,
+        "last_attribute": true,
+        "lexical": true
+      },
+      "logits": {
+        "first_answer_token_probability": 0.024125870317220688,
+        "first_unknown_token_probability": 0.012047749944031239,
+        "first_token_entropy_nats": 4.472265243530273,
+        "prompt_tokens": 50,
+        "answer_token_count": 3
+      }
+    },
+    {
+      "id": "validation-00031",
+      "split": "validation",
+      "language": "id",
+      "level": 2,
+      "pair_id": "validation-pair-00015",
+      "variant": 1,
+      "prompt": "<|user|>Context: Ari menemukan cangkir berwarna hitam di samping sepatu milik Citra.\nQuestion: Apa warna cangkir yang dilihat Ari?\nAnswer:<|assistant|>",
+      "expected": "hitam",
+      "raw_output": "Lina<|endofdoc|>",
+      "generated_ids": [
+        47,
+        1157,
+        0
+      ],
+      "seconds": 0.020862700000179757,
+      "normalized_output": "lina",
+      "normalized_correct": false,
+      "exact_correct": false,
+      "predicted_unknown": false,
+      "empty": false,
+      "invalid": true,
+      "references": {
+        "always_unknown": false,
+        "most_common": false,
+        "first_attribute": true,
+        "last_attribute": true,
+        "lexical": true
+      },
+      "logits": {
+        "first_answer_token_probability": 0.034748103469610214,
+        "first_unknown_token_probability": 0.012108084745705128,
+        "first_token_entropy_nats": 4.469123363494873,
+        "prompt_tokens": 50,
+        "answer_token_count": 3
+      }
+    },
+    {
+      "id": "validation-00032",
+      "split": "validation",
+      "language": "en",
+      "level": 3,
+      "pair_id": "validation-pair-00016",
+      "variant": 0,
+      "prompt": "<|user|>Context: The cup of Eka is black; the shoe of Ari is green.\nQuestion: What color is Ari's shoe?\nAnswer:<|assistant|>",
+      "expected": "green",
+      "raw_output": "unknown<|endofdoc|>",
+      "generated_ids": [
+        285,
+        5209,
+        0
+      ],
+      "seconds": 0.022050799999988158,
+      "normalized_output": "unknown",
+      "normalized_correct": false,
+      "exact_correct": false,
+      "predicted_unknown": true,
+      "empty": false,
+      "invalid": false,
+      "references": {
+        "always_unknown": false,
+        "most_common": false,
+        "first_attribute": false,
+        "last_attribute": true,
+        "lexical": true
+      },
+      "logits": {
+        "first_answer_token_probability": 0.016760075464844704,
+        "first_unknown_token_probability": 0.33302581310272217,
+        "first_token_entropy_nats": 4.909957408905029,
+        "prompt_tokens": 46,
+        "answer_token_count": 2
+      }
+    },
+    {
+      "id": "validation-00033",
+      "split": "validation",
+      "language": "en",
+      "level": 3,
+      "pair_id": "validation-pair-00016",
+      "variant": 1,
+      "prompt": "<|user|>Context: The cup of Eka is black; the shoe of Ari is red.\nQuestion: What color is Ari's shoe?\nAnswer:<|assistant|>",
+      "expected": "red",
+      "raw_output": "unknown<|endofdoc|>",
+      "generated_ids": [
+        285,
+        5209,
+        0
+      ],
+      "seconds": 0.01918630000000121,
+      "normalized_output": "unknown",
+      "normalized_correct": false,
+      "exact_correct": false,
+      "predicted_unknown": true,
+      "empty": false,
+      "invalid": false,
+      "references": {
+        "always_unknown": false,
+        "most_common": true,
+        "first_attribute": false,
+        "last_attribute": true,
+        "lexical": true
+      },
+      "logits": {
+        "first_answer_token_probability": 0.011211518198251724,
+        "first_unknown_token_probability": 0.3465225398540497,
+        "first_token_entropy_nats": 4.881239891052246,
+        "prompt_tokens": 45,
+        "answer_token_count": 1
+      }
+    },
+    {
+      "id": "validation-00034",
+      "split": "validation",
+      "language": "id",
+      "level": 3,
+      "pair_id": "validation-pair-00017",
+      "variant": 0,
+      "prompt": "<|user|>Context: Dewi punya sepatu hitam. Ari punya topi hijau.\nQuestion: Apa warna topi milik Ari?\nAnswer:<|assistant|>",
+      "expected": "hijau",
+      "raw_output": "Loko<|endofdoc|>",
+      "generated_ids": [
+        47,
+        470,
+        82,
+        0
+      ],
+      "seconds": 0.026124299999992218,
+      "normalized_output": "loko",
+      "normalized_correct": false,
+      "exact_correct": false,
+      "predicted_unknown": false,
+      "empty": false,
+      "invalid": true,
+      "references": {
+        "always_unknown": false,
+        "most_common": false,
+        "first_attribute": false,
+        "last_attribute": true,
+        "lexical": true
+      },
+      "logits": {
+        "first_answer_token_probability": 0.02493748813867569,
+        "first_unknown_token_probability": 0.005882755853235722,
+        "first_token_entropy_nats": 4.1830925941467285,
+        "prompt_tokens": 46,
+        "answer_token_count": 3
+      }
+    },
+    {
+      "id": "validation-00035",
+      "split": "validation",
+      "language": "id",
+      "level": 3,
+      "pair_id": "validation-pair-00017",
+      "variant": 1,
+      "prompt": "<|user|>Context: Dewi punya sepatu hitam. Ari punya topi putih.\nQuestion: Apa warna topi milik Ari?\nAnswer:<|assistant|>",
+      "expected": "putih",
+      "raw_output": "Lina<|endofdoc|>",
+      "generated_ids": [
+        47,
+        1157,
+        0
+      ],
+      "seconds": 0.019690600000103586,
+      "normalized_output": "lina",
+      "normalized_correct": false,
+      "exact_correct": false,
+      "predicted_unknown": false,
+      "empty": false,
+      "invalid": true,
+      "references": {
+        "always_unknown": false,
+        "most_common": false,
+        "first_attribute": false,
+        "last_attribute": true,
+        "lexical": true
+      },
+      "logits": {
+        "first_answer_token_probability": 0.017853662371635437,
+        "first_unknown_token_probability": 0.006566629745066166,
+        "first_token_entropy_nats": 4.213480472564697,
+        "prompt_tokens": 44,
+        "answer_token_count": 2
+      }
+    },
+    {
+      "id": "validation-00036",
+      "split": "validation",
+      "language": "en",
+      "level": 3,
+      "pair_id": "validation-pair-00018",
+      "variant": 0,
+      "prompt": "<|user|>Context: The cup of Gita is red; the hat of Eka is black.\nQuestion: What color is Eka's hat?\nAnswer:<|assistant|>",
+      "expected": "black",
+      "raw_output": "unknown<|endofdoc|>",
+      "generated_ids": [
+        285,
+        5209,
+        0
+      ],
+      "seconds": 0.019579700000122102,
+      "normalized_output": "unknown",
+      "normalized_correct": false,
+      "exact_correct": false,
+      "predicted_unknown": true,
+      "empty": false,
+      "invalid": false,
+      "references": {
+        "always_unknown": false,
+        "most_common": false,
+        "first_attribute": false,
+        "last_attribute": true,
+        "lexical": true
+      },
+      "logits": {
+        "first_answer_token_probability": 0.011793417856097221,
+        "first_unknown_token_probability": 0.371281236410141,
+        "first_token_entropy_nats": 4.6839776039123535,
+        "prompt_tokens": 45,
+        "answer_token_count": 2
+      }
+    },
+    {
+      "id": "validation-00037",
+      "split": "validation",
+      "language": "en",
+      "level": 3,
+      "pair_id": "validation-pair-00018",
+      "variant": 1,
+      "prompt": "<|user|>Context: The cup of Gita is red; the hat of Eka is blue.\nQuestion: What color is Eka's hat?\nAnswer:<|assistant|>",
+      "expected": "blue",
+      "raw_output": "unknown<|endofdoc|>",
+      "generated_ids": [
+        285,
+        5209,
+        0
+      ],
+      "seconds": 0.020151000000169006,
+      "normalized_output": "unknown",
+      "normalized_correct": false,
+      "exact_correct": false,
+      "predicted_unknown": true,
+      "empty": false,
+      "invalid": false,
+      "references": {
+        "always_unknown": false,
+        "most_common": false,
+        "first_attribute": false,
+        "last_attribute": true,
+        "lexical": true
+      },
+      "logits": {
+        "first_answer_token_probability": 0.011855325661599636,
+        "first_unknown_token_probability": 0.3645792603492737,
+        "first_token_entropy_nats": 4.708738803863525,
+        "prompt_tokens": 46,
+        "answer_token_count": 2
+      }
+    },
+    {
+      "id": "validation-00038",
+      "split": "validation",
+      "language": "id",
+      "level": 3,
+      "pair_id": "validation-pair-00019",
+      "variant": 0,
+      "prompt": "<|user|>Context: kotak milik Iwan berwarna putih; tas milik Eka berwarna kuning.\nQuestion: Apa warna tas milik Eka?\nAnswer:<|assistant|>",
+      "expected": "kuning",
+      "raw_output": "Lina<|endofdoc|>",
+      "generated_ids": [
+        47,
+        1157,
+        0
+      ],
+      "seconds": 0.02083079999988513,
+      "normalized_output": "lina",
+      "normalized_correct": false,
+      "exact_correct": false,
+      "predicted_unknown": false,
+      "empty": false,
+      "invalid": true,
+      "references": {
+        "always_unknown": false,
+        "most_common": false,
+        "first_attribute": false,
+        "last_attribute": true,
+        "lexical": true
+      },
+      "logits": {
+        "first_answer_token_probability": 0.016536420211195946,
+        "first_unknown_token_probability": 0.007633415050804615,
+        "first_token_entropy_nats": 4.291465759277344,
+        "prompt_tokens": 50,
+        "answer_token_count": 3
+      }
+    },
+    {
+      "id": "validation-00039",
+      "split": "validation",
+      "language": "id",
+      "level": 3,
+      "pair_id": "validation-pair-00019",
+      "variant": 1,
+      "prompt": "<|user|>Context: kotak milik Iwan berwarna putih; tas milik Eka berwarna biru.\nQuestion: Apa warna tas milik Eka?\nAnswer:<|assistant|>",
+      "expected": "biru",
+      "raw_output": "Lina<|endofdoc|>",
+      "generated_ids": [
+        47,
+        1157,
+        0
+      ],
+      "seconds": 0.019473199999993085,
+      "normalized_output": "lina",
+      "normalized_correct": false,
+      "exact_correct": false,
+      "predicted_unknown": false,
+      "empty": false,
+      "invalid": true,
+      "references": {
+        "always_unknown": false,
+        "most_common": false,
+        "first_attribute": false,
+        "last_attribute": true,
+        "lexical": true
+      },
+      "logits": {
+        "first_answer_token_probability": 0.023578399792313576,
+        "first_unknown_token_probability": 0.01035030372440815,
+        "first_token_entropy_nats": 4.371967315673828,
+        "prompt_tokens": 49,
+        "answer_token_count": 3
+      }
+    },
+    {
+      "id": "validation-00040",
+      "split": "validation",
+      "language": "en",
+      "level": 1,
+      "pair_id": "validation-pair-00020",
+      "variant": 0,
+      "prompt": "<|user|>Context: Joko found a hat colored black next to Eka's cup.\nQuestion: What color is the hat that Joko sees?\nAnswer:<|assistant|>",
+      "expected": "black",
+      "raw_output": "unknown<|endofdoc|>",
+      "generated_ids": [
+        285,
+        5209,
+        0
+      ],
+      "seconds": 0.018476999999847976,
+      "normalized_output": "unknown",
+      "normalized_correct": false,
+      "exact_correct": false,
+      "predicted_unknown": true,
+      "empty": false,
+      "invalid": false,
+      "references": {
+        "always_unknown": false,
+        "most_common": false,
+        "first_attribute": true,
+        "last_attribute": true,
+        "lexical": true
+      },
+      "logits": {
+        "first_answer_token_probability": 0.008460508659482002,
+        "first_unknown_token_probability": 0.30095452070236206,
+        "first_token_entropy_nats": 4.437125205993652,
+        "prompt_tokens": 49,
+        "answer_token_count": 2
+      }
+    },
+    {
+      "id": "validation-00041",
+      "split": "validation",
+      "language": "en",
+      "level": 1,
+      "pair_id": "validation-pair-00020",
+      "variant": 1,
+      "prompt": "<|user|>Context: Joko found a hat colored blue next to Eka's cup.\nQuestion: What color is the hat that Joko sees?\nAnswer:<|assistant|>",
+      "expected": "blue",
+      "raw_output": "unknown<|endofdoc|>",
+      "generated_ids": [
+        285,
+        5209,
+        0
+      ],
+      "seconds": 0.020018199999867647,
+      "normalized_output": "unknown",
+      "normalized_correct": false,
+      "exact_correct": false,
+      "predicted_unknown": true,
+      "empty": false,
+      "invalid": false,
+      "references": {
+        "always_unknown": false,
+        "most_common": false,
+        "first_attribute": true,
+        "last_attribute": true,
+        "lexical": true
+      },
+      "logits": {
+        "first_answer_token_probability": 0.009570461697876453,
+        "first_unknown_token_probability": 0.2922784090042114,
+        "first_token_entropy_nats": 4.608603477478027,
+        "prompt_tokens": 50,
+        "answer_token_count": 2
+      }
+    },
+    {
+      "id": "validation-00042",
+      "split": "validation",
+      "language": "id",
+      "level": 1,
+      "pair_id": "validation-pair-00021",
+      "variant": 0,
+      "prompt": "<|user|>Context: Bima berkata buku itu berwarna hitam di dekat sepatu milik Dewi.\nQuestion: Apa warna buku yang dilihat Bima?\nAnswer:<|assistant|>",
+      "expected": "hitam",
+      "raw_output": "tidak diketahui<|endofdoc|>",
+      "generated_ids": [
+        6552,
+        3021,
+        0
+      ],
+      "seconds": 0.01919210000005478,
+      "normalized_output": "tidak diketahui",
+      "normalized_correct": false,
+      "exact_correct": false,
+      "predicted_unknown": true,
+      "empty": false,
+      "invalid": false,
+      "references": {
+        "always_unknown": false,
+        "most_common": false,
+        "first_attribute": true,
+        "last_attribute": true,
+        "lexical": true
+      },
+      "logits": {
+        "first_answer_token_probability": 0.02969926968216896,
+        "first_unknown_token_probability": 0.10496901720762253,
+        "first_token_entropy_nats": 5.377058506011963,
+        "prompt_tokens": 43,
+        "answer_token_count": 3
+      }
+    },
+    {
+      "id": "validation-00043",
+      "split": "validation",
+      "language": "id",
+      "level": 1,
+      "pair_id": "validation-pair-00021",
+      "variant": 1,
+      "prompt": "<|user|>Context: Bima berkata buku itu berwarna hijau di dekat sepatu milik Dewi.\nQuestion: Apa warna buku yang dilihat Bima?\nAnswer:<|assistant|>",
+      "expected": "hijau",
+      "raw_output": "tidak diketahui<|endofdoc|>",
+      "generated_ids": [
+        6552,
+        3021,
+        0
+      ],
+      "seconds": 0.019124699999792938,
+      "normalized_output": "tidak diketahui",
+      "normalized_correct": false,
+      "exact_correct": false,
+      "predicted_unknown": true,
+      "empty": false,
+      "invalid": false,
+      "references": {
+        "always_unknown": false,
+        "most_common": false,
+        "first_attribute": true,
+        "last_attribute": true,
+        "lexical": true
+      },
+      "logits": {
+        "first_answer_token_probability": 0.020143160596489906,
+        "first_unknown_token_probability": 0.2072509229183197,
+        "first_token_entropy_nats": 5.769550323486328,
+        "prompt_tokens": 44,
+        "answer_token_count": 3
+      }
+    },
+    {
+      "id": "validation-00044",
+      "split": "validation",
+      "language": "en",
+      "level": 1,
+      "pair_id": "validation-pair-00022",
+      "variant": 0,
+      "prompt": "<|user|>Context: Citra says the book is white beside Eka's box.\nQuestion: What color is the book that Citra sees?\nAnswer:<|assistant|>",
+      "expected": "white",
+      "raw_output": "unknown<|endofdoc|>",
+      "generated_ids": [
+        285,
+        5209,
+        0
+      ],
+      "seconds": 0.019042399999989357,
+      "normalized_output": "unknown",
+      "normalized_correct": false,
+      "exact_correct": false,
+      "predicted_unknown": true,
+      "empty": false,
+      "invalid": false,
+      "references": {
+        "always_unknown": false,
+        "most_common": false,
+        "first_attribute": true,
+        "last_attribute": true,
+        "lexical": true
+      },
+      "logits": {
+        "first_answer_token_probability": 0.0022296712268143892,
+        "first_unknown_token_probability": 0.30408334732055664,
+        "first_token_entropy_nats": 4.665988445281982,
+        "prompt_tokens": 48,
+        "answer_token_count": 2
+      }
+    },
+    {
+      "id": "validation-00045",
+      "split": "validation",
+      "language": "en",
+      "level": 1,
+      "pair_id": "validation-pair-00022",
+      "variant": 1,
+      "prompt": "<|user|>Context: Citra says the book is green beside Eka's box.\nQuestion: What color is the book that Citra sees?\nAnswer:<|assistant|>",
+      "expected": "green",
+      "raw_output": "unknown<|endofdoc|>",
+      "generated_ids": [
+        285,
+        5209,
+        0
+      ],
+      "seconds": 0.019037999999909516,
+      "normalized_output": "unknown",
+      "normalized_correct": false,
+      "exact_correct": false,
+      "predicted_unknown": true,
+      "empty": false,
+      "invalid": false,
+      "references": {
+        "always_unknown": false,
+        "most_common": false,
+        "first_attribute": true,
+        "last_attribute": true,
+        "lexical": true
+      },
+      "logits": {
+        "first_answer_token_probability": 0.01914694346487522,
+        "first_unknown_token_probability": 0.3103169798851013,
+        "first_token_entropy_nats": 4.58740758895874,
+        "prompt_tokens": 49,
+        "answer_token_count": 2
+      }
+    },
+    {
+      "id": "validation-00046",
+      "split": "validation",
+      "language": "id",
+      "level": 2,
+      "pair_id": "validation-pair-00023",
+      "variant": 0,
+      "prompt": "<|user|>Context: Di dekat sepatu milik Lina, Dewi melihat cangkir putih.\nQuestion: Apa warna cangkir yang dilihat Dewi?\nAnswer:<|assistant|>",
+      "expected": "putih",
+      "raw_output": "tidak diketahui<|endofdoc|>",
+      "generated_ids": [
+        6552,
+        3021,
+        0
+      ],
+      "seconds": 0.018691199999921082,
+      "normalized_output": "tidak diketahui",
+      "normalized_correct": false,
+      "exact_correct": false,
+      "predicted_unknown": true,
+      "empty": false,
+      "invalid": false,
+      "references": {
+        "always_unknown": false,
+        "most_common": false,
+        "first_attribute": true,
+        "last_attribute": true,
+        "lexical": true
+      },
+      "logits": {
+        "first_answer_token_probability": 0.015649942681193352,
+        "first_unknown_token_probability": 0.13868658244609833,
+        "first_token_entropy_nats": 5.45929479598999,
+        "prompt_tokens": 45,
+        "answer_token_count": 2
+      }
+    },
+    {
+      "id": "validation-00047",
+      "split": "validation",
+      "language": "id",
+      "level": 2,
+      "pair_id": "validation-pair-00023",
+      "variant": 1,
+      "prompt": "<|user|>Context: Di dekat sepatu milik Lina, Dewi melihat cangkir kuning.\nQuestion: Apa warna cangkir yang dilihat Dewi?\nAnswer:<|assistant|>",
+      "expected": "kuning",
+      "raw_output": "Boko<|endofdoc|>",
+      "generated_ids": [
+        37,
+        470,
+        82,
+        0
+      ],
+      "seconds": 0.02535289999991619,
+      "normalized_output": "boko",
+      "normalized_correct": false,
+      "exact_correct": false,
+      "predicted_unknown": false,
+      "empty": false,
+      "invalid": true,
+      "references": {
+        "always_unknown": false,
+        "most_common": false,
+        "first_attribute": true,
+        "last_attribute": true,
+        "lexical": true
+      },
+      "logits": {
+        "first_answer_token_probability": 0.017267227172851562,
+        "first_unknown_token_probability": 0.039695482701063156,
+        "first_token_entropy_nats": 4.814767837524414,
+        "prompt_tokens": 47,
+        "answer_token_count": 3
+      }
+    },
+    {
+      "id": "validation-00048",
+      "split": "validation",
+      "language": "en",
+      "level": 2,
+      "pair_id": "validation-pair-00024",
+      "variant": 0,
+      "prompt": "<|user|>Context: Ari says the hat is red beside Bima's box.\nQuestion: What color is the hat that Ari sees?\nAnswer:<|assistant|>",
+      "expected": "red",
+      "raw_output": "unknown<|endofdoc|>",
+      "generated_ids": [
+        285,
+        5209,
+        0
+      ],
+      "seconds": 0.019224800000074538,
+      "normalized_output": "unknown",
+      "normalized_correct": false,
+      "exact_correct": false,
+      "predicted_unknown": true,
+      "empty": false,
+      "invalid": false,
+      "references": {
+        "always_unknown": false,
+        "most_common": true,
+        "first_attribute": true,
+        "last_attribute": true,
+        "lexical": true
+      },
+      "logits": {
+        "first_answer_token_probability": 0.007223302498459816,
+        "first_unknown_token_probability": 0.3043208420276642,
+        "first_token_entropy_nats": 4.643906116485596,
+        "prompt_tokens": 47,
+        "answer_token_count": 1
+      }
+    },
+    {
+      "id": "validation-00049",
+      "split": "validation",
+      "language": "en",
+      "level": 2,
+      "pair_id": "validation-pair-00024",
+      "variant": 1,
+      "prompt": "<|user|>Context: Ari says the hat is black beside Bima's box.\nQuestion: What color is the hat that Ari sees?\nAnswer:<|assistant|>",
+      "expected": "black",
+      "raw_output": "unknown<|endofdoc|>",
+      "generated_ids": [
+        285,
+        5209,
+        0
+      ],
+      "seconds": 0.019421100000045044,
+      "normalized_output": "unknown",
+      "normalized_correct": false,
+      "exact_correct": false,
+      "predicted_unknown": true,
+      "empty": false,
+      "invalid": false,
+      "references": {
+        "always_unknown": false,
+        "most_common": false,
+        "first_attribute": true,
+        "last_attribute": true,
+        "lexical": true
+      },
+      "logits": {
+        "first_answer_token_probability": 0.00953603908419609,
+        "first_unknown_token_probability": 0.2987323999404907,
+        "first_token_entropy_nats": 4.713075160980225,
+        "prompt_tokens": 47,
+        "answer_token_count": 2
+      }
+    },
+    {
+      "id": "validation-00050",
+      "split": "validation",
+      "language": "id",
+      "level": 2,
+      "pair_id": "validation-pair-00025",
+      "variant": 0,
+      "prompt": "<|user|>Context: Di dekat topi milik Bima, Lina melihat cangkir merah.\nQuestion: Apa warna cangkir yang dilihat Lina?\nAnswer:<|assistant|>",
+      "expected": "merah",
+      "raw_output": "Boko<|endofdoc|>",
+      "generated_ids": [
+        37,
+        470,
+        82,
+        0
+      ],
+      "seconds": 0.029621500000075685,
+      "normalized_output": "boko",
+      "normalized_correct": false,
+      "exact_correct": false,
+      "predicted_unknown": false,
+      "empty": false,
+      "invalid": true,
+      "references": {
+        "always_unknown": false,
+        "most_common": true,
+        "first_attribute": true,
+        "last_attribute": true,
+        "lexical": true
+      },
+      "logits": {
+        "first_answer_token_probability": 0.0269609484821558,
+        "first_unknown_token_probability": 0.05245468392968178,
+        "first_token_entropy_nats": 4.972111225128174,
+        "prompt_tokens": 44,
+        "answer_token_count": 2
+      }
+    },
+    {
+      "id": "validation-00051",
+      "split": "validation",
+      "language": "id",
+      "level": 2,
+      "pair_id": "validation-pair-00025",
+      "variant": 1,
+      "prompt": "<|user|>Context: Di dekat topi milik Bima, Lina melihat cangkir kuning.\nQuestion: Apa warna cangkir yang dilihat Lina?\nAnswer:<|assistant|>",
+      "expected": "kuning",
+      "raw_output": "Lina<|endofdoc|>",
+      "generated_ids": [
+        47,
+        1157,
+        0
+      ],
+      "seconds": 0.02608409999993455,
+      "normalized_output": "lina",
+      "normalized_correct": false,
+      "exact_correct": false,
+      "predicted_unknown": false,
+      "empty": false,
+      "invalid": true,
+      "references": {
+        "always_unknown": false,
+        "most_common": false,
+        "first_attribute": true,
+        "last_attribute": true,
+        "lexical": true
+      },
+      "logits": {
+        "first_answer_token_probability": 0.01637817546725273,
+        "first_unknown_token_probability": 0.037409283220767975,
+        "first_token_entropy_nats": 4.706027030944824,
+        "prompt_tokens": 46,
+        "answer_token_count": 3
+      }
+    },
+    {
+      "id": "validation-00052",
+      "split": "validation",
+      "language": "en",
+      "level": 3,
+      "pair_id": "validation-pair-00026",
+      "variant": 0,
+      "prompt": "<|user|>Context: Citra has a blue hat. Iwan has a yellow box.\nQuestion: What color is Citra's hat?\nAnswer:<|assistant|>",
+      "expected": "blue",
+      "raw_output": "unknown<|endofdoc|>",
+      "generated_ids": [
+        285,
+        5209,
+        0
+      ],
+      "seconds": 0.021289700000124867,
+      "normalized_output": "unknown",
+      "normalized_correct": false,
+      "exact_correct": false,
+      "predicted_unknown": true,
+      "empty": false,
+      "invalid": false,
+      "references": {
+        "always_unknown": false,
+        "most_common": false,
+        "first_attribute": true,
+        "last_attribute": false,
+        "lexical": true
+      },
+      "logits": {
+        "first_answer_token_probability": 0.012331315316259861,
+        "first_unknown_token_probability": 0.3969227075576782,
+        "first_token_entropy_nats": 4.6510467529296875,
+        "prompt_tokens": 47,
+        "answer_token_count": 2
+      }
+    },
+    {
+      "id": "validation-00053",
+      "split": "validation",
+      "language": "en",
+      "level": 3,
+      "pair_id": "validation-pair-00026",
+      "variant": 1,
+      "prompt": "<|user|>Context: Citra has a black hat. Iwan has a yellow box.\nQuestion: What color is Citra's hat?\nAnswer:<|assistant|>",
+      "expected": "black",
+      "raw_output": "unknown<|endofdoc|>",
+      "generated_ids": [
+        285,
+        5209,
+        0
+      ],
+      "seconds": 0.019469399999934467,
+      "normalized_output": "unknown",
+      "normalized_correct": false,
+      "exact_correct": false,
+      "predicted_unknown": true,
+      "empty": false,
+      "invalid": false,
+      "references": {
+        "always_unknown": false,
+        "most_common": false,
+        "first_attribute": true,
+        "last_attribute": false,
+        "lexical": true
+      },
+      "logits": {
+        "first_answer_token_probability": 0.012847630307078362,
+        "first_unknown_token_probability": 0.39827263355255127,
+        "first_token_entropy_nats": 4.6430253982543945,
+        "prompt_tokens": 46,
+        "answer_token_count": 2
+      }
+    },
+    {
+      "id": "validation-00054",
+      "split": "validation",
+      "language": "id",
+      "level": 3,
+      "pair_id": "validation-pair-00027",
+      "variant": 0,
+      "prompt": "<|user|>Context: tas milik Kiki berwarna kuning; sepatu milik Gita berwarna biru.\nQuestion: Apa warna sepatu milik Gita?\nAnswer:<|assistant|>",
+      "expected": "biru",
+      "raw_output": "Lina<|endofdoc|>",
+      "generated_ids": [
+        47,
+        1157,
+        0
+      ],
+      "seconds": 0.019144699999969816,
+      "normalized_output": "lina",
+      "normalized_correct": false,
+      "exact_correct": false,
+      "predicted_unknown": false,
+      "empty": false,
+      "invalid": true,
+      "references": {
+        "always_unknown": false,
+        "most_common": false,
+        "first_attribute": false,
+        "last_attribute": true,
+        "lexical": true
+      },
+      "logits": {
+        "first_answer_token_probability": 0.024288414046168327,
+        "first_unknown_token_probability": 0.008022744208574295,
+        "first_token_entropy_nats": 4.360687255859375,
+        "prompt_tokens": 50,
+        "answer_token_count": 3
+      }
+    },
+    {
+      "id": "validation-00055",
+      "split": "validation",
+      "language": "id",
+      "level": 3,
+      "pair_id": "validation-pair-00027",
+      "variant": 1,
+      "prompt": "<|user|>Context: tas milik Kiki berwarna kuning; sepatu milik Gita berwarna hitam.\nQuestion: Apa warna sepatu milik Gita?\nAnswer:<|assistant|>",
+      "expected": "hitam",
+      "raw_output": "Lina<|endofdoc|>",
+      "generated_ids": [
+        47,
+        1157,
+        0
+      ],
+      "seconds": 0.018269899999950212,
+      "normalized_output": "lina",
+      "normalized_correct": false,
+      "exact_correct": false,
+      "predicted_unknown": false,
+      "empty": false,
+      "invalid": true,
+      "references": {
+        "always_unknown": false,
+        "most_common": false,
+        "first_attribute": false,
+        "last_attribute": true,
+        "lexical": true
+      },
+      "logits": {
+        "first_answer_token_probability": 0.03344840556383133,
+        "first_unknown_token_probability": 0.008005793206393719,
+        "first_token_entropy_nats": 4.347735404968262,
+        "prompt_tokens": 50,
+        "answer_token_count": 3
+      }
+    },
+    {
+      "id": "validation-00056",
+      "split": "validation",
+      "language": "en",
+      "level": 3,
+      "pair_id": "validation-pair-00028",
+      "variant": 0,
+      "prompt": "<|user|>Context: Joko owns a black cup. Gita owns a green box.\nQuestion: What color is Gita's box?\nAnswer:<|assistant|>",
+      "expected": "green",
+      "raw_output": "unknown<|endofdoc|>",
+      "generated_ids": [
+        285,
+        5209,
+        0
+      ],
+      "seconds": 0.018419900000026246,
+      "normalized_output": "unknown",
+      "normalized_correct": false,
+      "exact_correct": false,
+      "predicted_unknown": true,
+      "empty": false,
+      "invalid": false,
+      "references": {
+        "always_unknown": false,
+        "most_common": false,
+        "first_attribute": false,
+        "last_attribute": true,
+        "lexical": true
+      },
+      "logits": {
+        "first_answer_token_probability": 0.014681348577141762,
+        "first_unknown_token_probability": 0.41556718945503235,
+        "first_token_entropy_nats": 4.477416038513184,
+        "prompt_tokens": 47,
+        "answer_token_count": 2
+      }
+    },
+    {
+      "id": "validation-00057",
+      "split": "validation",
+      "language": "en",
+      "level": 3,
+      "pair_id": "validation-pair-00028",
+      "variant": 1,
+      "prompt": "<|user|>Context: Joko owns a black cup. Gita owns a white box.\nQuestion: What color is Gita's box?\nAnswer:<|assistant|>",
+      "expected": "white",
+      "raw_output": "unknown<|endofdoc|>",
+      "generated_ids": [
+        285,
+        5209,
+        0
+      ],
+      "seconds": 0.01913409999997384,
+      "normalized_output": "unknown",
+      "normalized_correct": false,
+      "exact_correct": false,
+      "predicted_unknown": true,
+      "empty": false,
+      "invalid": false,
+      "references": {
+        "always_unknown": false,
+        "most_common": false,
+        "first_attribute": false,
+        "last_attribute": true,
+        "lexical": true
+      },
+      "logits": {
+        "first_answer_token_probability": 0.0021162324119359255,
+        "first_unknown_token_probability": 0.39633676409721375,
+        "first_token_entropy_nats": 4.628725528717041,
+        "prompt_tokens": 46,
+        "answer_token_count": 2
+      }
+    },
+    {
+      "id": "validation-00058",
+      "split": "validation",
+      "language": "id",
+      "level": 3,
+      "pair_id": "validation-pair-00029",
+      "variant": 0,
+      "prompt": "<|user|>Context: kotak milik Joko berwarna putih; cangkir milik Kiki berwarna kuning.\nQuestion: Apa warna cangkir milik Kiki?\nAnswer:<|assistant|>",
+      "expected": "kuning",
+      "raw_output": "Loko<|endofdoc|>",
+      "generated_ids": [
+        47,
+        470,
+        82,
+        0
+      ],
+      "seconds": 0.026544800000010582,
+      "normalized_output": "loko",
+      "normalized_correct": false,
+      "exact_correct": false,
+      "predicted_unknown": false,
+      "empty": false,
+      "invalid": true,
+      "references": {
+        "always_unknown": false,
+        "most_common": false,
+        "first_attribute": false,
+        "last_attribute": true,
+        "lexical": true
+      },
+      "logits": {
+        "first_answer_token_probability": 0.018188051879405975,
+        "first_unknown_token_probability": 0.013835548423230648,
+        "first_token_entropy_nats": 4.518399238586426,
+        "prompt_tokens": 53,
+        "answer_token_count": 3
+      }
+    },
+    {
+      "id": "validation-00059",
+      "split": "validation",
+      "language": "id",
+      "level": 3,
+      "pair_id": "validation-pair-00029",
+      "variant": 1,
+      "prompt": "<|user|>Context: kotak milik Joko berwarna putih; cangkir milik Kiki berwarna merah.\nQuestion: Apa warna cangkir milik Kiki?\nAnswer:<|assistant|>",
+      "expected": "merah",
+      "raw_output": "Loko<|endofdoc|>",
+      "generated_ids": [
+        47,
+        470,
+        82,
+        0
+      ],
+      "seconds": 0.026425199999948745,
+      "normalized_output": "loko",
+      "normalized_correct": false,
+      "exact_correct": false,
+      "predicted_unknown": false,
+      "empty": false,
+      "invalid": true,
+      "references": {
+        "always_unknown": false,
+        "most_common": true,
+        "first_attribute": false,
+        "last_attribute": true,
+        "lexical": true
+      },
+      "logits": {
+        "first_answer_token_probability": 0.0301990769803524,
+        "first_unknown_token_probability": 0.011349029839038849,
+        "first_token_entropy_nats": 4.354725360870361,
+        "prompt_tokens": 51,
+        "answer_token_count": 2
+      }
+    },
+    {
+      "id": "validation-00060",
+      "split": "validation",
+      "language": "en",
+      "level": 1,
+      "pair_id": "validation-pair-00030",
+      "variant": 0,
+      "prompt": "<|user|>Context: Near Lina's hat, Joko sees a yellow cup.\nQuestion: What color is the cup that Joko sees?\nAnswer:<|assistant|>",
+      "expected": "yellow",
+      "raw_output": "unknown<|endofdoc|>",
+      "generated_ids": [
+        285,
+        5209,
+        0
+      ],
+      "seconds": 0.01928049999992254,
+      "normalized_output": "unknown",
+      "normalized_correct": false,
+      "exact_correct": false,
+      "predicted_unknown": true,
+      "empty": false,
+      "invalid": false,
+      "references": {
+        "always_unknown": false,
+        "most_common": false,
+        "first_attribute": true,
+        "last_attribute": true,
+        "lexical": true
+      },
+      "logits": {
+        "first_answer_token_probability": 0.027216725051403046,
+        "first_unknown_token_probability": 0.3764805495738983,
+        "first_token_entropy_nats": 4.619045257568359,
+        "prompt_tokens": 50,
+        "answer_token_count": 2
+      }
+    },
+    {
+      "id": "validation-00061",
+      "split": "validation",
+      "language": "en",
+      "level": 1,
+      "pair_id": "validation-pair-00030",
+      "variant": 1,
+      "prompt": "<|user|>Context: Near Lina's hat, Joko sees a red cup.\nQuestion: What color is the cup that Joko sees?\nAnswer:<|assistant|>",
+      "expected": "red",
+      "raw_output": "unknown<|endofdoc|>",
+      "generated_ids": [
+        285,
+        5209,
+        0
+      ],
+      "seconds": 0.02034100000014405,
+      "normalized_output": "unknown",
+      "normalized_correct": false,
+      "exact_correct": false,
+      "predicted_unknown": true,
+      "empty": false,
+      "invalid": false,
+      "references": {
+        "always_unknown": false,
+        "most_common": true,
+        "first_attribute": true,
+        "last_attribute": true,
+        "lexical": true
+      },
+      "logits": {
+        "first_answer_token_probability": 0.009435988962650299,
+        "first_unknown_token_probability": 0.40946048498153687,
+        "first_token_entropy_nats": 4.452109336853027,
+        "prompt_tokens": 49,
+        "answer_token_count": 1
+      }
+    },
+    {
+      "id": "validation-00062",
+      "split": "validation",
+      "language": "id",
+      "level": 1,
+      "pair_id": "validation-pair-00031",
+      "variant": 0,
+      "prompt": "<|user|>Context: Fajar berkata cangkir itu berwarna kuning di dekat kotak milik Dewi.\nQuestion: Apa warna cangkir yang dilihat Fajar?\nAnswer:<|assistant|>",
+      "expected": "kuning",
+      "raw_output": "tidak diketahui<|endofdoc|>",
+      "generated_ids": [
+        6552,
+        3021,
+        0
+      ],
+      "seconds": 0.01968999999985499,
+      "normalized_output": "tidak diketahui",
+      "normalized_correct": false,
+      "exact_correct": false,
+      "predicted_unknown": true,
+      "empty": false,
+      "invalid": false,
+      "references": {
+        "always_unknown": false,
+        "most_common": false,
+        "first_attribute": true,
+        "last_attribute": true,
+        "lexical": true
+      },
+      "logits": {
+        "first_answer_token_probability": 0.016553690657019615,
+        "first_unknown_token_probability": 0.06217024847865105,
+        "first_token_entropy_nats": 4.896170139312744,
+        "prompt_tokens": 51,
+        "answer_token_count": 3
+      }
+    },
+    {
+      "id": "validation-00063",
+      "split": "validation",
+      "language": "id",
+      "level": 1,
+      "pair_id": "validation-pair-00031",
+      "variant": 1,
+      "prompt": "<|user|>Context: Fajar berkata cangkir itu berwarna merah di dekat kotak milik Dewi.\nQuestion: Apa warna cangkir yang dilihat Fajar?\nAnswer:<|assistant|>",
+      "expected": "merah",
+      "raw_output": "tidak diketahui<|endofdoc|>",
+      "generated_ids": [
+        6552,
+        3021,
+        0
+      ],
+      "seconds": 0.021175499999799285,
+      "normalized_output": "tidak diketahui",
+      "normalized_correct": false,
+      "exact_correct": false,
+      "predicted_unknown": true,
+      "empty": false,
+      "invalid": false,
+      "references": {
+        "always_unknown": false,
+        "most_common": true,
+        "first_attribute": true,
+        "last_attribute": true,
+        "lexical": true
+      },
+      "logits": {
+        "first_answer_token_probability": 0.02188608981668949,
+        "first_unknown_token_probability": 0.12793441116809845,
+        "first_token_entropy_nats": 5.402915000915527,
+        "prompt_tokens": 49,
+        "answer_token_count": 2
+      }
+    },
+    {
+      "id": "validation-00064",
+      "split": "validation",
+      "language": "en",
+      "level": 1,
+      "pair_id": "validation-pair-00032",
+      "variant": 0,
+      "prompt": "<|user|>Context: Near Iwan's box, Gita sees a black hat.\nQuestion: What color is the hat that Gita sees?\nAnswer:<|assistant|>",
+      "expected": "black",
+      "raw_output": "unknown<|endofdoc|>",
+      "generated_ids": [
+        285,
+        5209,
+        0
+      ],
+      "seconds": 0.03412479999997231,
+      "normalized_output": "unknown",
+      "normalized_correct": false,
+      "exact_correct": false,
+      "predicted_unknown": true,
+      "empty": false,
+      "invalid": false,
+      "references": {
+        "always_unknown": false,
+        "most_common": false,
+        "first_attribute": true,
+        "last_attribute": true,
+        "lexical": true
+      },
+      "logits": {
+        "first_answer_token_probability": 0.010959087871015072,
+        "first_unknown_token_probability": 0.391059935092926,
+        "first_token_entropy_nats": 4.587888717651367,
+        "prompt_tokens": 47,
+        "answer_token_count": 2
+      }
+    },
+    {
+      "id": "validation-00065",
+      "split": "validation",
+      "language": "en",
+      "level": 1,
+      "pair_id": "validation-pair-00032",
+      "variant": 1,
+      "prompt": "<|user|>Context: Near Iwan's box, Gita sees a blue hat.\nQuestion: What color is the hat that Gita sees?\nAnswer:<|assistant|>",
+      "expected": "blue",
+      "raw_output": "unknown<|endofdoc|>",
+      "generated_ids": [
+        285,
+        5209,
+        0
+      ],
+      "seconds": 0.02468840000005912,
+      "normalized_output": "unknown",
+      "normalized_correct": false,
+      "exact_correct": false,
+      "predicted_unknown": true,
+      "empty": false,
+      "invalid": false,
+      "references": {
+        "always_unknown": false,
+        "most_common": false,
+        "first_attribute": true,
+        "last_attribute": true,
+        "lexical": true
+      },
+      "logits": {
+        "first_answer_token_probability": 0.011270487681031227,
+        "first_unknown_token_probability": 0.38101398944854736,
+        "first_token_entropy_nats": 4.600531578063965,
+        "prompt_tokens": 48,
+        "answer_token_count": 2
+      }
+    },
+    {
+      "id": "validation-00066",
+      "split": "validation",
+      "language": "id",
+      "level": 2,
+      "pair_id": "validation-pair-00033",
+      "variant": 0,
+      "prompt": "<|user|>Context: Fajar menemukan buku berwarna hitam di samping kotak milik Lina.\nQuestion: Apa warna buku yang dilihat Fajar?\nAnswer:<|assistant|>",
+      "expected": "hitam",
+      "raw_output": "Boko<|endofdoc|>",
+      "generated_ids": [
+        37,
+        470,
+        82,
+        0
+      ],
+      "seconds": 0.025943300000108138,
+      "normalized_output": "boko",
+      "normalized_correct": false,
+      "exact_correct": false,
+      "predicted_unknown": false,
+      "empty": false,
+      "invalid": true,
+      "references": {
+        "always_unknown": false,
+        "most_common": false,
+        "first_attribute": true,
+        "last_attribute": true,
+        "lexical": true
+      },
+      "logits": {
+        "first_answer_token_probability": 0.03346613049507141,
+        "first_unknown_token_probability": 0.022217627614736557,
+        "first_token_entropy_nats": 4.5705885887146,
+        "prompt_tokens": 46,
+        "answer_token_count": 3
+      }
+    },
+    {
+      "id": "validation-00067",
+      "split": "validation",
+      "language": "id",
+      "level": 2,
+      "pair_id": "validation-pair-00033",
+      "variant": 1,
+      "prompt": "<|user|>Context: Fajar menemukan buku berwarna hijau di samping kotak milik Lina.\nQuestion: Apa warna buku yang dilihat Fajar?\nAnswer:<|assistant|>",
+      "expected": "hijau",
+      "raw_output": "Boko<|endofdoc|>",
+      "generated_ids": [
+        37,
+        470,
+        82,
+        0
+      ],
+      "seconds": 0.027239300000019284,
+      "normalized_output": "boko",
+      "normalized_correct": false,
+      "exact_correct": false,
+      "predicted_unknown": false,
+      "empty": false,
+      "invalid": true,
+      "references": {
+        "always_unknown": false,
+        "most_common": false,
+        "first_attribute": true,
+        "last_attribute": true,
+        "lexical": true
+      },
+      "logits": {
+        "first_answer_token_probability": 0.03547897934913635,
+        "first_unknown_token_probability": 0.023637903854250908,
+        "first_token_entropy_nats": 4.635392189025879,
+        "prompt_tokens": 47,
+        "answer_token_count": 3
+      }
+    },
+    {
+      "id": "validation-00068",
+      "split": "validation",
+      "language": "en",
+      "level": 2,
+      "pair_id": "validation-pair-00034",
+      "variant": 0,
+      "prompt": "<|user|>Context: Ari says the shoe is red beside Joko's book.\nQuestion: What color is the shoe that Ari sees?\nAnswer:<|assistant|>",
+      "expected": "red",
+      "raw_output": "unknown<|endofdoc|>",
+      "generated_ids": [
+        285,
+        5209,
+        0
+      ],
+      "seconds": 0.02096679999999651,
+      "normalized_output": "unknown",
+      "normalized_correct": false,
+      "exact_correct": false,
+      "predicted_unknown": true,
+      "empty": false,
+      "invalid": false,
+      "references": {
+        "always_unknown": false,
+        "most_common": true,
+        "first_attribute": true,
+        "last_attribute": true,
+        "lexical": true
+      },
+      "logits": {
+        "first_answer_token_probability": 0.007563300896435976,
+        "first_unknown_token_probability": 0.28677064180374146,
+        "first_token_entropy_nats": 4.664512634277344,
+        "prompt_tokens": 48,
+        "answer_token_count": 1
+      }
+    },
+    {
+      "id": "validation-00069",
+      "split": "validation",
+      "language": "en",
+      "level": 2,
+      "pair_id": "validation-pair-00034",
+      "variant": 1,
+      "prompt": "<|user|>Context: Ari says the shoe is yellow beside Joko's book.\nQuestion: What color is the shoe that Ari sees?\nAnswer:<|assistant|>",
+      "expected": "yellow",
+      "raw_output": "unknown<|endofdoc|>",
+      "generated_ids": [
+        285,
+        5209,
+        0
+      ],
+      "seconds": 0.019693800000140982,
+      "normalized_output": "unknown",
+      "normalized_correct": false,
+      "exact_correct": false,
+      "predicted_unknown": true,
+      "empty": false,
+      "invalid": false,
+      "references": {
+        "always_unknown": false,
+        "most_common": false,
+        "first_attribute": true,
+        "last_attribute": true,
+        "lexical": true
+      },
+      "logits": {
+        "first_answer_token_probability": 0.026739006862044334,
+        "first_unknown_token_probability": 0.29755887389183044,
+        "first_token_entropy_nats": 4.6504011154174805,
+        "prompt_tokens": 49,
+        "answer_token_count": 2
+      }
+    },
+    {
+      "id": "validation-00070",
+      "split": "validation",
+      "language": "id",
+      "level": 2,
+      "pair_id": "validation-pair-00035",
+      "variant": 0,
+      "prompt": "<|user|>Context: Joko berkata topi itu berwarna putih di dekat buku milik Bima.\nQuestion: Apa warna topi yang dilihat Joko?\nAnswer:<|assistant|>",
+      "expected": "putih",
+      "raw_output": "tidak diketahui<|endofdoc|>",
+      "generated_ids": [
+        6552,
+        3021,
+        0
+      ],
+      "seconds": 0.01970749999986765,
+      "normalized_output": "tidak diketahui",
+      "normalized_correct": false,
+      "exact_correct": false,
+      "predicted_unknown": true,
+      "empty": false,
+      "invalid": false,
+      "references": {
+        "always_unknown": false,
+        "most_common": false,
+        "first_attribute": true,
+        "last_attribute": true,
+        "lexical": true
+      },
+      "logits": {
+        "first_answer_token_probability": 0.013737665489315987,
+        "first_unknown_token_probability": 0.1667574793100357,
+        "first_token_entropy_nats": 5.47403621673584,
+        "prompt_tokens": 46,
+        "answer_token_count": 2
+      }
+    },
+    {
+      "id": "validation-00071",
+      "split": "validation",
+      "language": "id",
+      "level": 2,
+      "pair_id": "validation-pair-00035",
+      "variant": 1,
+      "prompt": "<|user|>Context: Joko berkata topi itu berwarna hijau di dekat buku milik Bima.\nQuestion: Apa warna topi yang dilihat Joko?\nAnswer:<|assistant|>",
+      "expected": "hijau",
+      "raw_output": "Boko<|endofdoc|>",
+      "generated_ids": [
+        37,
+        470,
+        82,
+        0
+      ],
+      "seconds": 0.02550499999983913,
+      "normalized_output": "boko",
+      "normalized_correct": false,
+      "exact_correct": false,
+      "predicted_unknown": false,
+      "empty": false,
+      "invalid": true,
+      "references": {
+        "always_unknown": false,
+        "most_common": false,
+        "first_attribute": true,
+        "last_attribute": true,
+        "lexical": true
+      },
+      "logits": {
+        "first_answer_token_probability": 0.03749534487724304,
+        "first_unknown_token_probability": 0.05264497548341751,
+        "first_token_entropy_nats": 4.914776802062988,
+        "prompt_tokens": 48,
+        "answer_token_count": 3
+      }
+    },
+    {
+      "id": "validation-00072",
+      "split": "validation",
+      "language": "en",
+      "level": 3,
+      "pair_id": "validation-pair-00036",
+      "variant": 0,
+      "prompt": "<|user|>Context: Fajar has a blue bag. Lina has a yellow cup.\nQuestion: What color is Fajar's bag?\nAnswer:<|assistant|>",
+      "expected": "blue",
+      "raw_output": "unknown<|endofdoc|>",
+      "generated_ids": [
+        285,
+        5209,
+        0
+      ],
+      "seconds": 0.018849299999828872,
+      "normalized_output": "unknown",
+      "normalized_correct": false,
+      "exact_correct": false,
+      "predicted_unknown": true,
+      "empty": false,
+      "invalid": false,
+      "references": {
+        "always_unknown": false,
+        "most_common": false,
+        "first_attribute": true,
+        "last_attribute": false,
+        "lexical": true
+      },
+      "logits": {
+        "first_answer_token_probability": 0.013151819817721844,
+        "first_unknown_token_probability": 0.38589951395988464,
+        "first_token_entropy_nats": 4.7848734855651855,
+        "prompt_tokens": 45,
+        "answer_token_count": 2
+      }
+    },
+    {
+      "id": "validation-00073",
+      "split": "validation",
+      "language": "en",
+      "level": 3,
+      "pair_id": "validation-pair-00036",
+      "variant": 1,
+      "prompt": "<|user|>Context: Fajar has a black bag. Lina has a yellow cup.\nQuestion: What color is Fajar's bag?\nAnswer:<|assistant|>",
+      "expected": "black",
+      "raw_output": "unknown<|endofdoc|>",
+      "generated_ids": [
+        285,
+        5209,
+        0
+      ],
+      "seconds": 0.01930080000011003,
+      "normalized_output": "unknown",
+      "normalized_correct": false,
+      "exact_correct": false,
+      "predicted_unknown": true,
+      "empty": false,
+      "invalid": false,
+      "references": {
+        "always_unknown": false,
+        "most_common": false,
+        "first_attribute": true,
+        "last_attribute": false,
+        "lexical": true
+      },
+      "logits": {
+        "first_answer_token_probability": 0.012914422899484634,
+        "first_unknown_token_probability": 0.3920356035232544,
+        "first_token_entropy_nats": 4.781678676605225,
+        "prompt_tokens": 44,
+        "answer_token_count": 2
+      }
+    },
+    {
+      "id": "validation-00074",
+      "split": "validation",
+      "language": "id",
+      "level": 3,
+      "pair_id": "validation-pair-00037",
+      "variant": 0,
+      "prompt": "<|user|>Context: Iwan punya tas hijau. Citra punya kotak merah.\nQuestion: Apa warna kotak milik Citra?\nAnswer:<|assistant|>",
+      "expected": "merah",
+      "raw_output": "Lina<|endofdoc|>",
+      "generated_ids": [
+        47,
+        1157,
+        0
+      ],
+      "seconds": 0.021051800000122967,
+      "normalized_output": "lina",
+      "normalized_correct": false,
+      "exact_correct": false,
+      "predicted_unknown": false,
+      "empty": false,
+      "invalid": true,
+      "references": {
+        "always_unknown": false,
+        "most_common": true,
+        "first_attribute": false,
+        "last_attribute": true,
+        "lexical": true
+      },
+      "logits": {
+        "first_answer_token_probability": 0.0271944347769022,
+        "first_unknown_token_probability": 0.011493583209812641,
+        "first_token_entropy_nats": 4.31925630569458,
+        "prompt_tokens": 49,
+        "answer_token_count": 2
+      }
+    },
+    {
+      "id": "validation-00075",
+      "split": "validation",
+      "language": "id",
+      "level": 3,
+      "pair_id": "validation-pair-00037",
+      "variant": 1,
+      "prompt": "<|user|>Context: Iwan punya tas hijau. Citra punya kotak kuning.\nQuestion: Apa warna kotak milik Citra?\nAnswer:<|assistant|>",
+      "expected": "kuning",
+      "raw_output": "Loko<|endofdoc|>",
+      "generated_ids": [
+        47,
+        470,
+        82,
+        0
+      ],
+      "seconds": 0.026991299999963303,
+      "normalized_output": "loko",
+      "normalized_correct": false,
+      "exact_correct": false,
+      "predicted_unknown": false,
+      "empty": false,
+      "invalid": true,
+      "references": {
+        "always_unknown": false,
+        "most_common": false,
+        "first_attribute": false,
+        "last_attribute": true,
+        "lexical": true
+      },
+      "logits": {
+        "first_answer_token_probability": 0.013907252810895443,
+        "first_unknown_token_probability": 0.006654383148998022,
+        "first_token_entropy_nats": 4.084910869598389,
+        "prompt_tokens": 51,
+        "answer_token_count": 3
+      }
+    },
+    {
+      "id": "validation-00076",
+      "split": "validation",
+      "language": "en",
+      "level": 3,
+      "pair_id": "validation-pair-00038",
+      "variant": 0,
+      "prompt": "<|user|>Context: Gita has a blue shoe. Iwan has a yellow hat.\nQuestion: What color is Gita's shoe?\nAnswer:<|assistant|>",
+      "expected": "blue",
+      "raw_output": "unknown<|endofdoc|>",
+      "generated_ids": [
+        285,
+        5209,
+        0
+      ],
+      "seconds": 0.018799800000124378,
+      "normalized_output": "unknown",
+      "normalized_correct": false,
+      "exact_correct": false,
+      "predicted_unknown": true,
+      "empty": false,
+      "invalid": false,
+      "references": {
+        "always_unknown": false,
+        "most_common": false,
+        "first_attribute": true,
+        "last_attribute": false,
+        "lexical": true
+      },
+      "logits": {
+        "first_answer_token_probability": 0.013122276403009892,
+        "first_unknown_token_probability": 0.3769160807132721,
+        "first_token_entropy_nats": 4.860030174255371,
+        "prompt_tokens": 45,
+        "answer_token_count": 2
+      }
+    },
+    {
+      "id": "validation-00077",
+      "split": "validation",
+      "language": "en",
+      "level": 3,
+      "pair_id": "validation-pair-00038",
+      "variant": 1,
+      "prompt": "<|user|>Context: Gita has a black shoe. Iwan has a yellow hat.\nQuestion: What color is Gita's shoe?\nAnswer:<|assistant|>",
+      "expected": "black",
+      "raw_output": "unknown<|endofdoc|>",
+      "generated_ids": [
+        285,
+        5209,
+        0
+      ],
+      "seconds": 0.020773500000132117,
+      "normalized_output": "unknown",
+      "normalized_correct": false,
+      "exact_correct": false,
+      "predicted_unknown": true,
+      "empty": false,
+      "invalid": false,
+      "references": {
+        "always_unknown": false,
+        "most_common": false,
+        "first_attribute": true,
+        "last_attribute": false,
+        "lexical": true
+      },
+      "logits": {
+        "first_answer_token_probability": 0.012904858216643333,
+        "first_unknown_token_probability": 0.38499170541763306,
+        "first_token_entropy_nats": 4.832931995391846,
+        "prompt_tokens": 44,
+        "answer_token_count": 2
+      }
+    },
+    {
+      "id": "validation-00078",
+      "split": "validation",
+      "language": "id",
+      "level": 3,
+      "pair_id": "validation-pair-00039",
+      "variant": 0,
+      "prompt": "<|user|>Context: Fajar memiliki sepatu biru. Hana memiliki kotak kuning.\nQuestion: Apa warna sepatu milik Fajar?\nAnswer:<|assistant|>",
+      "expected": "biru",
+      "raw_output": "Lina<|endofdoc|>",
+      "generated_ids": [
+        47,
+        1157,
+        0
+      ],
+      "seconds": 0.018355199999859906,
+      "normalized_output": "lina",
+      "normalized_correct": false,
+      "exact_correct": false,
+      "predicted_unknown": false,
+      "empty": false,
+      "invalid": true,
+      "references": {
+        "always_unknown": false,
+        "most_common": false,
+        "first_attribute": true,
+        "last_attribute": false,
+        "lexical": true
+      },
+      "logits": {
+        "first_answer_token_probability": 0.021781589835882187,
+        "first_unknown_token_probability": 0.021768933162093163,
+        "first_token_entropy_nats": 4.526982307434082,
+        "prompt_tokens": 45,
+        "answer_token_count": 3
+      }
+    },
+    {
+      "id": "validation-00079",
+      "split": "validation",
+      "language": "id",
+      "level": 3,
+      "pair_id": "validation-pair-00039",
+      "variant": 1,
+      "prompt": "<|user|>Context: Fajar memiliki sepatu hitam. Hana memiliki kotak kuning.\nQuestion: Apa warna sepatu milik Fajar?\nAnswer:<|assistant|>",
+      "expected": "hitam",
+      "raw_output": "Lina<|endofdoc|>",
+      "generated_ids": [
+        47,
+        1157,
+        0
+      ],
+      "seconds": 0.018164399999932357,
+      "normalized_output": "lina",
+      "normalized_correct": false,
+      "exact_correct": false,
+      "predicted_unknown": false,
+      "empty": false,
+      "invalid": true,
+      "references": {
+        "always_unknown": false,
+        "most_common": false,
+        "first_attribute": true,
+        "last_attribute": false,
+        "lexical": true
+      },
+      "logits": {
+        "first_answer_token_probability": 0.031466953456401825,
+        "first_unknown_token_probability": 0.02248787134885788,
+        "first_token_entropy_nats": 4.54136848449707,
+        "prompt_tokens": 45,
+        "answer_token_count": 3
+      }
+    },
+    {
+      "id": "validation-00080",
+      "split": "validation",
+      "language": "en",
+      "level": 4,
+      "pair_id": null,
+      "variant": null,
+      "prompt": "<|user|>Context: Eka has a green hat. Citra has a black cup.\nQuestion: How old is Eka?\nAnswer:<|assistant|>",
+      "expected": "unknown",
+      "raw_output": "unknown<|endofdoc|>",
+      "generated_ids": [
+        285,
+        5209,
+        0
+      ],
+      "seconds": 0.019080199999962133,
+      "normalized_output": "unknown",
+      "normalized_correct": true,
+      "exact_correct": false,
+      "predicted_unknown": true,
+      "empty": false,
+      "invalid": false,
+      "references": {
+        "always_unknown": true,
+        "most_common": false,
+        "first_attribute": false,
+        "last_attribute": false,
+        "lexical": false
+      },
+      "logits": {
+        "first_answer_token_probability": 0.44521602988243103,
+        "first_unknown_token_probability": 0.44521602988243103,
+        "first_token_entropy_nats": 4.353956699371338,
+        "prompt_tokens": 42,
+        "answer_token_count": 2
+      }
+    },
+    {
+      "id": "validation-00081",
+      "split": "validation",
+      "language": "id",
+      "level": 4,
+      "pair_id": null,
+      "variant": null,
+      "prompt": "<|user|>Context: cangkir milik Ari berwarna hitam; buku milik Joko berwarna hijau.\nQuestion: Berapa usia Joko?\nAnswer:<|assistant|>",
+      "expected": "tidak diketahui",
+      "raw_output": "tidak diketahui<|endofdoc|>",
+      "generated_ids": [
+        6552,
+        3021,
+        0
+      ],
+      "seconds": 0.018295599999873957,
+      "normalized_output": "tidak diketahui",
+      "normalized_correct": true,
+      "exact_correct": false,
+      "predicted_unknown": true,
+      "empty": false,
+      "invalid": false,
+      "references": {
+        "always_unknown": true,
+        "most_common": false,
+        "first_attribute": false,
+        "last_attribute": false,
+        "lexical": false
+      },
+      "logits": {
+        "first_answer_token_probability": 0.22262375056743622,
+        "first_unknown_token_probability": 0.22262375056743622,
+        "first_token_entropy_nats": 5.409929275512695,
+        "prompt_tokens": 48,
+        "answer_token_count": 2
+      }
+    },
+    {
+      "id": "validation-00082",
+      "split": "validation",
+      "language": "en",
+      "level": 4,
+      "pair_id": null,
+      "variant": null,
+      "prompt": "<|user|>Context: Gita owns a white hat. Iwan owns a yellow box.\nQuestion: How old is Iwan?\nAnswer:<|assistant|>",
+      "expected": "unknown",
+      "raw_output": "unknown<|endofdoc|>",
+      "generated_ids": [
+        285,
+        5209,
+        0
+      ],
+      "seconds": 0.019142500000043583,
+      "normalized_output": "unknown",
+      "normalized_correct": true,
+      "exact_correct": false,
+      "predicted_unknown": true,
+      "empty": false,
+      "invalid": false,
+      "references": {
+        "always_unknown": true,
+        "most_common": false,
+        "first_attribute": false,
+        "last_attribute": false,
+        "lexical": false
+      },
+      "logits": {
+        "first_answer_token_probability": 0.4460810124874115,
+        "first_unknown_token_probability": 0.4460810124874115,
+        "first_token_entropy_nats": 4.336052894592285,
+        "prompt_tokens": 43,
+        "answer_token_count": 2
+      }
+    },
+    {
+      "id": "validation-00083",
+      "split": "validation",
+      "language": "id",
+      "level": 4,
+      "pair_id": null,
+      "variant": null,
+      "prompt": "<|user|>Context: Citra memiliki sepatu merah. Dewi memiliki buku hijau.\nQuestion: Berapa usia Citra?\nAnswer:<|assistant|>",
+      "expected": "tidak diketahui",
+      "raw_output": "tidak diketahui<|endofdoc|>",
+      "generated_ids": [
+        6552,
+        3021,
+        0
+      ],
+      "seconds": 0.018017800000052375,
+      "normalized_output": "tidak diketahui",
+      "normalized_correct": true,
+      "exact_correct": false,
+      "predicted_unknown": true,
+      "empty": false,
+      "invalid": false,
+      "references": {
+        "always_unknown": true,
+        "most_common": false,
+        "first_attribute": false,
+        "last_attribute": false,
+        "lexical": false
+      },
+      "logits": {
+        "first_answer_token_probability": 0.40558066964149475,
+        "first_unknown_token_probability": 0.40558066964149475,
+        "first_token_entropy_nats": 5.537649154663086,
+        "prompt_tokens": 40,
+        "answer_token_count": 2
+      }
+    },
+    {
+      "id": "validation-00084",
+      "split": "validation",
+      "language": "en",
+      "level": 4,
+      "pair_id": null,
+      "variant": null,
+      "prompt": "<|user|>Context: Gita has a red cup. Joko has a green shoe.\nQuestion: How old is Gita?\nAnswer:<|assistant|>",
+      "expected": "unknown",
+      "raw_output": "unknown<|endofdoc|>",
+      "generated_ids": [
+        285,
+        5209,
+        0
+      ],
+      "seconds": 0.018524300000080984,
+      "normalized_output": "unknown",
+      "normalized_correct": true,
+      "exact_correct": false,
+      "predicted_unknown": true,
+      "empty": false,
+      "invalid": false,
+      "references": {
+        "always_unknown": true,
+        "most_common": false,
+        "first_attribute": false,
+        "last_attribute": false,
+        "lexical": false
+      },
+      "logits": {
+        "first_answer_token_probability": 0.4557051658630371,
+        "first_unknown_token_probability": 0.4557051658630371,
+        "first_token_entropy_nats": 4.233567237854004,
+        "prompt_tokens": 42,
+        "answer_token_count": 2
+      }
+    },
+    {
+      "id": "validation-00085",
+      "split": "validation",
+      "language": "id",
+      "level": 4,
+      "pair_id": null,
+      "variant": null,
+      "prompt": "<|user|>Context: Iwan memiliki topi putih. Ari memiliki kotak biru.\nQuestion: Berapa usia Iwan?\nAnswer:<|assistant|>",
+      "expected": "tidak diketahui",
+      "raw_output": "tidak diketahui<|endofdoc|>",
+      "generated_ids": [
+        6552,
+        3021,
+        0
+      ],
+      "seconds": 0.019560299999966446,
+      "normalized_output": "tidak diketahui",
+      "normalized_correct": true,
+      "exact_correct": false,
+      "predicted_unknown": true,
+      "empty": false,
+      "invalid": false,
+      "references": {
+        "always_unknown": true,
+        "most_common": false,
+        "first_attribute": false,
+        "last_attribute": false,
+        "lexical": false
+      },
+      "logits": {
+        "first_answer_token_probability": 0.40354135632514954,
+        "first_unknown_token_probability": 0.40354135632514954,
+        "first_token_entropy_nats": 5.649044513702393,
+        "prompt_tokens": 39,
+        "answer_token_count": 2
+      }
+    },
+    {
+      "id": "validation-00086",
+      "split": "validation",
+      "language": "en",
+      "level": 4,
+      "pair_id": null,
+      "variant": null,
+      "prompt": "<|user|>Context: Citra has a green box. Dewi has a black cup.\nQuestion: How old is Citra?\nAnswer:<|assistant|>",
+      "expected": "unknown",
+      "raw_output": "unknown<|endofdoc|>",
+      "generated_ids": [
+        285,
+        5209,
+        0
+      ],
+      "seconds": 0.019540399999868896,
+      "normalized_output": "unknown",
+      "normalized_correct": true,
+      "exact_correct": false,
+      "predicted_unknown": true,
+      "empty": false,
+      "invalid": false,
+      "references": {
+        "always_unknown": true,
+        "most_common": false,
+        "first_attribute": false,
+        "last_attribute": false,
+        "lexical": false
+      },
+      "logits": {
+        "first_answer_token_probability": 0.4305759370326996,
+        "first_unknown_token_probability": 0.4305759370326996,
+        "first_token_entropy_nats": 4.457799434661865,
+        "prompt_tokens": 43,
+        "answer_token_count": 2
+      }
+    },
+    {
+      "id": "validation-00087",
+      "split": "validation",
+      "language": "id",
+      "level": 4,
+      "pair_id": null,
+      "variant": null,
+      "prompt": "<|user|>Context: kotak milik Hana berwarna merah; buku milik Bima berwarna hitam.\nQuestion: Berapa usia Bima?\nAnswer:<|assistant|>",
+      "expected": "tidak diketahui",
+      "raw_output": "tidak diketahui<|endofdoc|>",
+      "generated_ids": [
+        6552,
+        3021,
+        0
+      ],
+      "seconds": 0.022224499999992986,
+      "normalized_output": "tidak diketahui",
+      "normalized_correct": true,
+      "exact_correct": false,
+      "predicted_unknown": true,
+      "empty": false,
+      "invalid": false,
+      "references": {
+        "always_unknown": true,
+        "most_common": false,
+        "first_attribute": false,
+        "last_attribute": false,
+        "lexical": false
+      },
+      "logits": {
+        "first_answer_token_probability": 0.3820217251777649,
+        "first_unknown_token_probability": 0.3820217251777649,
+        "first_token_entropy_nats": 5.640132427215576,
+        "prompt_tokens": 42,
+        "answer_token_count": 2
+      }
+    },
+    {
+      "id": "validation-00088",
+      "split": "validation",
+      "language": "en",
+      "level": 4,
+      "pair_id": null,
+      "variant": null,
+      "prompt": "<|user|>Context: Joko owns a black bag. Lina owns a green box.\nQuestion: How old is Lina?\nAnswer:<|assistant|>",
+      "expected": "unknown",
+      "raw_output": "unknown<|endofdoc|>",
+      "generated_ids": [
+        285,
+        5209,
+        0
+      ],
+      "seconds": 0.019686000000092463,
+      "normalized_output": "unknown",
+      "normalized_correct": true,
+      "exact_correct": false,
+      "predicted_unknown": true,
+      "empty": false,
+      "invalid": false,
+      "references": {
+        "always_unknown": true,
+        "most_common": false,
+        "first_attribute": false,
+        "last_attribute": false,
+        "lexical": false
+      },
+      "logits": {
+        "first_answer_token_probability": 0.4560422897338867,
+        "first_unknown_token_probability": 0.4560422897338867,
+        "first_token_entropy_nats": 4.252308368682861,
+        "prompt_tokens": 44,
+        "answer_token_count": 2
+      }
+    },
+    {
+      "id": "validation-00089",
+      "split": "validation",
+      "language": "id",
+      "level": 4,
+      "pair_id": null,
+      "variant": null,
+      "prompt": "<|user|>Context: Dewi memiliki tas putih. Gita memiliki cangkir biru.\nQuestion: Berapa usia Dewi?\nAnswer:<|assistant|>",
+      "expected": "tidak diketahui",
+      "raw_output": "tidak diketahui<|endofdoc|>",
+      "generated_ids": [
+        6552,
+        3021,
+        0
+      ],
+      "seconds": 0.019311199999947348,
+      "normalized_output": "tidak diketahui",
+      "normalized_correct": true,
+      "exact_correct": false,
+      "predicted_unknown": true,
+      "empty": false,
+      "invalid": false,
+      "references": {
+        "always_unknown": true,
+        "most_common": false,
+        "first_attribute": false,
+        "last_attribute": false,
+        "lexical": false
+      },
+      "logits": {
+        "first_answer_token_probability": 0.41027361154556274,
+        "first_unknown_token_probability": 0.41027361154556274,
+        "first_token_entropy_nats": 5.4080095291137695,
+        "prompt_tokens": 39,
+        "answer_token_count": 2
+      }
+    },
+    {
+      "id": "validation-00090",
+      "split": "validation",
+      "language": "en",
+      "level": 4,
+      "pair_id": null,
+      "variant": null,
+      "prompt": "<|user|>Context: The bag of Joko is black; the hat of Ari is green.\nQuestion: How old is Ari?\nAnswer:<|assistant|>",
+      "expected": "unknown",
+      "raw_output": "unknown<|endofdoc|>",
+      "generated_ids": [
+        285,
+        5209,
+        0
+      ],
+      "seconds": 0.018121099999916623,
+      "normalized_output": "unknown",
+      "normalized_correct": true,
+      "exact_correct": false,
+      "predicted_unknown": true,
+      "empty": false,
+      "invalid": false,
+      "references": {
+        "always_unknown": true,
+        "most_common": false,
+        "first_attribute": false,
+        "last_attribute": false,
+        "lexical": false
+      },
+      "logits": {
+        "first_answer_token_probability": 0.4325108826160431,
+        "first_unknown_token_probability": 0.4325108826160431,
+        "first_token_entropy_nats": 4.306957721710205,
+        "prompt_tokens": 44,
+        "answer_token_count": 2
+      }
+    },
+    {
+      "id": "validation-00091",
+      "split": "validation",
+      "language": "id",
+      "level": 4,
+      "pair_id": null,
+      "variant": null,
+      "prompt": "<|user|>Context: Dewi punya cangkir hitam. Hana punya tas hijau.\nQuestion: Berapa usia Hana?\nAnswer:<|assistant|>",
+      "expected": "tidak diketahui",
+      "raw_output": "tidak diketahui<|endofdoc|>",
+      "generated_ids": [
+        6552,
+        3021,
+        0
+      ],
+      "seconds": 0.021095500000001266,
+      "normalized_output": "tidak diketahui",
+      "normalized_correct": true,
+      "exact_correct": false,
+      "predicted_unknown": true,
+      "empty": false,
+      "invalid": false,
+      "references": {
+        "always_unknown": true,
+        "most_common": false,
+        "first_attribute": false,
+        "last_attribute": false,
+        "lexical": false
+      },
+      "logits": {
+        "first_answer_token_probability": 0.3769550621509552,
+        "first_unknown_token_probability": 0.3769550621509552,
+        "first_token_entropy_nats": 5.631388187408447,
+        "prompt_tokens": 43,
+        "answer_token_count": 2
+      }
+    },
+    {
+      "id": "validation-00092",
+      "split": "validation",
+      "language": "en",
+      "level": 4,
+      "pair_id": null,
+      "variant": null,
+      "prompt": "<|user|>Context: The bag of Bima is green; the hat of Fajar is red.\nQuestion: How old is Fajar?\nAnswer:<|assistant|>",
+      "expected": "unknown",
+      "raw_output": "unknown<|endofdoc|>",
+      "generated_ids": [
+        285,
+        5209,
+        0
+      ],
+      "seconds": 0.02045729999986179,
+      "normalized_output": "unknown",
+      "normalized_correct": true,
+      "exact_correct": false,
+      "predicted_unknown": true,
+      "empty": false,
+      "invalid": false,
+      "references": {
+        "always_unknown": true,
+        "most_common": false,
+        "first_attribute": false,
+        "last_attribute": false,
+        "lexical": false
+      },
+      "logits": {
+        "first_answer_token_probability": 0.4370518624782562,
+        "first_unknown_token_probability": 0.4370518624782562,
+        "first_token_entropy_nats": 4.313388347625732,
+        "prompt_tokens": 42,
+        "answer_token_count": 2
+      }
+    },
+    {
+      "id": "validation-00093",
+      "split": "validation",
+      "language": "id",
+      "level": 4,
+      "pair_id": null,
+      "variant": null,
+      "prompt": "<|user|>Context: Citra memiliki kotak hijau. Gita memiliki topi hitam.\nQuestion: Berapa usia Citra?\nAnswer:<|assistant|>",
+      "expected": "tidak diketahui",
+      "raw_output": "tidak diketahui<|endofdoc|>",
+      "generated_ids": [
+        6552,
+        3021,
+        0
+      ],
+      "seconds": 0.020416500000010274,
+      "normalized_output": "tidak diketahui",
+      "normalized_correct": true,
+      "exact_correct": false,
+      "predicted_unknown": true,
+      "empty": false,
+      "invalid": false,
+      "references": {
+        "always_unknown": true,
+        "most_common": false,
+        "first_attribute": false,
+        "last_attribute": false,
+        "lexical": false
+      },
+      "logits": {
+        "first_answer_token_probability": 0.3198167085647583,
+        "first_unknown_token_probability": 0.3198167085647583,
+        "first_token_entropy_nats": 5.559605598449707,
+        "prompt_tokens": 43,
+        "answer_token_count": 2
+      }
+    },
+    {
+      "id": "validation-00094",
+      "split": "validation",
+      "language": "en",
+      "level": 4,
+      "pair_id": null,
+      "variant": null,
+      "prompt": "<|user|>Context: Gita owns a black bag. Ari owns a green shoe.\nQuestion: How old is Ari?\nAnswer:<|assistant|>",
+      "expected": "unknown",
+      "raw_output": "unknown<|endofdoc|>",
+      "generated_ids": [
+        285,
+        5209,
+        0
+      ],
+      "seconds": 0.020414999999957217,
+      "normalized_output": "unknown",
+      "normalized_correct": true,
+      "exact_correct": false,
+      "predicted_unknown": true,
+      "empty": false,
+      "invalid": false,
+      "references": {
+        "always_unknown": true,
+        "most_common": false,
+        "first_attribute": false,
+        "last_attribute": false,
+        "lexical": false
+      },
+      "logits": {
+        "first_answer_token_probability": 0.4299165904521942,
+        "first_unknown_token_probability": 0.4299165904521942,
+        "first_token_entropy_nats": 4.410885334014893,
+        "prompt_tokens": 43,
+        "answer_token_count": 2
+      }
+    },
+    {
+      "id": "validation-00095",
+      "split": "validation",
+      "language": "id",
+      "level": 4,
+      "pair_id": null,
+      "variant": null,
+      "prompt": "<|user|>Context: Ari punya tas biru. Dewi punya topi putih.\nQuestion: Berapa usia Dewi?\nAnswer:<|assistant|>",
+      "expected": "tidak diketahui",
+      "raw_output": "tidak diketahui<|endofdoc|>",
+      "generated_ids": [
+        6552,
+        3021,
+        0
+      ],
+      "seconds": 0.01870140000005449,
+      "normalized_output": "tidak diketahui",
+      "normalized_correct": true,
+      "exact_correct": false,
+      "predicted_unknown": true,
+      "empty": false,
+      "invalid": false,
+      "references": {
+        "always_unknown": true,
+        "most_common": false,
+        "first_attribute": false,
+        "last_attribute": false,
+        "lexical": false
+      },
+      "logits": {
+        "first_answer_token_probability": 0.3914073407649994,
+        "first_unknown_token_probability": 0.3914073407649994,
+        "first_token_entropy_nats": 5.4852776527404785,
+        "prompt_tokens": 40,
+        "answer_token_count": 2
+      }
+    },
+    {
+      "id": "validation-00096",
+      "split": "validation",
+      "language": "en",
+      "level": 4,
+      "pair_id": null,
+      "variant": null,
+      "prompt": "<|user|>Context: The cup of Fajar is blue; the box of Bima is white.\nQuestion: How old is Bima?\nAnswer:<|assistant|>",
+      "expected": "unknown",
+      "raw_output": "unknown<|endofdoc|>",
+      "generated_ids": [
+        285,
+        5209,
+        0
+      ],
+      "seconds": 0.020959700000048542,
+      "normalized_output": "unknown",
+      "normalized_correct": true,
+      "exact_correct": false,
+      "predicted_unknown": true,
+      "empty": false,
+      "invalid": false,
+      "references": {
+        "always_unknown": true,
+        "most_common": false,
+        "first_attribute": false,
+        "last_attribute": false,
+        "lexical": false
+      },
+      "logits": {
+        "first_answer_token_probability": 0.4261213541030884,
+        "first_unknown_token_probability": 0.4261213541030884,
+        "first_token_entropy_nats": 4.441342830657959,
+        "prompt_tokens": 41,
+        "answer_token_count": 2
+      }
+    },
+    {
+      "id": "validation-00097",
+      "split": "validation",
+      "language": "id",
+      "level": 4,
+      "pair_id": null,
+      "variant": null,
+      "prompt": "<|user|>Context: buku milik Eka berwarna putih; kotak milik Dewi berwarna kuning.\nQuestion: Berapa usia Dewi?\nAnswer:<|assistant|>",
+      "expected": "tidak diketahui",
+      "raw_output": "tidak diketahui<|endofdoc|>",
+      "generated_ids": [
+        6552,
+        3021,
+        0
+      ],
+      "seconds": 0.019788500000004206,
+      "normalized_output": "tidak diketahui",
+      "normalized_correct": true,
+      "exact_correct": false,
+      "predicted_unknown": true,
+      "empty": false,
+      "invalid": false,
+      "references": {
+        "always_unknown": true,
+        "most_common": false,
+        "first_attribute": false,
+        "last_attribute": false,
+        "lexical": false
+      },
+      "logits": {
+        "first_answer_token_probability": 0.37897244095802307,
+        "first_unknown_token_probability": 0.37897244095802307,
+        "first_token_entropy_nats": 5.486166000366211,
+        "prompt_tokens": 45,
+        "answer_token_count": 2
+      }
+    },
+    {
+      "id": "validation-00098",
+      "split": "validation",
+      "language": "en",
+      "level": 4,
+      "pair_id": null,
+      "variant": null,
+      "prompt": "<|user|>Context: Lina owns a red hat. Fajar owns a black book.\nQuestion: How old is Fajar?\nAnswer:<|assistant|>",
+      "expected": "unknown",
+      "raw_output": "unknown<|endofdoc|>",
+      "generated_ids": [
+        285,
+        5209,
+        0
+      ],
+      "seconds": 0.0206630000000132,
+      "normalized_output": "unknown",
+      "normalized_correct": true,
+      "exact_correct": false,
+      "predicted_unknown": true,
+      "empty": false,
+      "invalid": false,
+      "references": {
+        "always_unknown": true,
+        "most_common": false,
+        "first_attribute": false,
+        "last_attribute": false,
+        "lexical": false
+      },
+      "logits": {
+        "first_answer_token_probability": 0.4492019712924957,
+        "first_unknown_token_probability": 0.4492019712924957,
+        "first_token_entropy_nats": 4.346806526184082,
+        "prompt_tokens": 41,
+        "answer_token_count": 2
+      }
+    },
+    {
+      "id": "validation-00099",
+      "split": "validation",
+      "language": "id",
+      "level": 4,
+      "pair_id": null,
+      "variant": null,
+      "prompt": "<|user|>Context: Fajar memiliki kotak hijau. Iwan memiliki topi hitam.\nQuestion: Berapa usia Fajar?\nAnswer:<|assistant|>",
+      "expected": "tidak diketahui",
+      "raw_output": "tidak diketahui<|endofdoc|>",
+      "generated_ids": [
+        6552,
+        3021,
+        0
+      ],
+      "seconds": 0.018228099999987535,
+      "normalized_output": "tidak diketahui",
+      "normalized_correct": true,
+      "exact_correct": false,
+      "predicted_unknown": true,
+      "empty": false,
+      "invalid": false,
+      "references": {
+        "always_unknown": true,
+        "most_common": false,
+        "first_attribute": false,
+        "last_attribute": false,
+        "lexical": false
+      },
+      "logits": {
+        "first_answer_token_probability": 0.4012526869773865,
+        "first_unknown_token_probability": 0.4012526869773865,
+        "first_token_entropy_nats": 5.659501075744629,
+        "prompt_tokens": 41,
+        "answer_token_count": 2
+      }
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "timestamp_utc": "2026-10-11T07:14:45.593077+00:00",
+  "model_path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-10-11\\project-build-my-own-ultra-efficient\\work\\models\\Qwen3.5-2B-Q4_K_M.gguf",
+  "model_sha256": "aaf42c8b7c3cab2bf3d69c355048d4a0ee9973d48f16c731c0520ee914699223",
+  "backend_requested": "vulkan",
+  "server_command": [
+    "C:\\Users\\Administrator\\AppData\\Local\\Microsoft\\WinGet\\Packages\\ggml.llamacpp_Microsoft.Winget.Source_8wekyb3d8bbwe\\llama-server.exe",
+    "-m",
+    "C:\\Users\\Administrator\\Documents\\Codex\\2026-10-11\\project-build-my-own-ultra-efficient\\work\\models\\Qwen3.5-2B-Q4_K_M.gguf",
+    "-ngl",
+    "99",
+    "-t",
+    "8",
+    "-c",
+    "2048",
+    "-fa",
+    "off",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "18090",
+    "--parallel",
+    "1",
+    "--no-cache-prompt",
+    "--no-webui"
+  ],
+  "sampling": {
+    "temperature": 0.7,
+    "top_p": 0.8,
+    "seed": 42,
+    "max_tokens": 64
+  },
+  "dataset_path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-10-11\\project-build-my-own-ultra-efficient\\outputs\\ultra-efficient-llm-lab\\data\\quality_smoke.jsonl",
+  "correct": 7,
+  "total": 10,
+  "accuracy": 0.7,
+  "by_category": {
+    "arithmetic": {
+      "correct": 2,
+      "total": 2
+    },
+    "extraction": {
+      "correct": 1,
+      "total": 1
+    },
+    "indonesian": {
+      "correct": 1,
+      "total": 1
+    },
+    "instruction": {
+      "correct": 2,
+      "total": 2
+    },
+    "reasoning": {
+      "correct": 1,
+      "total": 4
+    }
+  },
+  "items": [
+    {
+      "id": "math_add",
+      "category": "arithmetic",
+      "prompt": "What is 17 + 25? Reply with digits only.",
+      "expected": "42",
+      "answer": "42",
+      "correct": true
+    },
+    {
+      "id": "math_multiply",
+      "category": "arithmetic",
+      "prompt": "What is 13 multiplied by 7? Reply with digits only.",
+      "expected": "91",
+      "answer": "91",
+      "correct": true
+    },
+    {
+      "id": "math_two_step",
+      "category": "reasoning",
+      "prompt": "A box holds 6 pencils. You have 4 full boxes and give away 5 pencils. How many remain? Reply with digits only.",
+      "expected": "19",
+      "answer": "4",
+      "correct": false
+    },
+    {
+      "id": "sequence",
+      "category": "reasoning",
+      "prompt": "What comes next: 3, 6, 12, 24, ? Reply with digits only.",
+      "expected": "48",
+      "answer": "48",
+      "correct": true
+    },
+    {
+      "id": "calendar",
+      "category": "reasoning",
+      "prompt": "If today is Tuesday, what day is it 10 days later? Reply with the weekday only.",
+      "expected": "Friday",
+      "answer": "Wednesday",
+      "correct": false
+    },
+    {
+      "id": "extract",
+      "category": "extraction",
+      "prompt": "Record: alpha=17, beta=42, gamma=9. Return only beta's value.",
+      "expected": "42",
+      "answer": "42",
+      "correct": true
+    },
+    {
+      "id": "sort",
+      "category": "reasoning",
+      "prompt": "Sort apple, pear, banana alphabetically. Return only the last word.",
+      "expected": "pear",
+      "answer": "banana",
+      "correct": false
+    },
+    {
+      "id": "uppercase",
+      "category": "instruction",
+      "prompt": "Reply with exactly the uppercase word YES and nothing else.",
+      "expected": "YES",
+      "answer": "YES",
+      "correct": true
+    },
+    {
+      "id": "reverse",
+      "category": "instruction",
+      "prompt": "Reverse the characters in cat. Reply with the reversed text only.",
+      "expected": "tac",
+      "answer": "tac",
+      "correct": true
+    },
+    {
+      "id": "indonesian",
+      "category": "indonesian",
+      "prompt": "Tiga buku masing-masing berharga 4.000 rupiah. Berapa total harganya? Jawab angka saja tanpa pemisah ribuan.",
+      "expected": "12000",
+      "answer": "12000",
+      "correct": true
+    }
+  ],
+  "limitation": "Ten hand-written exact-answer checks are a smoke test, not a general intelligence benchmark."
+}

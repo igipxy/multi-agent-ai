@@ -1,0 +1,4 @@
+{
+  "failed_attempts": 1,
+  "reason": "HTTP 429 during first attempt to fetch Bagian 7 rendered transclusion; no response body was saved"
+}

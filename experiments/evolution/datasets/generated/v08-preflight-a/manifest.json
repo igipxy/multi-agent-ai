@@ -1,0 +1,266 @@
+{
+  "generator": "v07-question-grounding-v1",
+  "created_utc": "2026-10-15T06:39:42.000360+00:00",
+  "train_seed": 808,
+  "evaluation_seed": 1808,
+  "license": "Project-authored English/Indonesian grammar; rule-derived answers",
+  "splits": {
+    "train": {
+      "file": "train.jsonl",
+      "sha256": "7124459fc128d472c60c413e8ece1cbaaba564c4ca13e8af963fc4626c2e8399",
+      "count": 1047,
+      "question_pairs": 400,
+      "fact_pairs": 200,
+      "language_counts": {
+        "en": 547,
+        "id": 500
+      },
+      "target_counts": {
+        "0": 447,
+        "1": 400,
+        "None": 200
+      },
+      "answer_counts": {
+        "red": 78,
+        "green": 75,
+        "yellow": 70,
+        "unknown": 100,
+        "merah": 65,
+        "hijau": 67,
+        "hitam": 67,
+        "tidak diketahui": 100,
+        "blue": 77,
+        "black": 82,
+        "white": 65,
+        "biru": 66,
+        "kuning": 68,
+        "putih": 67
+      }
+    },
+    "validation": {
+      "file": "validation.jsonl",
+      "sha256": "280ee6871d28dd73d28615d7b98af6692411720ac52575009f90a5159f6153f6",
+      "count": 519,
+      "question_pairs": 200,
+      "fact_pairs": 100,
+      "language_counts": {
+        "en": 269,
+        "id": 250
+      },
+      "target_counts": {
+        "0": 219,
+        "1": 200,
+        "None": 100
+      },
+      "answer_counts": {
+        "red": 39,
+        "green": 42,
+        "yellow": 33,
+        "unknown": 50,
+        "merah": 34,
+        "kuning": 36,
+        "putih": 41,
+        "tidak diketahui": 50,
+        "blue": 27,
+        "white": 39,
+        "biru": 26,
+        "hitam": 27,
+        "black": 39,
+        "hijau": 36
+      }
+    },
+    "test_id": {
+      "file": "test_id.jsonl",
+      "sha256": "151c8c231583a0e82395527c0d89fdb3e47afe5188148695e3476201e34f563f",
+      "count": 158,
+      "question_pairs": 60,
+      "fact_pairs": 30,
+      "language_counts": {
+        "en": 83,
+        "id": 75
+      },
+      "target_counts": {
+        "0": 68,
+        "1": 60,
+        "None": 30
+      },
+      "answer_counts": {
+        "red": 11,
+        "green": 14,
+        "black": 14,
+        "unknown": 15,
+        "merah": 11,
+        "hijau": 14,
+        "kuning": 8,
+        "tidak diketahui": 15,
+        "blue": 8,
+        "yellow": 14,
+        "biru": 5,
+        "hitam": 9,
+        "white": 7,
+        "putih": 13
+      }
+    },
+    "test_combinations": {
+      "file": "test_combinations.jsonl",
+      "sha256": "ebb04441af16c1c88f7439121ad8501ddf16cc85b18b93ced8a984e980264600",
+      "count": 157,
+      "question_pairs": 60,
+      "fact_pairs": 30,
+      "language_counts": {
+        "en": 82,
+        "id": 75
+      },
+      "target_counts": {
+        "0": 67,
+        "1": 60,
+        "None": 30
+      },
+      "answer_counts": {
+        "red": 10,
+        "green": 11,
+        "yellow": 12,
+        "unknown": 15,
+        "biru": 10,
+        "hitam": 13,
+        "putih": 12,
+        "tidak diketahui": 15,
+        "white": 16,
+        "hijau": 8,
+        "kuning": 12,
+        "merah": 5,
+        "black": 8,
+        "blue": 10
+      }
+    },
+    "test_names": {
+      "file": "test_names.jsonl",
+      "sha256": "c6bd9982a5fbba1bd8bc79b92b265d108ef29dc586d45f81e5d8f03257579bf2",
+      "count": 157,
+      "question_pairs": 60,
+      "fact_pairs": 30,
+      "language_counts": {
+        "en": 82,
+        "id": 75
+      },
+      "target_counts": {
+        "0": 67,
+        "1": 60,
+        "None": 30
+      },
+      "answer_counts": {
+        "red": 12,
+        "green": 9,
+        "black": 14,
+        "unknown": 15,
+        "merah": 8,
+        "hijau": 8,
+        "hitam": 9,
+        "tidak diketahui": 15,
+        "blue": 11,
+        "yellow": 13,
+        "biru": 10,
+        "kuning": 12,
+        "white": 8,
+        "putih": 13
+      }
+    },
+    "test_templates": {
+      "file": "test_templates.jsonl",
+      "sha256": "a6a7ba8844d7caa31ed591ef8c8b96aaec3e34ea6ed7e8ae6513535bd7d8e3ef",
+      "count": 153,
+      "question_pairs": 60,
+      "fact_pairs": 30,
+      "language_counts": {
+        "en": 78,
+        "id": 75
+      },
+      "target_counts": {
+        "0": 63,
+        "1": 60,
+        "None": 30
+      },
+      "answer_counts": {
+        "red": 11,
+        "green": 14,
+        "yellow": 10,
+        "unknown": 15,
+        "merah": 9,
+        "hijau": 12,
+        "hitam": 13,
+        "tidak diketahui": 15,
+        "blue": 5,
+        "black": 13,
+        "biru": 10,
+        "kuning": 8,
+        "white": 10,
+        "putih": 8
+      }
+    },
+    "test_distractors": {
+      "file": "test_distractors.jsonl",
+      "sha256": "0342129e571f306089b6c7287713a45e70307d768862b83e1921c85ecc097226",
+      "count": 155,
+      "question_pairs": 60,
+      "fact_pairs": 30,
+      "language_counts": {
+        "en": 80,
+        "id": 75
+      },
+      "target_counts": {
+        "0": 65,
+        "1": 60,
+        "None": 30
+      },
+      "answer_counts": {
+        "red": 12,
+        "green": 11,
+        "black": 12,
+        "unknown": 15,
+        "biru": 13,
+        "kuning": 12,
+        "hitam": 13,
+        "tidak diketahui": 15,
+        "white": 12,
+        "putih": 8,
+        "hijau": 8,
+        "yellow": 9,
+        "blue": 9,
+        "merah": 6
+      }
+    },
+    "confirmation": {
+      "file": "confirmation.jsonl",
+      "sha256": "744f86c22059e4b98868b5081ee613f2d3188933152c8b6de16b55c5f6003547",
+      "count": 516,
+      "question_pairs": 200,
+      "fact_pairs": 100,
+      "language_counts": {
+        "en": 266,
+        "id": 250
+      },
+      "target_counts": {
+        "0": 216,
+        "1": 200,
+        "None": 100
+      },
+      "answer_counts": {
+        "red": 43,
+        "green": 36,
+        "yellow": 36,
+        "unknown": 50,
+        "merah": 31,
+        "hijau": 32,
+        "hitam": 31,
+        "tidak diketahui": 50,
+        "blue": 33,
+        "black": 36,
+        "white": 32,
+        "biru": 36,
+        "putih": 32,
+        "kuning": 38
+      }
+    }
+  },
+  "sealed_confirmation": true
+}

@@ -1,0 +1,14 @@
+{
+  "arm": "task_prose",
+  "steps": 240,
+  "batch_size": 16,
+  "lr": 0.0003,
+  "seed": 606,
+  "threads": 8,
+  "max_seconds": 600.0,
+  "prose_fraction_target": 0.25,
+  "prose_loss_weight": 0.25,
+  "sampling_plan_sha256": "450dd63b75b2a570938829b51e335eed4332f68d613f65e336e2f6256c031eb8",
+  "optimizer_reset": true,
+  "source_sha256": "52e044a21bb89236c2e4e6d75549b5beb65b0669e06be4a01b87a25d8c6f2bd5"
+}

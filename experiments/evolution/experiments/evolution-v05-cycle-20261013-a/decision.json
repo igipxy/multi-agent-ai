@@ -1,0 +1,27 @@
+{
+  "decision": "rejected",
+  "checks": {
+    "validation_gain": true,
+    "validation_above_heuristic": false,
+    "validation_paired_significance": true,
+    "final_test_gain": true,
+    "final_attribute_accuracy": false,
+    "final_paired_significance": true,
+    "prose_en": false,
+    "prose_id": false,
+    "integrity": true,
+    "resource_limits": true,
+    "regressions": true
+  },
+  "validation_p": 3.0517578125e-05,
+  "test_p": 1.4901161193847656e-08,
+  "thresholds": {
+    "minimum_validation_gain": 0.1,
+    "minimum_test_gain": 0.1,
+    "minimum_above_heuristic": 0.03,
+    "minimum_attribute_accuracy": 0.3,
+    "maximum_en_prose_loss_increase": 0.3,
+    "maximum_id_prose_loss_increase": 0.3,
+    "paired_p_value_max": 0.05
+  }
+}

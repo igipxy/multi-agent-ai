@@ -1,0 +1,12 @@
+{
+  "corpus_manifest_sha256": "d999645b9a4273acc69568a1eeb1cb9bf200c6e8fc9e67be8f36c0cf8ff4b844",
+  "packed_sha256": "02d0bd4a1303db7f39550b88828f63fd64b6bae494ded343b0e9b4fec84d3ced",
+  "packed_tokens": 2006094,
+  "sampled_tokens": 25600,
+  "checksum": 40836437,
+  "read_seconds": 0.0014824999998381827,
+  "sampled_tokens_per_second": 17268128,
+  "available_system_ram_bytes": 2319691776,
+  "peak_process_rss_bytes": 225214464,
+  "checkpoint_compatibility": "New candidate tokenizer IDs differ from prior checkpoints; fresh weights required"
+}

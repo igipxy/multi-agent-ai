@@ -1,0 +1,13 @@
+{
+  "name": "5m",
+  "threads": 16,
+  "parameters": 5322240,
+  "median_step_seconds": 0.17261740000003556,
+  "training_tokens_per_second": 2966.0972764037374,
+  "peak_rss_bytes": 509276160,
+  "available_system_bytes": 5808234496,
+  "initialization_seconds": 0.07800880000013422,
+  "inference_tokens_per_second": 110.9033214157899,
+  "last_training_loss": 8.617119789123535,
+  "timed_steps": 3
+}

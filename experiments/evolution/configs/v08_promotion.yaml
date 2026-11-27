@@ -1,0 +1,16 @@
+maximum_en_prose_loss_increase: 0.30
+maximum_id_prose_loss_increase: 0.30
+minimum_question_pair_accuracy: 0.30
+minimum_question_pair_wilson_lower: 0.24
+minimum_strong_distractor_accuracy: 0.65
+minimum_answerable_accuracy: 0.65
+minimum_ranking_pair_accuracy: 0.65
+minimum_ranking_margin: 0.10
+minimum_over_first_attribute: 0.05
+minimum_over_last_attribute: 0.05
+maximum_answerable_unknown_fraction: 0.15
+minimum_confirmation_question_pair_accuracy: 0.30
+minimum_confirmation_distractor_accuracy: 0.65
+minimum_confirmation_answerable_accuracy: 0.65
+minimum_confirmation_ranking_pair_accuracy: 0.65
+maximum_peak_ram_bytes: 2147483648

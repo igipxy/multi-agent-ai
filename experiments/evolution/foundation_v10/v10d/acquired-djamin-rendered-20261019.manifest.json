@@ -1,0 +1,43 @@
+{
+  "source_manifest_sha256": "817ee2e18b53d6d5d1e6dafabb235b9b4e1dd79e4b61e1dadc20bf2d598bc025",
+  "render_manifest_sha256": "f123a284c808cade85daafe66e580ecf6e06676403a3f3c195ad7c57b09ee3cb",
+  "output_sha256": "a29a97682557b67cd5cd7ed0a8d05012099452d570569244fb64569ef5897bfc",
+  "sections": [
+    {
+      "section": 1,
+      "characters": 34460,
+      "paragraphs": 94
+    },
+    {
+      "section": 2,
+      "characters": 31847,
+      "paragraphs": 81
+    },
+    {
+      "section": 3,
+      "characters": 38678,
+      "paragraphs": 123
+    },
+    {
+      "section": 4,
+      "characters": 24493,
+      "paragraphs": 80
+    },
+    {
+      "section": 5,
+      "characters": 26725,
+      "paragraphs": 107
+    },
+    {
+      "section": 6,
+      "characters": 28209,
+      "paragraphs": 126
+    },
+    {
+      "section": 7,
+      "characters": 7232,
+      "paragraphs": 24
+    }
+  ],
+  "total_characters": 191644
+}

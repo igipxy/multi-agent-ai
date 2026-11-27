@@ -1,0 +1,14 @@
+{
+  "5m": {
+    "parameters": 5322240,
+    "initialization_seconds": 0.07820820000006279
+  },
+  "20m": {
+    "parameters": 20989440,
+    "initialization_seconds": 0.23700789999975314
+  },
+  "50m": {
+    "parameters": 48459776,
+    "initialization_seconds": 0.504932800000006
+  }
+}

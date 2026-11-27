@@ -1,0 +1,10 @@
+{
+  "context": 256,
+  "steps": 12,
+  "batch_size": 4,
+  "parameter_count": 953856,
+  "median_step_seconds_excluding_warmup": 0.04226659999949334,
+  "median_tokens_per_second_excluding_warmup": 24227.16755102788,
+  "peak_process_ram_bytes": 485081088,
+  "warning": "256-token positions above 127 were copied only for timing; no 256-token model was trained or evaluated for quality."
+}

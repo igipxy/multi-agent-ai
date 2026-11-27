@@ -1,0 +1,16 @@
+{
+  "proposal_id": "v10d-narrative-proposal-20261019",
+  "user_approval": "Explicit approval in the 2026-10-19 conversation for the bounded Azab dan Sengsara and Sengsara Membawa Nikmat Wikisource slice",
+  "approved_cap_bytes": 10000000,
+  "approved_max_requests": 40,
+  "acquired_work": "Azab dan Sengsara",
+  "deferred_work": "Sengsara Membawa Nikmat 1972: no verified full chapter transcription",
+  "actual_requests": 18,
+  "actual_bytes": 586776,
+  "downloaded_chapters": 9,
+  "mechanically_accepted_chapters": 9,
+  "final_rights_accepted_chapters": 0,
+  "final_status": "quarantined: modern-edition provenance unresolved",
+  "training_eligible": false,
+  "model_training_started": false
+}

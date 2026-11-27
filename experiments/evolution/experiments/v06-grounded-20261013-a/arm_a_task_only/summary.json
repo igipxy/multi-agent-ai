@@ -1,0 +1,120 @@
+{
+  "status": "complete",
+  "checkpoint": "C:\\Users\\Administrator\\Documents\\Codex\\2026-10-11\\project-build-my-own-ultra-efficient\\outputs\\ultra-efficient-llm-lab\\experiments\\evolution\\experiments\\v06-grounded-20261013-a\\arm_a_task_only\\step_000240.pt",
+  "checkpoint_sha256": "69b4586769038de0ada0e77f49b9cce9b743f755ecc2be140b8d347315612914",
+  "checkpoint_bytes": 63944707,
+  "steps": 240,
+  "duration_seconds": 53.984124000000065,
+  "processed_tokens": 185899,
+  "task_tokens": 185899,
+  "prose_tokens": 0,
+  "supervised_answer_tokens": 12298,
+  "tokens_per_second": 3443.5864885016895,
+  "peak_rss_bytes": 797904896,
+  "plan_sha256": "450dd63b75b2a570938829b51e335eed4332f68d613f65e336e2f6256c031eb8",
+  "dataset_sha256": "926eb0f4297427d80cf155af1f13419578d231e025a2266ae0861e287bd0d249",
+  "settings": {
+    "arm": "task_only",
+    "steps": 240,
+    "batch_size": 16,
+    "lr": 0.0003,
+    "seed": 606,
+    "threads": 8,
+    "max_seconds": 600.0,
+    "prose_fraction_target": 0.0,
+    "prose_loss_weight": 0.25,
+    "sampling_plan_sha256": "450dd63b75b2a570938829b51e335eed4332f68d613f65e336e2f6256c031eb8",
+    "optimizer_reset": true,
+    "source_sha256": "52e044a21bb89236c2e4e6d75549b5beb65b0669e06be4a01b87a25d8c6f2bd5"
+  },
+  "curve": [
+    {
+      "step": 1,
+      "train_answer_loss": 7.8014116287231445,
+      "validation_answer_loss": 7.8154887291501245,
+      "processed_tokens": 803,
+      "task_tokens": 803,
+      "prose_tokens": 0,
+      "supervised_answer_tokens": 52,
+      "elapsed_seconds": 0.501576100000193,
+      "peak_rss_bytes": 646168576
+    },
+    {
+      "step": 5,
+      "train_answer_loss": 6.7296223640441895,
+      "validation_answer_loss": 6.5586731738390585,
+      "processed_tokens": 3942,
+      "task_tokens": 3942,
+      "prose_tokens": 0,
+      "supervised_answer_tokens": 260,
+      "elapsed_seconds": 1.6822429000001193,
+      "peak_rss_bytes": 772395008
+    },
+    {
+      "step": 40,
+      "train_answer_loss": 2.1399142742156982,
+      "validation_answer_loss": 2.225839230130395,
+      "processed_tokens": 31243,
+      "task_tokens": 31243,
+      "prose_tokens": 0,
+      "supervised_answer_tokens": 2036,
+      "elapsed_seconds": 9.352796699999999,
+      "peak_rss_bytes": 791363584
+    },
+    {
+      "step": 80,
+      "train_answer_loss": 0.8476775288581848,
+      "validation_answer_loss": 0.8599925518407258,
+      "processed_tokens": 62416,
+      "task_tokens": 62416,
+      "prose_tokens": 0,
+      "supervised_answer_tokens": 4082,
+      "elapsed_seconds": 18.195058000000017,
+      "peak_rss_bytes": 791363584
+    },
+    {
+      "step": 120,
+      "train_answer_loss": 0.5087965130805969,
+      "validation_answer_loss": 0.4919554581894681,
+      "processed_tokens": 93434,
+      "task_tokens": 93434,
+      "prose_tokens": 0,
+      "supervised_answer_tokens": 6124,
+      "elapsed_seconds": 27.10558210000022,
+      "peak_rss_bytes": 797904896
+    },
+    {
+      "step": 160,
+      "train_answer_loss": 0.3301617503166199,
+      "validation_answer_loss": 0.3109449416491844,
+      "processed_tokens": 124304,
+      "task_tokens": 124304,
+      "prose_tokens": 0,
+      "supervised_answer_tokens": 8183,
+      "elapsed_seconds": 36.03865510000014,
+      "peak_rss_bytes": 797904896
+    },
+    {
+      "step": 200,
+      "train_answer_loss": 0.22206929326057434,
+      "validation_answer_loss": 0.22312459474969132,
+      "processed_tokens": 155125,
+      "task_tokens": 155125,
+      "prose_tokens": 0,
+      "supervised_answer_tokens": 10233,
+      "elapsed_seconds": 44.85101130000021,
+      "peak_rss_bytes": 797904896
+    },
+    {
+      "step": 240,
+      "train_answer_loss": 0.14136086404323578,
+      "validation_answer_loss": 0.18768351216368215,
+      "processed_tokens": 185899,
+      "task_tokens": 185899,
+      "prose_tokens": 0,
+      "supervised_answer_tokens": 12298,
+      "elapsed_seconds": 53.910793600000034,
+      "peak_rss_bytes": 797904896
+    }
+  ]
+}

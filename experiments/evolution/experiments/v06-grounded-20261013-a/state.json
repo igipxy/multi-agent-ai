@@ -1,0 +1,45 @@
+{
+  "state": "REJECTED",
+  "history": [
+    {
+      "state": "PREPARING",
+      "at": "2026-10-13T01:56:52.949514+00:00"
+    },
+    {
+      "state": "BASELINE_DIAGNOSTIC",
+      "at": "2026-10-13T01:56:53.207680+00:00"
+    },
+    {
+      "state": "TEACHER_DATA",
+      "at": "2026-10-13T01:57:07.372086+00:00"
+    },
+    {
+      "state": "SMOKE",
+      "at": "2026-10-13T01:57:34.236444+00:00"
+    },
+    {
+      "state": "TRAINING_A",
+      "at": "2026-10-13T01:57:39.974504+00:00"
+    },
+    {
+      "state": "TRAINING_B",
+      "at": "2026-10-13T01:58:34.497547+00:00"
+    },
+    {
+      "state": "VALIDATION_SELECTION",
+      "at": "2026-10-13T01:59:28.881790+00:00"
+    },
+    {
+      "state": "CONFIRMATION",
+      "at": "2026-10-13T01:59:57.623175+00:00"
+    },
+    {
+      "state": "REJECTED",
+      "at": "2026-10-13T02:00:30.044924+00:00"
+    }
+  ],
+  "config_hashes": {
+    "experiment": "82429fa42cb2729cb34f03abc90442bb86a3f77ca38c503b042e490fe74e71b1",
+    "promotion": "abfa991fdbbcba2bb97ab915e6cd9a74f9c426a717468ddc6ae5ed0098ac5867"
+  }
+}

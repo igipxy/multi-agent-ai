@@ -1,0 +1,224 @@
+{
+  "generator": "v06-grounded-v1",
+  "created_utc": "2026-10-13T01:53:46.577714+00:00",
+  "train_seed": 606,
+  "evaluation_seed": 1606,
+  "license": "Project-authored English and Indonesian grammars; deterministic fact rules",
+  "splits": {
+    "train": {
+      "file": "train.jsonl",
+      "sha256": "3c37c46475b26e869d9df7b8e81c7715754549800924d2ea4fce1f6e4efdf529",
+      "count": 1000,
+      "answer_distribution": {
+        "red": 59,
+        "yellow": 60,
+        "merah": 73,
+        "hitam": 71,
+        "green": 72,
+        "white": 72,
+        "biru": 66,
+        "hijau": 61,
+        "putih": 63,
+        "kuning": 66,
+        "black": 66,
+        "blue": 71,
+        "unknown": 100,
+        "tidak diketahui": 100
+      },
+      "level_distribution": {
+        "1": 240,
+        "2": 240,
+        "3": 320,
+        "4": 200
+      }
+    },
+    "validation": {
+      "file": "validation.jsonl",
+      "sha256": "8a2fa40fc4eabb3cfa882c081e9a09f0290610ba2ab0e5d601b129f42f76c692",
+      "count": 100,
+      "answer_distribution": {
+        "red": 7,
+        "yellow": 5,
+        "biru": 6,
+        "hitam": 7,
+        "blue": 8,
+        "black": 10,
+        "hijau": 7,
+        "putih": 6,
+        "green": 6,
+        "white": 4,
+        "kuning": 8,
+        "merah": 6,
+        "unknown": 10,
+        "tidak diketahui": 10
+      },
+      "level_distribution": {
+        "1": 24,
+        "2": 24,
+        "3": 32,
+        "4": 20
+      }
+    },
+    "test_id": {
+      "file": "test_id.jsonl",
+      "sha256": "ce10439f4552db91d333dc088f01a9abbecee7628514263aacccd1451367adf6",
+      "count": 100,
+      "answer_distribution": {
+        "red": 11,
+        "yellow": 6,
+        "merah": 8,
+        "kuning": 8,
+        "blue": 6,
+        "black": 10,
+        "biru": 7,
+        "hitam": 8,
+        "green": 5,
+        "hijau": 4,
+        "putih": 5,
+        "white": 2,
+        "unknown": 10,
+        "tidak diketahui": 10
+      },
+      "level_distribution": {
+        "1": 24,
+        "2": 24,
+        "3": 32,
+        "4": 20
+      }
+    },
+    "test_combos": {
+      "file": "test_combos.jsonl",
+      "sha256": "abec60fa19ae65a4c7436d2ead819943d4d0ca8eab9a5580aa452e6a243c06b2",
+      "count": 100,
+      "answer_distribution": {
+        "black": 7,
+        "blue": 7,
+        "kuning": 4,
+        "merah": 4,
+        "yellow": 6,
+        "red": 6,
+        "hitam": 11,
+        "biru": 11,
+        "green": 7,
+        "white": 7,
+        "hijau": 5,
+        "putih": 5,
+        "unknown": 10,
+        "tidak diketahui": 10
+      },
+      "level_distribution": {
+        "1": 24,
+        "2": 24,
+        "3": 32,
+        "4": 20
+      }
+    },
+    "test_names": {
+      "file": "test_names.jsonl",
+      "sha256": "a10c75464eb0d5e3d5b82cef460c09b6a07c9a78b784f0b99189bbc5976e7b68",
+      "count": 100,
+      "answer_distribution": {
+        "red": 6,
+        "yellow": 5,
+        "merah": 8,
+        "hitam": 7,
+        "blue": 9,
+        "white": 6,
+        "biru": 6,
+        "green": 5,
+        "kuning": 7,
+        "black": 9,
+        "hijau": 6,
+        "putih": 6,
+        "unknown": 10,
+        "tidak diketahui": 10
+      },
+      "level_distribution": {
+        "1": 24,
+        "2": 24,
+        "3": 32,
+        "4": 20
+      }
+    },
+    "test_templates": {
+      "file": "test_templates.jsonl",
+      "sha256": "1f3167f60a8ee4bfb82ff0d1ea55ad14476a2db7b736ee51401d6e61076944c0",
+      "count": 100,
+      "answer_distribution": {
+        "red": 7,
+        "yellow": 8,
+        "merah": 8,
+        "kuning": 7,
+        "blue": 5,
+        "white": 10,
+        "biru": 8,
+        "hitam": 8,
+        "green": 7,
+        "hijau": 5,
+        "putih": 4,
+        "black": 3,
+        "unknown": 10,
+        "tidak diketahui": 10
+      },
+      "level_distribution": {
+        "1": 24,
+        "2": 24,
+        "3": 32,
+        "4": 20
+      }
+    },
+    "test_distractor": {
+      "file": "test_distractor.jsonl",
+      "sha256": "f70f40b1ab307638f938d80c153a423e9a0d09e7d0baca91a619d22fa4073368",
+      "count": 100,
+      "answer_distribution": {
+        "red": 8,
+        "yellow": 8,
+        "merah": 8,
+        "kuning": 6,
+        "blue": 6,
+        "black": 7,
+        "biru": 7,
+        "hitam": 6,
+        "green": 5,
+        "white": 6,
+        "hijau": 7,
+        "putih": 6,
+        "unknown": 10,
+        "tidak diketahui": 10
+      },
+      "level_distribution": {
+        "3": 80,
+        "4": 20
+      }
+    },
+    "confirmation": {
+      "file": "confirmation.jsonl",
+      "sha256": "57a7b0c0f9dada6c75e3c8620c484e4874c50e3b4c9634cc6ab5b403b25f7674",
+      "count": 100,
+      "answer_distribution": {
+        "red": 9,
+        "yellow": 7,
+        "merah": 6,
+        "kuning": 5,
+        "blue": 7,
+        "black": 8,
+        "biru": 9,
+        "hitam": 8,
+        "green": 5,
+        "hijau": 6,
+        "putih": 6,
+        "white": 4,
+        "unknown": 10,
+        "tidak diketahui": 10
+      },
+      "level_distribution": {
+        "1": 24,
+        "2": 24,
+        "3": 32,
+        "4": 20
+      }
+    }
+  },
+  "notes": "80% answerable, 20% missing in each split; paired swaps among answerable rows"
+}

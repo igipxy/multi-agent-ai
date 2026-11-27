@@ -1,0 +1,25 @@
+{
+  "checked_at": "2026-10-19",
+  "checkpoints": [
+    {
+      "run": "v10-foundation-20261019-b-probe-smoke-20m",
+      "expected_sha256": "9a133d97a9ee9c875e5295573bb3b666f5be2e84e54b0b9b6a7995f599a578ab",
+      "actual_sha256": "9a133d97a9ee9c875e5295573bb3b666f5be2e84e54b0b9b6a7995f599a578ab",
+      "unchanged": true
+    },
+    {
+      "run": "v10-foundation-20261019-b-probe-smoke-50m",
+      "expected_sha256": "d4bb3b95846afe7cea7918f4965ba6ae1a3f03c7741cf09feba47c9f9d27a26b",
+      "actual_sha256": "d4bb3b95846afe7cea7918f4965ba6ae1a3f03c7741cf09feba47c9f9d27a26b",
+      "unchanged": true
+    },
+    {
+      "run": "v10-foundation-20261019-b-probe-smoke-5m",
+      "expected_sha256": "b6c9f8d25f4e00b8a77b4b83c78b22266f2048b619b6c579fa206f8e6c2024d7",
+      "actual_sha256": "b6c9f8d25f4e00b8a77b4b83c78b22266f2048b619b6c579fa206f8e6c2024d7",
+      "unchanged": true
+    }
+  ],
+  "desktop_default_modified": false,
+  "note": "No desktop files were edited in v0.10b."
+}

@@ -1,0 +1,8 @@
+[
+  {
+    "base_id": "train-0150",
+    "reason": "unverified_paraphrase_quarantine",
+    "raw_content": "{\"language\": \"en\", \"task_type\": \"attribute\", \"facts\": {\"person\": \"Bima\", \"other\": \"Dewi\", \"object\": 4, \"other_object\": 1, \"color\": 3, \"other_color\": 4, \"pet_name\": \"Lulu\", \"other_pet_name\": \"Miko\"}, \"context\": \"Bima carries a yellow box, while Dewi carries a black book.\", \"question\": \"What color is Dewi's book?\", \"proposed_answer\": \"black\"}",
+    "content_sha256": "19b7c8bdaaeef4bd543ddb08d87658f6aa0ffe573bd115708ad55ca63f7ddd21"
+  }
+]

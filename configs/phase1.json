@@ -1,0 +1,13 @@
+{
+  "model": "../../work/models/Qwen3-0.6B-Q8_0.gguf",
+  "model_source": "https://huggingface.co/Qwen/Qwen3-0.6B-GGUF",
+  "threads": 8,
+  "prompt_tokens": 512,
+  "generated_tokens": 128,
+  "repetitions": 3,
+  "flash_attention": "off",
+  "backends": {
+    "cpu": 0,
+    "vulkan": 99
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "status": "complete",
+  "checkpoint": "C:\\Users\\Administrator\\Documents\\Codex\\2026-10-11\\project-build-my-own-ultra-efficient\\outputs\\ultra-efficient-llm-lab\\experiments\\evolution\\experiments\\v07-question-grounding-20261015-b\\arm_a\\step_000240.pt",
+  "checkpoint_sha256": "7ecd35ce0e8138b230f04c3c152ebc443f671fafbb1ca384d630d6c53e1f916e",
+  "checkpoint_bytes": 63944707,
+  "steps": 240,
+  "duration_seconds": 61.08848389999912,
+  "processed_tokens": 184318,
+  "task_tokens": 184318,
+  "prose_tokens": 0,
+  "supervised_answer_tokens": 12161,
+  "tokens_per_second": 3017.22989723768,
+  "peak_rss_bytes": 857378816,
+  "plan_sha256": "236d02d7de13a3124e628e6d7315781859966bbcc2fb988f58213b9d50eaa22e",
+  "dataset_sha256": "9d5ffd534ce937e982d936df44856ae9b7e01d3ecf7f22fe8a438bf0c526884d",
+  "settings": {
+    "arm": "task_only",
+    "steps": 240,
+    "batch_size": 16,
+    "lr": 0.0003,
+    "seed": 707,
+    "threads": 8,
+    "max_seconds": 600.0,
+    "prose_fraction_target": 0.0,
+    "prose_examples_per_step": 0,
+    "prose_loss_weight": 0.25,
+    "sampling_plan_sha256": "236d02d7de13a3124e628e6d7315781859966bbcc2fb988f58213b9d50eaa22e",
+    "optimizer_reset": true,
+    "source_sha256": "52e044a21bb89236c2e4e6d75549b5beb65b0669e06be4a01b87a25d8c6f2bd5"
+  },
+  "curve": [
+    {
+      "step": 1,
+      "train_answer_loss": 8.141300201416016,
+      "validation_answer_loss": 7.814315550741631,
+      "processed_tokens": 733,
+      "task_tokens": 733,
+      "prose_tokens": 0,
+      "supervised_answer_tokens": 50,
+      "elapsed_seconds": 1.301701000000321,
+      "peak_rss_bytes": 666857472
+    },
+    {
+      "step": 5,
+      "train_answer_loss": 6.738480567932129,
+      "validation_answer_loss": 6.619321450080344,
+      "processed_tokens": 3665,
+      "task_tokens": 3665,
+      "prose_tokens": 0,
+      "supervised_answer_tokens": 261,
+      "elapsed_seconds": 3.1412846999992325,
+      "peak_rss_bytes": 814440448
+    },
+    {
+      "step": 40,
+      "train_answer_loss": 1.9026390314102173,
+      "validation_answer_loss": 2.7306716847835504,
+      "processed_tokens": 29139,
+      "task_tokens": 29139,
+      "prose_tokens": 0,
+      "supervised_answer_tokens": 2093,
+      "elapsed_seconds": 10.743519399999059,
+      "peak_rss_bytes": 814440448
+    },
+    {
+      "step": 80,
+      "train_answer_loss": 1.122552752494812,
+      "validation_answer_loss": 1.2374755150570758,
+      "processed_tokens": 58907,
+      "task_tokens": 58907,
+      "prose_tokens": 0,
+      "supervised_answer_tokens": 4150,
+      "elapsed_seconds": 20.05668759999935,
+      "peak_rss_bytes": 818626560
+    },
+    {
+      "step": 120,
+      "train_answer_loss": 0.5683461427688599,
+      "validation_answer_loss": 0.5995404052218255,
+      "processed_tokens": 89503,
+      "task_tokens": 89503,
+      "prose_tokens": 0,
+      "supervised_answer_tokens": 6210,
+      "elapsed_seconds": 29.39132359999894,
+      "peak_rss_bytes": 818626560
+    },
+    {
+      "step": 160,
+      "train_answer_loss": 0.5231178402900696,
+      "validation_answer_loss": 0.46246812537859094,
+      "processed_tokens": 120974,
+      "task_tokens": 120974,
+      "prose_tokens": 0,
+      "supervised_answer_tokens": 8233,
+      "elapsed_seconds": 39.50157159999981,
+      "peak_rss_bytes": 822874112
+    },
+    {
+      "step": 200,
+      "train_answer_loss": 0.3419433534145355,
+      "validation_answer_loss": 0.39200650672559917,
+      "processed_tokens": 152607,
+      "task_tokens": 152607,
+      "prose_tokens": 0,
+      "supervised_answer_tokens": 10196,
+      "elapsed_seconds": 50.18275790000007,
+      "peak_rss_bytes": 857378816
+    },
+    {
+      "step": 240,
+      "train_answer_loss": 0.31969788670539856,
+      "validation_answer_loss": 0.3609294380255657,
+      "processed_tokens": 184318,
+      "task_tokens": 184318,
+      "prose_tokens": 0,
+      "supervised_answer_tokens": 12161,
+      "elapsed_seconds": 60.96883059999891,
+      "peak_rss_bytes": 857378816
+    }
+  ]
+}

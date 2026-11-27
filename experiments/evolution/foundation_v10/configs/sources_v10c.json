@@ -1,0 +1,29 @@
+{
+  "miracl_2019_wikipedia": {
+    "url": "https://huggingface.co/datasets/miracl/miracl-corpus",
+    "snapshot": "2019-02-01",
+    "dataset_license": "Apache-2.0 metadata",
+    "underlying_text_license": "Wikipedia CC BY-SA 3.0/GFDL; preserve page URL and attribution history",
+    "provenance": "Locally archived 2019 English and Indonesian Wikipedia articles via MIRACL",
+    "human_authorship": "Pre-2020 community edited; individual authorship cannot be certified",
+    "redistribution_note": "Review attribution and share-alike obligations before distributing text or models"
+  },
+  "gutenberg_english": {
+    "url": "https://www.gutenberg.org/policy/license.html",
+    "snapshot": "local copies archived before v0.10",
+    "dataset_license": "Project Gutenberg license and trademark conditions",
+    "underlying_text_license": "Public domain in the US per individual ebook pages; jurisdiction-specific rights require review",
+    "provenance": "Local Gutenberg #11, #21, #55, #14838, English narrative/fables",
+    "human_authorship": "Historical human-authored books; digitization and editorial material excluded where detectable",
+    "redistribution_note": "Research use here; verify jurisdiction and Gutenberg trademark requirements before redistribution"
+  },
+  "tatoeba_indonesian_pre2020": {
+    "url": "https://downloads.tatoeba.org/exports/per_language/ind/ind_sentences_detailed.tsv.bz2",
+    "snapshot": "Official export Last-Modified and compressed SHA-256 are recorded by each acquisition manifest",
+    "dataset_license": "Creative Commons Attribution 2.0 France (CC BY 2.0 FR)",
+    "underlying_text_license": "Named contributors grant CC BY 2.0 FR; rows marked with licensing issues are excluded from official downloads, but undetected imported-text problems remain possible",
+    "provenance": "Official Indonesian detailed sentence export with sentence ID, contributor and creation date; only named pre-2020 rows accepted",
+    "human_authorship": "Pre-2020 cutoff reduces modern synthetic-text risk; contributor identity and human authorship are not independently verified",
+    "redistribution_note": "Attribute contributors using retained sentence URLs, include the CC BY 2.0 FR notice, and indicate document concatenation"
+  }
+}

@@ -1,0 +1,62 @@
+# --- Secrets & Environment ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*credentials*.json
+*service-account*.json
+
+# --- Local App Runtime Data & Privacy ---
+data/desktop/conversations.sqlite3
+data/desktop/llama-server.log
+data/desktop/settings.json
+*.sqlite
+*.sqlite3
+*.db
+*.log
+
+# --- Python & Testing ---
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+*.egg-info/
+.coverage
+htmlcov/
+
+# --- PyInstaller / Desktop Build Artifacts ---
+desktop/build/
+desktop/dist/
+build/
+dist/
+*.lnk
+
+# --- Large ML Checkpoints, Models & Generated Datasets ---
+*.pt
+*.pth
+*.safetensors
+*.gguf
+*.onnx
+experiments/evolution/foundation_v10/checkpoints/
+experiments/evolution/foundation_v10/datasets/*.jsonl
+experiments/evolution/foundation_v10/datasets/*/
+experiments/tinylm/data/raw/
+experiments/tinylm/data/processed/
+experiments/tinylm/checkpoints/
+
+# --- Archives & OS/IDE Files ---
+migration/*.zip
+*.tmp
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

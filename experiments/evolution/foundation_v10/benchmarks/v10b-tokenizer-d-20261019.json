@@ -1,0 +1,48 @@
+{
+  "corpus_manifest_sha256": "e6884fe3a6eccf8581236bf393ea82d0c515f3784c933aadc5a90318d952c859",
+  "corpus_tokenizer_sha256": "fa7a4f4ae9b977ac3d4eab077ad774a2b5222b4bb4c97a8cfccbe380938b3cd2",
+  "tokenizers": {
+    "v10_existing": {
+      "en:encyclopedia": {
+        "documents": 200,
+        "characters": 311842,
+        "words": 50859,
+        "tokens": 88053,
+        "tokens_per_character": 0.28236414594570325,
+        "tokens_per_word": 1.7313159912699818
+      },
+      "id:encyclopedia": {
+        "documents": 200,
+        "characters": 269600,
+        "words": 37594,
+        "tokens": 68725,
+        "tokens_per_character": 0.2549146884272997,
+        "tokens_per_word": 1.8280842687662926
+      },
+      "roundtrip": true,
+      "sha256": "efa3d21569f694d76dcfc749e666281b7592c1b9ed46713b1f725cf3f92c01c8",
+      "vocab_size": 8192
+    },
+    "v10b_candidate": {
+      "en:encyclopedia": {
+        "documents": 200,
+        "characters": 311842,
+        "words": 50859,
+        "tokens": 87039,
+        "tokens_per_character": 0.27911249927848075,
+        "tokens_per_word": 1.7113785170766236
+      },
+      "id:encyclopedia": {
+        "documents": 200,
+        "characters": 269600,
+        "words": 37594,
+        "tokens": 67764,
+        "tokens_per_character": 0.2513501483679525,
+        "tokens_per_word": 1.8025216789913283
+      },
+      "roundtrip": true,
+      "sha256": "fa7a4f4ae9b977ac3d4eab077ad774a2b5222b4bb4c97a8cfccbe380938b3cd2",
+      "vocab_size": 8192
+    }
+  }
+}

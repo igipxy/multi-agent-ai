@@ -1,0 +1,13 @@
+{
+  "counts": {
+    "train": 600,
+    "validation": 60,
+    "test_id": 120,
+    "test_combinations": 120,
+    "test_templates": 120,
+    "test_names": 120
+  },
+  "unique_scenarios": 1140,
+  "unique_prompts": 1140,
+  "manifest_sha256": "38277bc08564a055fc4a3936545f716f1cfe371bd92886303b950ea9f598bc4a"
+}

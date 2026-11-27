@@ -1,0 +1,41 @@
+[
+  {
+    "name": "5m",
+    "threads": 16,
+    "parameters": 5322240,
+    "median_step_seconds": 0.10219210000013845,
+    "training_tokens_per_second": 5010.172019161034,
+    "peak_rss_bytes": 560238592,
+    "available_system_bytes": 6776823808,
+    "initialization_seconds": 0.0680899999997564,
+    "inference_tokens_per_second": 170.59606264148078,
+    "last_training_loss": 8.617119789123535,
+    "timed_steps": 3
+  },
+  {
+    "name": "20m",
+    "threads": 8,
+    "parameters": 20989440,
+    "median_step_seconds": 0.33016330000009475,
+    "training_tokens_per_second": 1550.7477663321547,
+    "peak_rss_bytes": 836337664,
+    "available_system_bytes": 6502002688,
+    "initialization_seconds": 0.21873199999936332,
+    "inference_tokens_per_second": 74.28634041373947,
+    "last_training_loss": 8.452120780944824,
+    "timed_steps": 3
+  },
+  {
+    "name": "50m",
+    "threads": 16,
+    "parameters": 48459776,
+    "median_step_seconds": 0.5902114000000438,
+    "training_tokens_per_second": 867.4857856015014,
+    "peak_rss_bytes": 1364516864,
+    "available_system_bytes": 5998858240,
+    "initialization_seconds": 0.44060999999965134,
+    "inference_tokens_per_second": 30.178634884562044,
+    "last_training_loss": 8.271369934082031,
+    "timed_steps": 3
+  }
+]

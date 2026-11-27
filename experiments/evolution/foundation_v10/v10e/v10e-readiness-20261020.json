@@ -1,0 +1,28 @@
+{
+  "corpus_id": "local-v10d-djamin-scan-v2-20261019",
+  "manifest_sha256": "f36bf43e1254ed11b38e5d487057b7c6f9c9c6981125d9866d161ba43a91caaa",
+  "tokenizer_sha256": "7053aff6a7fb8c2d6b519b871e7b0fa64f8553c888f421e0fee456e1e1f533f0",
+  "checks": {
+    "5m": {
+      "status": "cpu_forward_passed",
+      "parameter_count": 5322240,
+      "init_seconds": 0.11805899999990288,
+      "second_forward_seconds": 0.02863070000012158,
+      "input_tokens": 128,
+      "process_rss_bytes": 265531392,
+      "available_system_ram_bytes": 2545254400
+    },
+    "20m": {
+      "status": "cpu_forward_passed",
+      "parameter_count": 20989440,
+      "init_seconds": 0.3647569000004296,
+      "second_forward_seconds": 0.08253619999959483,
+      "input_tokens": 128,
+      "process_rss_bytes": 336662528,
+      "available_system_ram_bytes": 2470473728
+    }
+  },
+  "training_started": false,
+  "optimizer_steps": 0,
+  "runtime_projection_basis": "Prior v0.10d three-step CPU optimizer probes; forward-only timings here must not be extrapolated as training throughput"
+}

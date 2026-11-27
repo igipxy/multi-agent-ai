@@ -1,0 +1,37 @@
+{
+  "formula": "6PT + 12*layers*width*context*tokens, approximate training FLOPs",
+  "unique_train_tokens": 1213594,
+  "approval_required_per_run_seconds": 900,
+  "budgets": {
+    "5m": {
+      "equal_tokens_proposed": 1600000,
+      "equal_compute_tokens_proposed": 1600000,
+      "estimated_equal_token_seconds": 499,
+      "estimated_equal_compute_seconds": 499,
+      "estimated_checkpoint_bytes": 63866880,
+      "peak_probe_rss_bytes": 560263168,
+      "chosen_threads": 16
+    },
+    "20m": {
+      "equal_tokens_proposed": 1600000,
+      "equal_compute_tokens_proposed": 407040,
+      "estimated_equal_token_seconds": 1584,
+      "estimated_equal_compute_seconds": 403,
+      "estimated_checkpoint_bytes": 251873280,
+      "peak_probe_rss_bytes": 836292608,
+      "chosen_threads": 8
+    },
+    "50m": {
+      "equal_tokens_proposed": 1600000,
+      "equal_compute_tokens_proposed": 179200,
+      "estimated_equal_token_seconds": 2831,
+      "estimated_equal_compute_seconds": 317,
+      "estimated_checkpoint_bytes": 581517312,
+      "peak_probe_rss_bytes": 1363513344,
+      "chosen_threads": 16
+    }
+  },
+  "max_balanced_unique_tokens": 973208,
+  "equal_token_1_6m_feasible_without_repetition": false,
+  "note": "Short-step timing with 1.5x factor; full balanced 1.6M run requires more unique Indonesian text"
+}

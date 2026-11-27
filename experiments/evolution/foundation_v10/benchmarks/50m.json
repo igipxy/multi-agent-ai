@@ -1,0 +1,13 @@
+{
+  "name": "50m",
+  "threads": 16,
+  "parameters": 48459776,
+  "median_step_seconds": 1.0476056000002245,
+  "training_tokens_per_second": 488.73354628868947,
+  "peak_rss_bytes": 1208463360,
+  "available_system_bytes": 5151744000,
+  "initialization_seconds": 0.5723057000000153,
+  "inference_tokens_per_second": 21.034846063046665,
+  "last_training_loss": 8.271369934082031,
+  "timed_steps": 3
+}

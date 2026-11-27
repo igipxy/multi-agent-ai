@@ -1,0 +1,10 @@
+{"id":"math_add","category":"arithmetic","prompt":"What is 17 + 25? Reply with digits only.","expected":"42"}
+{"id":"math_multiply","category":"arithmetic","prompt":"What is 13 multiplied by 7? Reply with digits only.","expected":"91"}
+{"id":"math_two_step","category":"reasoning","prompt":"A box holds 6 pencils. You have 4 full boxes and give away 5 pencils. How many remain? Reply with digits only.","expected":"19"}
+{"id":"sequence","category":"reasoning","prompt":"What comes next: 3, 6, 12, 24, ? Reply with digits only.","expected":"48"}
+{"id":"calendar","category":"reasoning","prompt":"If today is Tuesday, what day is it 10 days later? Reply with the weekday only.","expected":"Friday"}
+{"id":"extract","category":"extraction","prompt":"Record: alpha=17, beta=42, gamma=9. Return only beta's value.","expected":"42"}
+{"id":"sort","category":"reasoning","prompt":"Sort apple, pear, banana alphabetically. Return only the last word.","expected":"pear"}
+{"id":"uppercase","category":"instruction","prompt":"Reply with exactly the uppercase word YES and nothing else.","expected":"YES"}
+{"id":"reverse","category":"instruction","prompt":"Reverse the characters in cat. Reply with the reversed text only.","expected":"tac"}
+{"id":"indonesian","category":"indonesian","prompt":"Tiga buku masing-masing berharga 4.000 rupiah. Berapa total harganya? Jawab angka saja tanpa pemisah ribuan.","expected":"12000"}

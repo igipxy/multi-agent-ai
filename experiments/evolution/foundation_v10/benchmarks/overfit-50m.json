@@ -1,0 +1,7 @@
+{
+  "name": "50m",
+  "steps": 12,
+  "initial_loss": 8.979681968688965,
+  "final_loss": 1.9695062637329102,
+  "peak_rss_bytes": 1190010880
+}

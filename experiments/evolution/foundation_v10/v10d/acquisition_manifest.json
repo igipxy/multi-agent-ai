@@ -1,0 +1,30 @@
+{
+  "id": "v10d-narrative-proposal-20261019",
+  "status": "approval_pending; no acquisition authorized by this manifest",
+  "baseline_corpus": "local-v10c-tatoeba-fullbase-20261019",
+  "baseline_train_tokens": 1928532,
+  "proposed_first_slice": {
+    "source": "Indonesian Wikisource",
+    "host": "id.wikisource.org",
+    "method": "Official MediaWiki API, revision-pinned chapter pages, bounded sequential requests",
+    "max_remote_bytes": 10000000,
+    "estimated_remote_bytes": "0.5-3 MB for initial two works; unverified until acquisition",
+    "estimated_local_bytes": "2-8 MB for raw API JSON and text; unverified",
+    "estimated_usable_tokens": "20,000-100,000; provisional and below the 100,000-300,000 v0.10d aim",
+    "max_requests": 40,
+    "min_seconds_between_requests": 1,
+    "retry_attempts": 3,
+    "works": [
+      {"title": "Azab dan Sengsara", "author": "Merari Siregar", "source_url": "https://id.wikisource.org/wiki/Azab_dan_Sengsara", "candidate_pages": 9, "rights_status": "conditional: original text marked public domain in Indonesia; exclude 2011 editorial adaptation pending separate rights review", "genre": "historical narrative", "language": "id"},
+      {"title": "Sengsara Membawa Nikmat", "author": "Tulis Sutan Sati", "source_url": "https://id.wikisource.org/wiki/Sengsara_Membawa_Nikmat", "candidate_pages": "chapter count to confirm from work index", "rights_status": "conditional: work page marks public domain in Indonesia; review edition and US status before importing chapters", "genre": "historical narrative", "language": "id"}
+    ]
+  },
+  "deferred_sources": [
+    {"source": "StoryWeaver", "url": "https://storyweaver.org.in/en/terms-and-conditions", "license": "Story Content generally CC BY 4.0; per-story license and translator, author, illustrator, publisher, donor attribution required", "status": "no verified stable Indonesian bulk text export; no scraping or acquisition proposed"},
+    {"source": "Tatoeba", "url": "https://tatoeba.org/eng/downloads", "license": "CC BY 2.0 FR textual sentences with contributor attribution", "status": "already integrated in v0.10c; sentence examples are not narrative or verified dialogue"},
+    {"source": "Wikimedia 51.6 MB Wikisource dump", "url": "https://dumps.wikimedia.org/idwikisource/latest/", "status": "excluded: larger than bounded first-slice request and not work-rights filtered"}
+  ],
+  "rights_gate": "Each work and edition requires recorded author, publication year, edition, source URL, license, rights basis and URL, attribution, named reviewer, and explicit approved=true before local import.",
+  "quality_gate": "Compare against all existing train, validation and test documents and reserved work groups; quarantine any uncertain edition or translation.",
+  "approvals": {"source_acquisition": false, "model_training": false}
+}

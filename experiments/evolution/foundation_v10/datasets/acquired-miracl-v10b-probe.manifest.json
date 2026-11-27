@@ -1,0 +1,16 @@
+{
+  "source_url": "https://huggingface.co/datasets/miracl/miracl-corpus",
+  "api_url": "https://datasets-server.huggingface.co/rows",
+  "dataset_revision": "d921ec7",
+  "source_snapshot": "2019-02-01",
+  "requested_rows_per_language": 10,
+  "start_offset": 50000,
+  "accepted_raw_rows": {
+    "en": 10,
+    "id": 10
+  },
+  "remote_bytes": 11064,
+  "output_sha256": "a574b312920dc40185f6fe067df3135ec3497974d56b1d20fd94be322a499bd4",
+  "license_note": "MIRACL metadata Apache-2.0; Wikipedia underlying text CC BY-SA/GFDL; preserve source page attribution",
+  "human_authorship_note": "2019 community edited text; individual human authorship cannot be proven"
+}

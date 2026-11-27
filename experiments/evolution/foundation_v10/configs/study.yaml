@@ -1,0 +1,16 @@
+id: v10-foundation-20261015-a
+seed: 1010
+context_length: 256
+batch_size: 2
+smoke_steps: 24
+threads: {5m: 16, 20m: 8, 50m: 16}
+learning_rate: 0.0005
+warmup_steps: 4
+max_run_seconds: 850
+process_ram_limit_gib: 8
+minimum_available_ram_gib: 2
+minimum_free_disk_gib: 2
+models:
+  5m: {vocab_size: 8192, n_layers: 4, d_model: 256, n_heads: 4, d_ff: 1024, context_length: 256}
+  20m: {vocab_size: 8192, n_layers: 10, d_model: 384, n_heads: 6, d_ff: 1536, context_length: 256}
+  50m: {vocab_size: 8192, n_layers: 14, d_model: 512, n_heads: 8, d_ff: 2048, context_length: 256}

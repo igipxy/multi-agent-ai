@@ -1,0 +1,3 @@
+file: ultralocal-ai-safe-handoff-20261019.zip
+bytes: 3334252
+sha256: 0bed5496ae4f07dc7c1445169861ddd7954cf159292dc7a8883b4c1b341d5b28

@@ -1,0 +1,20 @@
+name: TinyLM-10M
+model:
+  vocab_size: 8192
+  n_layers: 6
+  d_model: 320
+  n_heads: 8
+  d_ff: 1280
+  context_length: 256
+training:
+  seed: 2026
+  threads: 8
+  batch_size: 2
+  gradient_accumulation: 4
+  max_steps: 100
+  learning_rate: 0.0004
+  min_lr_ratio: 0.1
+  warmup_steps: 5
+  grad_clip: 1.0
+  eval_interval: 20
+  save_interval: 20

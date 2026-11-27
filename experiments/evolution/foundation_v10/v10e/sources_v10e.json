@@ -1,0 +1,47 @@
+{
+  "gutenberg_english": {
+    "dataset_license": "Project Gutenberg license and trademark conditions",
+    "human_authorship": "Historical human-authored books; digitization and editorial material excluded where detectable",
+    "provenance": "Local Gutenberg #11, #21, #55, #14838, English narrative/fables",
+    "redistribution_note": "Research use here; verify jurisdiction and Gutenberg trademark requirements before redistribution",
+    "snapshot": "local copies archived before v0.10",
+    "underlying_text_license": "Public domain in the US per individual ebook pages; jurisdiction-specific rights require review",
+    "url": "https://www.gutenberg.org/policy/license.html"
+  },
+  "letsread_indonesian_ccby_v10e": {
+    "dataset_license": "No blanket corpus license; each admitted book individually states CC BY 4.0",
+    "human_authorship": "Named original authors and source-listed Indonesian contributors; contributor role is unspecified for some translations and is not inferred",
+    "provenance": "The Asia Foundation Let's Read public book previews; work-family ID, original author, named contributors, publisher, page boundaries and URLs are retained in frozen work records",
+    "redistribution_note": "Local research corpus. Credit each original creator, source-listed Indonesian contributor, publisher, title, source URL and license; review individual translation rights and distribution obligations before publishing data or weights",
+    "snapshot": "Public catalog and per-book preview JSON archived 2026-10-20 with SHA-256",
+    "underlying_text_license": "Original and Indonesian preview metadata state CC BY 4.0; one conflicting CC BY 4.0 IGO book was quarantined",
+    "url": "https://www.letsreadasia.org/search/s?lId=6260074016145408&limit=20"
+  },
+  "miracl_2019_wikipedia": {
+    "dataset_license": "Apache-2.0 metadata",
+    "human_authorship": "Pre-2020 community edited; individual authorship cannot be certified",
+    "provenance": "Locally archived 2019 English and Indonesian Wikipedia articles via MIRACL",
+    "redistribution_note": "Review attribution and share-alike obligations before distributing text or models",
+    "snapshot": "2019-02-01",
+    "underlying_text_license": "Wikipedia CC BY-SA 3.0/GFDL; preserve page URL and attribution history",
+    "url": "https://huggingface.co/datasets/miracl/miracl-corpus"
+  },
+  "tatoeba_indonesian_pre2020": {
+    "dataset_license": "Creative Commons Attribution 2.0 France (CC BY 2.0 FR)",
+    "human_authorship": "Pre-2020 cutoff reduces modern synthetic-text risk; contributor identity and human authorship are not independently verified",
+    "provenance": "Official Indonesian detailed sentence export with sentence ID, contributor and creation date; only named pre-2020 rows accepted",
+    "redistribution_note": "Attribute contributors using retained sentence URLs, include the CC BY 2.0 FR notice, and indicate document concatenation",
+    "snapshot": "Official export Last-Modified and compressed SHA-256 are recorded by each acquisition manifest",
+    "underlying_text_license": "Named contributors grant CC BY 2.0 FR; rows marked with licensing issues are excluded from official downloads, but undetected imported-text problems remain possible",
+    "url": "https://downloads.tatoeba.org/exports/per_language/ind/ind_sentences_detailed.tsv.bz2"
+  },
+  "wikisource_djamin_1918_v10d": {
+    "dataset_license": "Wikisource contributor transcription CC BY-SA 4.0",
+    "human_authorship": "Historical Indonesian adaptation by Merari Siregar; volunteer transcription linked to the 1918 scan, but no direct visual comparison of sampled pages or complete independent proofread was performed here",
+    "provenance": "Original-spelling 1918 scan-linked transclusion, seven narrative sections, official Indonesian Wikisource API, all pinned by revision",
+    "redistribution_note": "Attribute Merari Siregar and Wikisource contributors via retained revision/history URLs; include CC BY-SA 4.0 and cleaning notice; review the unnamed Dutch source and jurisdiction-specific rights before redistribution",
+    "snapshot": "Seven section revision IDs and hashes in v10d/acquired-djamin-20261019.manifest.json and rendered-djamin-20261019.manifest.json",
+    "underlying_text_license": "1918 Indonesian adaptation by Merari Siregar; scan marked public domain in Indonesia; author died 1941. Original Dutch story unnamed and not independently audited.",
+    "url": "https://id.wikisource.org/wiki/Si_Djamin_dan_Si_Djohan"
+  }
+}

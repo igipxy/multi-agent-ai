@@ -1,0 +1,44 @@
+[
+  {
+    "content": "{\n  \"language\": \"en\",\n  \"facts\": {\n    \"entries\": [\n      {\n        \"person\": \"Eka\",\n        \"object\": 3,\n        \"color\": 1\n      },\n      {\n        \"person\": \"Bima\",\n        \"object\": 4,\n        \"color\": 3\n      }\n    ],\n    \"target\": 0,\n    \"template\": 1,\n    \"context\": \"Bima carries a yellow box. Eka carries a blue hat.\",\n    \"question\": \"What color is Eka's hat?\",\n    \"answer\": \"blue\"\n  }\n}",
+    "content_sha256": "e0337f4c45c0472e93cd01098b4629417ff02a65fc54afd17a76818830b14968",
+    "prompt_sha256": "42727b9a0ef279b215ac8a2735f5afca770e61ab95731b46aa48422a62af7166",
+    "prompt_version": "v07-canonical-1",
+    "model_path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-10-11\\project-build-my-own-ultra-efficient\\work\\models\\Qwen3.5-2B-Q4_K_M.gguf",
+    "model_sha256": "aaf42c8b7c3cab2bf3d69c355048d4a0ee9973d48f16c731c0520ee914699223",
+    "inference": {
+      "temperature": 0.2,
+      "top_p": 0.9,
+      "max_tokens": 256,
+      "seed": 505,
+      "response_format": {
+        "type": "json_object"
+      }
+    },
+    "request_attempts": 1,
+    "elapsed_seconds": 6.035412299999734,
+    "created_utc": "2026-10-15T02:50:00.094844+00:00",
+    "base_id": "train-00011"
+  },
+  {
+    "content": "{\n  \"language\": \"id\",\n  \"facts\": {\n    \"entries\": [\n      {\n        \"person\": \"Kiki\",\n        \"object\": 2,\n        \"color\": 1\n      },\n      {\n        \"person\": \"Bima\",\n        \"object\": 4,\n        \"color\": 3\n      }\n    ],\n    \"target\": 0,\n    \"template\": 1,\n    \"context\": \"Bima membawa kotak kuning. Kiki membawa cangkir biru.\",\n    \"question\": \"Apa warna cangkir milik Kiki?\",\n    \"answer\": \"biru\"\n  }\n}",
+    "content_sha256": "b8650142428b431ebc0390ed8b4b053dc50138d5779ecc484d2e91c0dd26ef8c",
+    "prompt_sha256": "ff0f69a1f934e19532c9a4388c6f5f6699f3463b41c77e26f7697ef0b7c3df82",
+    "prompt_version": "v07-canonical-1",
+    "model_path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-10-11\\project-build-my-own-ultra-efficient\\work\\models\\Qwen3.5-2B-Q4_K_M.gguf",
+    "model_sha256": "aaf42c8b7c3cab2bf3d69c355048d4a0ee9973d48f16c731c0520ee914699223",
+    "inference": {
+      "temperature": 0.2,
+      "top_p": 0.9,
+      "max_tokens": 256,
+      "seed": 505,
+      "response_format": {
+        "type": "json_object"
+      }
+    },
+    "request_attempts": 1,
+    "elapsed_seconds": 4.780262099999163,
+    "created_utc": "2026-10-15T02:50:04.875281+00:00",
+    "base_id": "train-00016"
+  }
+]

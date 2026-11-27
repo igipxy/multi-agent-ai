@@ -1,0 +1,46 @@
+{
+  "generator": "v08-pair-records-v1",
+  "rows_manifest_sha256": "c1d4b3a1f5ecb63fea40ba91ccdc92e507acf8fde3bb69b01ecd45e4290a33ce",
+  "splits": {
+    "train": {
+      "file": "train_pairs.jsonl",
+      "sha256": "ec1f3fe52f60b740dadac0c3361c275b44054a096ae9b44fdfd676eae6058ea4",
+      "count": 400
+    },
+    "validation": {
+      "file": "validation_pairs.jsonl",
+      "sha256": "5dd8c8e481e67d81d814495ef4950f153c837c09fe795acffe7f8623d5abb249",
+      "count": 200
+    },
+    "test_id": {
+      "file": "test_id_pairs.jsonl",
+      "sha256": "858a58dad4eb3f7a90836783cc05b4d218d99b14a3aeb0e746ebc762a3966f35",
+      "count": 60
+    },
+    "test_combinations": {
+      "file": "test_combinations_pairs.jsonl",
+      "sha256": "8c455456af458ec6454156234138c424f546554b884b7848ddf57bf6493a1b56",
+      "count": 60
+    },
+    "test_names": {
+      "file": "test_names_pairs.jsonl",
+      "sha256": "a0840d79ceb4c9891886e5454171231f302293f82f8b40475e59e3542d12051b",
+      "count": 60
+    },
+    "test_templates": {
+      "file": "test_templates_pairs.jsonl",
+      "sha256": "9543cb635f5321c82abc16d3f7b038d74454f242f94cac553df240a1c403959a",
+      "count": 60
+    },
+    "test_distractors": {
+      "file": "test_distractors_pairs.jsonl",
+      "sha256": "e599c40efc6570369eb13d6764dd3efa4d6e20d13f471ec780e84829b6d57355",
+      "count": 60
+    },
+    "confirmation": {
+      "file": "confirmation_pairs.jsonl",
+      "sha256": "ccc44a805e283f2bed05488c694a4518f1535f11bcb6ae05b5130bc500c18ba8",
+      "count": 200
+    }
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "rows": 800,
+  "threshold": 0.8,
+  "max_cross_split_similarity": 1.0,
+  "flagged_pairs": [
+    {
+      "left": [
+        "train",
+        0
+      ],
+      "right": [
+        "train",
+        557
+      ],
+      "jaccard_word_trigram": 0.9285714285714286
+    },
+    {
+      "left": [
+        "train",
+        22
+      ],
+      "right": [
+        "train",
+        160
+      ],
+      "jaccard_word_trigram": 1.0
+    },
+    {
+      "left": [
+        "train",
+        88
+      ],
+      "right": [
+        "train",
+        478
+      ],
+      "jaccard_word_trigram": 1.0
+    },
+    {
+      "left": [
+        "train",
+        211
+      ],
+      "right": [
+        "validation",
+        79
+      ],
+      "jaccard_word_trigram": 1.0
+    },
+    {
+      "left": [
+        "train",
+        313
+      ],
+      "right": [
+        "train",
+        362
+      ],
+      "jaccard_word_trigram": 1.0
+    },
+    {
+      "left": [
+        "train",
+        447
+      ],
+      "right": [
+        "test",
+        25
+      ],
+      "jaccard_word_trigram": 1.0
+    },
+    {
+      "left": [
+        "train",
+        568
+      ],
+      "right": [
+        "test",
+        95
+      ],
+      "jaccard_word_trigram": 1.0
+    }
+  ],
+  "method": "Jaccard similarity of casefolded word trigrams; misses semantic paraphrases and short utterance equivalents"
+}

@@ -1,0 +1,93 @@
+{
+  "splits": {
+    "train": {
+      "rows": 1000,
+      "pairs": 400,
+      "sha256": "3c37c46475b26e869d9df7b8e81c7715754549800924d2ea4fce1f6e4efdf529",
+      "levels": {
+        "1": 240,
+        "2": 240,
+        "3": 320,
+        "4": 200
+      }
+    },
+    "validation": {
+      "rows": 100,
+      "pairs": 40,
+      "sha256": "8a2fa40fc4eabb3cfa882c081e9a09f0290610ba2ab0e5d601b129f42f76c692",
+      "levels": {
+        "1": 24,
+        "2": 24,
+        "3": 32,
+        "4": 20
+      }
+    },
+    "test_id": {
+      "rows": 100,
+      "pairs": 40,
+      "sha256": "ce10439f4552db91d333dc088f01a9abbecee7628514263aacccd1451367adf6",
+      "levels": {
+        "1": 24,
+        "2": 24,
+        "3": 32,
+        "4": 20
+      }
+    },
+    "test_combos": {
+      "rows": 100,
+      "pairs": 40,
+      "sha256": "abec60fa19ae65a4c7436d2ead819943d4d0ca8eab9a5580aa452e6a243c06b2",
+      "levels": {
+        "1": 24,
+        "2": 24,
+        "3": 32,
+        "4": 20
+      }
+    },
+    "test_names": {
+      "rows": 100,
+      "pairs": 40,
+      "sha256": "a10c75464eb0d5e3d5b82cef460c09b6a07c9a78b784f0b99189bbc5976e7b68",
+      "levels": {
+        "1": 24,
+        "2": 24,
+        "3": 32,
+        "4": 20
+      }
+    },
+    "test_templates": {
+      "rows": 100,
+      "pairs": 40,
+      "sha256": "1f3167f60a8ee4bfb82ff0d1ea55ad14476a2db7b736ee51401d6e61076944c0",
+      "levels": {
+        "1": 24,
+        "2": 24,
+        "3": 32,
+        "4": 20
+      }
+    },
+    "test_distractor": {
+      "rows": 100,
+      "pairs": 40,
+      "sha256": "eef977ed0f177bdf616541d78caf897e25daa870f768cde430a836ad2182ab56",
+      "levels": {
+        "3": 80,
+        "4": 20
+      }
+    },
+    "confirmation": {
+      "rows": 100,
+      "pairs": 40,
+      "sha256": "57a7b0c0f9dada6c75e3c8620c484e4874c50e3b4c9634cc6ab5b403b25f7674",
+      "levels": {
+        "1": 24,
+        "2": 24,
+        "3": 32,
+        "4": 20
+      }
+    }
+  },
+  "unique_groups": 1020,
+  "unique_prompts": 1700,
+  "manifest_sha256": "926eb0f4297427d80cf155af1f13419578d231e025a2266ae0861e287bd0d249"
+}

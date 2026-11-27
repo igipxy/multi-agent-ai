@@ -1,0 +1,89 @@
+{
+  "status": "baseline_only_no_new_acquisition",
+  "baseline_corpus_id": "local-v10d-djamin-scan-v2-20261019",
+  "baseline_manifest_sha256": "f36bf43e1254ed11b38e5d487057b7c6f9c9c6981125d9866d161ba43a91caaa",
+  "baseline_train_sha256": "f72e5242447c714181fd16ec5af695f4a30c24e9bbb787158624d64006d17e80",
+  "historical_work": {
+    "work_id": "si-djamin-si-djohan-1918-wikisource",
+    "group_id": "work:si-djamin-si-djohan-1918-wikisource",
+    "sections": 7,
+    "revisions": [
+      150137,
+      150142,
+      150143,
+      150145,
+      150148,
+      150149,
+      150151
+    ],
+    "sha256": [
+      "6ae009fb5cb419752510822f759d8423b3647ba37e98f2c41ec2543dca0d9f30",
+      "c0f66207604b257f71fd05dc9d65f5a7f0d5553ab33e3ea6496ab269d72eaf07",
+      "952a7f8cb959cddf94b1442357657eb78f9f6d12ecc3531eb0e98d60d6e4681d",
+      "b65d542d32db5ea218a9b60dcb218efa4c68affb3f02097e48dfcb31236504d6",
+      "0bd14dca7579074350b8e3ae2d22d20aa2a217ef6c65b9e48a78245112ccbbe7",
+      "4717cf536efcbd2d3cf1329de3b2c054a58ea839fef7c6205c3fda46a17b5e12",
+      "82d773924d51c85c8950ae0c43fe0c194fdb4d81be7f5b8f6e8ea135725afaf7"
+    ],
+    "markers": {
+      "jang": 1075,
+      "djoega": 104,
+      "tijada": 327,
+      "itoe": 1278,
+      "soedah": 193,
+      "tjinta": 5,
+      "oe": 7717
+    },
+    "original_orthography_preserved": true
+  },
+  "tokenizer_comparison": {
+    "v10c_sha256": "5d6caa41314ca174a4aef07000078b94973572c198dde1177d6fdcedc105b8d7",
+    "v10d_sha256": "7053aff6a7fb8c2d6b519b871e7b0fa64f8553c888f421e0fee456e1e1f533f0",
+    "historical_v10c": {
+      "documents": 7,
+      "characters": 191644,
+      "words": 25942,
+      "tokens": 70845,
+      "tokens_per_word": 2.730899699329273,
+      "tokens_per_character": 0.3696698044290455,
+      "unicode_roundtrip": true
+    },
+    "historical_v10d": {
+      "documents": 7,
+      "characters": 191644,
+      "words": 25942,
+      "tokens": 54578,
+      "tokens_per_word": 2.103847043404518,
+      "tokens_per_character": 0.2847884619398468,
+      "unicode_roundtrip": true
+    },
+    "contemporary_sentences_v10c": {
+      "documents": 100,
+      "characters": 266485,
+      "words": 39588,
+      "tokens": 71238,
+      "tokens_per_word": 1.7994846923310095,
+      "tokens_per_character": 0.2673246148938965,
+      "unicode_roundtrip": true
+    },
+    "contemporary_sentences_v10d": {
+      "documents": 100,
+      "characters": 266485,
+      "words": 39588,
+      "tokens": 71123,
+      "tokens_per_word": 1.796579771647974,
+      "tokens_per_character": 0.2668930709045537,
+      "unicode_roundtrip": true
+    }
+  },
+  "packed_probe": {
+    "sha256": "1d677c77855b8e8d22f1e4458ac5e834720c6de3798a39552612efbc5c54b269",
+    "tokens": 1988327,
+    "sampled_tokens": 25600,
+    "checksum": 40032803,
+    "seconds": 0.003817799999978888,
+    "sampled_tokens_per_second": 6705432.448043786
+  },
+  "new_contemporary_narrative_works": 0,
+  "independent_indonesian_narrative_holdout": "pending_new_work_acquisition"
+}

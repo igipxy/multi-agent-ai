@@ -1,0 +1,4444 @@
+{
+  "checkpoint": "C:\\Users\\Administrator\\Documents\\Codex\\2026-10-11\\project-build-my-own-ultra-efficient\\outputs\\ultra-efficient-llm-lab\\experiments\\evolution\\scaling_v09\\checkpoints\\v09-scaling-20261015-a-balanced-5m\\step_000195.pt",
+  "definition": "mean answer-token log P positive minus negative",
+  "summary": {
+    "validation_all": {
+      "pairs": 200,
+      "both_correct": 0,
+      "pair_accuracy": 0.0,
+      "wilson_95": [
+        0.0,
+        0.018846005918320894
+      ],
+      "individual_rank_correct": 200,
+      "individual_n": 400,
+      "mean_margin": 0.0026490092277526855
+    },
+    "validation_en": {
+      "pairs": 100,
+      "both_correct": 0,
+      "pair_accuracy": 0.0,
+      "wilson_95": [
+        0.0,
+        0.03699480747600191
+      ],
+      "individual_rank_correct": 100,
+      "individual_n": 200,
+      "mean_margin": -0.0010044193267822266
+    },
+    "validation_id": {
+      "pairs": 100,
+      "both_correct": 0,
+      "pair_accuracy": 0.0,
+      "wilson_95": [
+        0.0,
+        0.03699480747600191
+      ],
+      "individual_rank_correct": 100,
+      "individual_n": 200,
+      "mean_margin": 0.006302437782287598
+    }
+  },
+  "rows": [
+    {
+      "group_id": "validation-group-00000-context-0",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00000",
+        "validation-00001"
+      ],
+      "positive_answers": [
+        "red",
+        "yellow"
+      ],
+      "negative_answers": [
+        "yellow",
+        "red"
+      ],
+      "margins": [
+        -0.2965059280395508,
+        0.2883129119873047
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00000-context-1",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00002",
+        "validation-00003"
+      ],
+      "positive_answers": [
+        "black",
+        "yellow"
+      ],
+      "negative_answers": [
+        "yellow",
+        "black"
+      ],
+      "margins": [
+        -1.144545555114746,
+        1.1323766708374023
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00001-context-0",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00006",
+        "validation-00007"
+      ],
+      "positive_answers": [
+        "merah",
+        "hijau"
+      ],
+      "negative_answers": [
+        "hijau",
+        "merah"
+      ],
+      "margins": [
+        -0.319305419921875,
+        0.24522018432617188
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00001-context-1",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00008",
+        "validation-00009"
+      ],
+      "positive_answers": [
+        "kuning",
+        "hijau"
+      ],
+      "negative_answers": [
+        "hijau",
+        "kuning"
+      ],
+      "margins": [
+        0.7982110977172852,
+        -0.9233198165893555
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00002-context-0",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00012",
+        "validation-00013"
+      ],
+      "positive_answers": [
+        "green",
+        "black"
+      ],
+      "negative_answers": [
+        "black",
+        "green"
+      ],
+      "margins": [
+        0.5320901870727539,
+        -0.5286006927490234
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00002-context-1",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00014",
+        "validation-00015"
+      ],
+      "positive_answers": [
+        "white",
+        "black"
+      ],
+      "negative_answers": [
+        "black",
+        "white"
+      ],
+      "margins": [
+        0.14712238311767578,
+        -0.2025585174560547
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00003-context-0",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00017",
+        "validation-00018"
+      ],
+      "positive_answers": [
+        "biru",
+        "kuning"
+      ],
+      "negative_answers": [
+        "kuning",
+        "biru"
+      ],
+      "margins": [
+        -0.16402864456176758,
+        0.1697540283203125
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00003-context-1",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00019",
+        "validation-00020"
+      ],
+      "positive_answers": [
+        "putih",
+        "kuning"
+      ],
+      "negative_answers": [
+        "kuning",
+        "putih"
+      ],
+      "margins": [
+        -1.497945785522461,
+        1.7894315719604492
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00004-context-0",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00022",
+        "validation-00023"
+      ],
+      "positive_answers": [
+        "green",
+        "black"
+      ],
+      "negative_answers": [
+        "black",
+        "green"
+      ],
+      "margins": [
+        0.6078414916992188,
+        -0.6277103424072266
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00004-context-1",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00024",
+        "validation-00025"
+      ],
+      "positive_answers": [
+        "white",
+        "black"
+      ],
+      "negative_answers": [
+        "black",
+        "white"
+      ],
+      "margins": [
+        0.20118427276611328,
+        -0.21178627014160156
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00005-context-0",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00027",
+        "validation-00028"
+      ],
+      "positive_answers": [
+        "kuning",
+        "merah"
+      ],
+      "negative_answers": [
+        "merah",
+        "kuning"
+      ],
+      "margins": [
+        1.2232394218444824,
+        -1.1890530586242676
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00005-context-1",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00029",
+        "validation-00030"
+      ],
+      "positive_answers": [
+        "biru",
+        "merah"
+      ],
+      "negative_answers": [
+        "merah",
+        "biru"
+      ],
+      "margins": [
+        1.0533599853515625,
+        -0.9704523086547852
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00006-context-0",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00032",
+        "validation-00033"
+      ],
+      "positive_answers": [
+        "yellow",
+        "white"
+      ],
+      "negative_answers": [
+        "white",
+        "yellow"
+      ],
+      "margins": [
+        0.9614391326904297,
+        -0.9558687210083008
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00006-context-1",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00034",
+        "validation-00035"
+      ],
+      "positive_answers": [
+        "red",
+        "white"
+      ],
+      "negative_answers": [
+        "white",
+        "red"
+      ],
+      "margins": [
+        0.6908140182495117,
+        -0.6902799606323242
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00007-context-0",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00037",
+        "validation-00038"
+      ],
+      "positive_answers": [
+        "kuning",
+        "putih"
+      ],
+      "negative_answers": [
+        "putih",
+        "kuning"
+      ],
+      "margins": [
+        1.7440423965454102,
+        -1.816756248474121
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00007-context-1",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00039",
+        "validation-00040"
+      ],
+      "positive_answers": [
+        "merah",
+        "putih"
+      ],
+      "negative_answers": [
+        "putih",
+        "merah"
+      ],
+      "margins": [
+        0.44640254974365234,
+        -0.43347740173339844
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00008-context-0",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00042",
+        "validation-00043"
+      ],
+      "positive_answers": [
+        "black",
+        "red"
+      ],
+      "negative_answers": [
+        "red",
+        "black"
+      ],
+      "margins": [
+        -0.8454732894897461,
+        0.898345947265625
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00008-context-1",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00044",
+        "validation-00045"
+      ],
+      "positive_answers": [
+        "green",
+        "red"
+      ],
+      "negative_answers": [
+        "red",
+        "green"
+      ],
+      "margins": [
+        -0.37110137939453125,
+        0.35860252380371094
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00009-context-0",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00048",
+        "validation-00049"
+      ],
+      "positive_answers": [
+        "putih",
+        "biru"
+      ],
+      "negative_answers": [
+        "biru",
+        "putih"
+      ],
+      "margins": [
+        -1.3743629455566406,
+        1.3819570541381836
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00009-context-1",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00050",
+        "validation-00051"
+      ],
+      "positive_answers": [
+        "hijau",
+        "biru"
+      ],
+      "negative_answers": [
+        "biru",
+        "hijau"
+      ],
+      "margins": [
+        -0.6081585884094238,
+        0.6185708045959473
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00010-context-0",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00054",
+        "validation-00055"
+      ],
+      "positive_answers": [
+        "white",
+        "blue"
+      ],
+      "negative_answers": [
+        "blue",
+        "white"
+      ],
+      "margins": [
+        -0.044586181640625,
+        0.07373619079589844
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00010-context-1",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00056",
+        "validation-00057"
+      ],
+      "positive_answers": [
+        "yellow",
+        "blue"
+      ],
+      "negative_answers": [
+        "blue",
+        "yellow"
+      ],
+      "margins": [
+        0.8993511199951172,
+        -0.9518260955810547
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00011-context-0",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00059",
+        "validation-00060"
+      ],
+      "positive_answers": [
+        "putih",
+        "biru"
+      ],
+      "negative_answers": [
+        "biru",
+        "putih"
+      ],
+      "margins": [
+        -1.4908332824707031,
+        1.556192398071289
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00011-context-1",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00061",
+        "validation-00062"
+      ],
+      "positive_answers": [
+        "hijau",
+        "biru"
+      ],
+      "negative_answers": [
+        "biru",
+        "hijau"
+      ],
+      "margins": [
+        -0.6095752716064453,
+        0.6626777648925781
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00012-context-0",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00064",
+        "validation-00065"
+      ],
+      "positive_answers": [
+        "red",
+        "green"
+      ],
+      "negative_answers": [
+        "green",
+        "red"
+      ],
+      "margins": [
+        0.32598209381103516,
+        -0.3337373733520508
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00012-context-1",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00066",
+        "validation-00067"
+      ],
+      "positive_answers": [
+        "yellow",
+        "green"
+      ],
+      "negative_answers": [
+        "green",
+        "yellow"
+      ],
+      "margins": [
+        0.6357412338256836,
+        -0.6239004135131836
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00013-context-0",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00069",
+        "validation-00070"
+      ],
+      "positive_answers": [
+        "biru",
+        "kuning"
+      ],
+      "negative_answers": [
+        "kuning",
+        "biru"
+      ],
+      "margins": [
+        -0.1430983543395996,
+        0.11365652084350586
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00013-context-1",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00071",
+        "validation-00072"
+      ],
+      "positive_answers": [
+        "hitam",
+        "kuning"
+      ],
+      "negative_answers": [
+        "kuning",
+        "hitam"
+      ],
+      "margins": [
+        0.4603147506713867,
+        -0.3286447525024414
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00014-context-0",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00074",
+        "validation-00075"
+      ],
+      "positive_answers": [
+        "blue",
+        "yellow"
+      ],
+      "negative_answers": [
+        "yellow",
+        "blue"
+      ],
+      "margins": [
+        -0.9640130996704102,
+        0.9697847366333008
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00014-context-1",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00076",
+        "validation-00077"
+      ],
+      "positive_answers": [
+        "white",
+        "yellow"
+      ],
+      "negative_answers": [
+        "yellow",
+        "white"
+      ],
+      "margins": [
+        -0.9897136688232422,
+        0.9822721481323242
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00015-context-0",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00079",
+        "validation-00080"
+      ],
+      "positive_answers": [
+        "hijau",
+        "hitam"
+      ],
+      "negative_answers": [
+        "hitam",
+        "hijau"
+      ],
+      "margins": [
+        -1.2823224067687988,
+        1.1333279609680176
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00015-context-1",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00081",
+        "validation-00082"
+      ],
+      "positive_answers": [
+        "putih",
+        "hitam"
+      ],
+      "negative_answers": [
+        "hitam",
+        "putih"
+      ],
+      "margins": [
+        -1.866215705871582,
+        1.859161376953125
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00016-context-0",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00084",
+        "validation-00085"
+      ],
+      "positive_answers": [
+        "green",
+        "black"
+      ],
+      "negative_answers": [
+        "black",
+        "green"
+      ],
+      "margins": [
+        0.5731306076049805,
+        -0.5667514801025391
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00016-context-1",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00086",
+        "validation-00087"
+      ],
+      "positive_answers": [
+        "white",
+        "black"
+      ],
+      "negative_answers": [
+        "black",
+        "white"
+      ],
+      "margins": [
+        0.12728118896484375,
+        -0.2057971954345703
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00017-context-0",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00090",
+        "validation-00091"
+      ],
+      "positive_answers": [
+        "kuning",
+        "putih"
+      ],
+      "negative_answers": [
+        "putih",
+        "kuning"
+      ],
+      "margins": [
+        1.4196557998657227,
+        -1.2524151802062988
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00017-context-1",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00092",
+        "validation-00093"
+      ],
+      "positive_answers": [
+        "merah",
+        "putih"
+      ],
+      "negative_answers": [
+        "putih",
+        "merah"
+      ],
+      "margins": [
+        0.4697256088256836,
+        -0.4944429397583008
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00018-context-0",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00096",
+        "validation-00097"
+      ],
+      "positive_answers": [
+        "yellow",
+        "white"
+      ],
+      "negative_answers": [
+        "white",
+        "yellow"
+      ],
+      "margins": [
+        0.9638853073120117,
+        -0.9412641525268555
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00018-context-1",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00098",
+        "validation-00099"
+      ],
+      "positive_answers": [
+        "blue",
+        "white"
+      ],
+      "negative_answers": [
+        "white",
+        "blue"
+      ],
+      "margins": [
+        0.08409786224365234,
+        -0.051548004150390625
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00019-context-0",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00101",
+        "validation-00102"
+      ],
+      "positive_answers": [
+        "kuning",
+        "putih"
+      ],
+      "negative_answers": [
+        "putih",
+        "kuning"
+      ],
+      "margins": [
+        1.5717520713806152,
+        -1.5059423446655273
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00019-context-1",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00103",
+        "validation-00104"
+      ],
+      "positive_answers": [
+        "merah",
+        "putih"
+      ],
+      "negative_answers": [
+        "putih",
+        "merah"
+      ],
+      "margins": [
+        0.4520883560180664,
+        -0.4801645278930664
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00020-context-0",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00106",
+        "validation-00107"
+      ],
+      "positive_answers": [
+        "black",
+        "red"
+      ],
+      "negative_answers": [
+        "red",
+        "black"
+      ],
+      "margins": [
+        -0.8161945343017578,
+        0.8223390579223633
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00020-context-1",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00108",
+        "validation-00109"
+      ],
+      "positive_answers": [
+        "blue",
+        "red"
+      ],
+      "negative_answers": [
+        "red",
+        "blue"
+      ],
+      "margins": [
+        -0.6383323669433594,
+        0.640019416809082
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00021-context-0",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00111",
+        "validation-00112"
+      ],
+      "positive_answers": [
+        "putih",
+        "biru"
+      ],
+      "negative_answers": [
+        "biru",
+        "putih"
+      ],
+      "margins": [
+        -1.3665471076965332,
+        1.5603108406066895
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00021-context-1",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00113",
+        "validation-00114"
+      ],
+      "positive_answers": [
+        "hijau",
+        "biru"
+      ],
+      "negative_answers": [
+        "biru",
+        "hijau"
+      ],
+      "margins": [
+        -0.713655948638916,
+        0.618253231048584
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00022-context-0",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00116",
+        "validation-00117"
+      ],
+      "positive_answers": [
+        "white",
+        "blue"
+      ],
+      "negative_answers": [
+        "blue",
+        "white"
+      ],
+      "margins": [
+        -0.06335258483886719,
+        0.08082294464111328
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00022-context-1",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00118",
+        "validation-00119"
+      ],
+      "positive_answers": [
+        "green",
+        "blue"
+      ],
+      "negative_answers": [
+        "blue",
+        "green"
+      ],
+      "margins": [
+        0.33039093017578125,
+        -0.2577095031738281
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00023-context-0",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00121",
+        "validation-00122"
+      ],
+      "positive_answers": [
+        "putih",
+        "biru"
+      ],
+      "negative_answers": [
+        "biru",
+        "putih"
+      ],
+      "margins": [
+        -1.517439365386963,
+        1.6985478401184082
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00023-context-1",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00123",
+        "validation-00124"
+      ],
+      "positive_answers": [
+        "hijau",
+        "biru"
+      ],
+      "negative_answers": [
+        "biru",
+        "hijau"
+      ],
+      "margins": [
+        -0.5741801261901855,
+        0.5113625526428223
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00024-context-0",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00126",
+        "validation-00127"
+      ],
+      "positive_answers": [
+        "red",
+        "yellow"
+      ],
+      "negative_answers": [
+        "yellow",
+        "red"
+      ],
+      "margins": [
+        -0.2894115447998047,
+        0.29245853424072266
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00024-context-1",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00128",
+        "validation-00129"
+      ],
+      "positive_answers": [
+        "white",
+        "yellow"
+      ],
+      "negative_answers": [
+        "yellow",
+        "white"
+      ],
+      "margins": [
+        -0.9914445877075195,
+        1.0202713012695312
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00025-context-0",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00132",
+        "validation-00133"
+      ],
+      "positive_answers": [
+        "biru",
+        "kuning"
+      ],
+      "negative_answers": [
+        "kuning",
+        "biru"
+      ],
+      "margins": [
+        -0.19931793212890625,
+        0.16223812103271484
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00025-context-1",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00134",
+        "validation-00135"
+      ],
+      "positive_answers": [
+        "hitam",
+        "kuning"
+      ],
+      "negative_answers": [
+        "kuning",
+        "hitam"
+      ],
+      "margins": [
+        0.18483209609985352,
+        -0.20155096054077148
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00026-context-0",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00138",
+        "validation-00139"
+      ],
+      "positive_answers": [
+        "blue",
+        "black"
+      ],
+      "negative_answers": [
+        "black",
+        "blue"
+      ],
+      "margins": [
+        0.17232036590576172,
+        -0.16742515563964844
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00026-context-1",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00140",
+        "validation-00141"
+      ],
+      "positive_answers": [
+        "red",
+        "black"
+      ],
+      "negative_answers": [
+        "black",
+        "red"
+      ],
+      "margins": [
+        0.825566291809082,
+        -0.8356609344482422
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00027-context-0",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00143",
+        "validation-00144"
+      ],
+      "positive_answers": [
+        "biru",
+        "kuning"
+      ],
+      "negative_answers": [
+        "kuning",
+        "biru"
+      ],
+      "margins": [
+        -0.11208009719848633,
+        0.20888090133666992
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00027-context-1",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00145",
+        "validation-00146"
+      ],
+      "positive_answers": [
+        "putih",
+        "kuning"
+      ],
+      "negative_answers": [
+        "kuning",
+        "putih"
+      ],
+      "margins": [
+        -1.545212745666504,
+        1.5582928657531738
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00028-context-0",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00148",
+        "validation-00149"
+      ],
+      "positive_answers": [
+        "green",
+        "black"
+      ],
+      "negative_answers": [
+        "black",
+        "green"
+      ],
+      "margins": [
+        0.5705070495605469,
+        -0.5697746276855469
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00028-context-1",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00150",
+        "validation-00151"
+      ],
+      "positive_answers": [
+        "white",
+        "black"
+      ],
+      "negative_answers": [
+        "black",
+        "white"
+      ],
+      "margins": [
+        0.17126846313476562,
+        -0.17075061798095703
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00029-context-0",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00153",
+        "validation-00154"
+      ],
+      "positive_answers": [
+        "hijau",
+        "putih"
+      ],
+      "negative_answers": [
+        "putih",
+        "hijau"
+      ],
+      "margins": [
+        0.7252740859985352,
+        -0.7467193603515625
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00029-context-1",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00155",
+        "validation-00156"
+      ],
+      "positive_answers": [
+        "merah",
+        "putih"
+      ],
+      "negative_answers": [
+        "putih",
+        "merah"
+      ],
+      "margins": [
+        0.5568666458129883,
+        -0.461517333984375
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00030-context-0",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00158",
+        "validation-00159"
+      ],
+      "positive_answers": [
+        "yellow",
+        "white"
+      ],
+      "negative_answers": [
+        "white",
+        "yellow"
+      ],
+      "margins": [
+        0.9246587753295898,
+        -0.9544305801391602
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00030-context-1",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00160",
+        "validation-00161"
+      ],
+      "positive_answers": [
+        "red",
+        "white"
+      ],
+      "negative_answers": [
+        "white",
+        "red"
+      ],
+      "margins": [
+        0.6387233734130859,
+        -0.6740446090698242
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00031-context-0",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00163",
+        "validation-00164"
+      ],
+      "positive_answers": [
+        "kuning",
+        "putih"
+      ],
+      "negative_answers": [
+        "putih",
+        "kuning"
+      ],
+      "margins": [
+        1.5706615447998047,
+        -1.6273999214172363
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00031-context-1",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00165",
+        "validation-00166"
+      ],
+      "positive_answers": [
+        "merah",
+        "putih"
+      ],
+      "negative_answers": [
+        "putih",
+        "merah"
+      ],
+      "margins": [
+        0.49821949005126953,
+        -0.4693574905395508
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00032-context-0",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00168",
+        "validation-00169"
+      ],
+      "positive_answers": [
+        "black",
+        "blue"
+      ],
+      "negative_answers": [
+        "blue",
+        "black"
+      ],
+      "margins": [
+        -0.2668437957763672,
+        0.28052520751953125
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00032-context-1",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00170",
+        "validation-00171"
+      ],
+      "positive_answers": [
+        "green",
+        "blue"
+      ],
+      "negative_answers": [
+        "blue",
+        "green"
+      ],
+      "margins": [
+        0.18177413940429688,
+        -0.3591728210449219
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00033-context-0",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00174",
+        "validation-00175"
+      ],
+      "positive_answers": [
+        "hitam",
+        "biru"
+      ],
+      "negative_answers": [
+        "biru",
+        "hitam"
+      ],
+      "margins": [
+        0.4881601333618164,
+        -0.5069050788879395
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00033-context-1",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00176",
+        "validation-00177"
+      ],
+      "positive_answers": [
+        "hijau",
+        "biru"
+      ],
+      "negative_answers": [
+        "biru",
+        "hijau"
+      ],
+      "margins": [
+        -0.623687744140625,
+        0.6234216690063477
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00034-context-0",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00180",
+        "validation-00181"
+      ],
+      "positive_answers": [
+        "white",
+        "blue"
+      ],
+      "negative_answers": [
+        "blue",
+        "white"
+      ],
+      "margins": [
+        -0.04164695739746094,
+        0.04431724548339844
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00034-context-1",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00182",
+        "validation-00183"
+      ],
+      "positive_answers": [
+        "yellow",
+        "blue"
+      ],
+      "negative_answers": [
+        "blue",
+        "yellow"
+      ],
+      "margins": [
+        0.9084529876708984,
+        -0.9118013381958008
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00035-context-0",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00185",
+        "validation-00186"
+      ],
+      "positive_answers": [
+        "merah",
+        "hijau"
+      ],
+      "negative_answers": [
+        "hijau",
+        "merah"
+      ],
+      "margins": [
+        -0.21827125549316406,
+        0.2531099319458008
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00035-context-1",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00187",
+        "validation-00188"
+      ],
+      "positive_answers": [
+        "kuning",
+        "hijau"
+      ],
+      "negative_answers": [
+        "hijau",
+        "kuning"
+      ],
+      "margins": [
+        0.964777946472168,
+        -0.7293729782104492
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00036-context-0",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00190",
+        "validation-00191"
+      ],
+      "positive_answers": [
+        "blue",
+        "yellow"
+      ],
+      "negative_answers": [
+        "yellow",
+        "blue"
+      ],
+      "margins": [
+        -1.0269851684570312,
+        1.0344228744506836
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00036-context-1",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00192",
+        "validation-00193"
+      ],
+      "positive_answers": [
+        "black",
+        "yellow"
+      ],
+      "negative_answers": [
+        "yellow",
+        "black"
+      ],
+      "margins": [
+        -1.0809078216552734,
+        1.0855560302734375
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00037-context-0",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00195",
+        "validation-00196"
+      ],
+      "positive_answers": [
+        "merah",
+        "hijau"
+      ],
+      "negative_answers": [
+        "hijau",
+        "merah"
+      ],
+      "margins": [
+        -0.4437856674194336,
+        0.33941650390625
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00037-context-1",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00197",
+        "validation-00198"
+      ],
+      "positive_answers": [
+        "hitam",
+        "hijau"
+      ],
+      "negative_answers": [
+        "hijau",
+        "hitam"
+      ],
+      "margins": [
+        1.173823356628418,
+        -1.2714886665344238
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00038-context-0",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00200",
+        "validation-00201"
+      ],
+      "positive_answers": [
+        "blue",
+        "yellow"
+      ],
+      "negative_answers": [
+        "yellow",
+        "blue"
+      ],
+      "margins": [
+        -1.001922607421875,
+        1.0045108795166016
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00038-context-1",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00202",
+        "validation-00203"
+      ],
+      "positive_answers": [
+        "black",
+        "yellow"
+      ],
+      "negative_answers": [
+        "yellow",
+        "black"
+      ],
+      "margins": [
+        -1.096506118774414,
+        1.0920515060424805
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00039-context-0",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00205",
+        "validation-00206"
+      ],
+      "positive_answers": [
+        "biru",
+        "kuning"
+      ],
+      "negative_answers": [
+        "kuning",
+        "biru"
+      ],
+      "margins": [
+        -0.2828950881958008,
+        0.20267820358276367
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00039-context-1",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00207",
+        "validation-00208"
+      ],
+      "positive_answers": [
+        "hitam",
+        "kuning"
+      ],
+      "negative_answers": [
+        "kuning",
+        "hitam"
+      ],
+      "margins": [
+        0.2996335029602051,
+        -0.2398090362548828
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00040-context-0",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00210",
+        "validation-00211"
+      ],
+      "positive_answers": [
+        "yellow",
+        "white"
+      ],
+      "negative_answers": [
+        "white",
+        "yellow"
+      ],
+      "margins": [
+        0.9410762786865234,
+        -0.9398612976074219
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00040-context-1",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00212",
+        "validation-00213"
+      ],
+      "positive_answers": [
+        "red",
+        "white"
+      ],
+      "negative_answers": [
+        "white",
+        "red"
+      ],
+      "margins": [
+        0.6525154113769531,
+        -0.6527137756347656
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00041-context-0",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00216",
+        "validation-00217"
+      ],
+      "positive_answers": [
+        "hijau",
+        "putih"
+      ],
+      "negative_answers": [
+        "putih",
+        "hijau"
+      ],
+      "margins": [
+        0.7090291976928711,
+        -0.731785774230957
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00041-context-1",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00218",
+        "validation-00219"
+      ],
+      "positive_answers": [
+        "merah",
+        "putih"
+      ],
+      "negative_answers": [
+        "putih",
+        "merah"
+      ],
+      "margins": [
+        0.3278684616088867,
+        -0.4641876220703125
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00042-context-0",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00222",
+        "validation-00223"
+      ],
+      "positive_answers": [
+        "yellow",
+        "white"
+      ],
+      "negative_answers": [
+        "white",
+        "yellow"
+      ],
+      "margins": [
+        0.9639291763305664,
+        -0.9378585815429688
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00042-context-1",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00224",
+        "validation-00225"
+      ],
+      "positive_answers": [
+        "blue",
+        "white"
+      ],
+      "negative_answers": [
+        "white",
+        "blue"
+      ],
+      "margins": [
+        0.08516216278076172,
+        -0.05296134948730469
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00043-context-0",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00227",
+        "validation-00228"
+      ],
+      "positive_answers": [
+        "kuning",
+        "merah"
+      ],
+      "negative_answers": [
+        "merah",
+        "kuning"
+      ],
+      "margins": [
+        1.4705557823181152,
+        -0.9089770317077637
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00043-context-1",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00229",
+        "validation-00230"
+      ],
+      "positive_answers": [
+        "biru",
+        "merah"
+      ],
+      "negative_answers": [
+        "merah",
+        "biru"
+      ],
+      "margins": [
+        0.9263067245483398,
+        -1.4623541831970215
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00044-context-0",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00232",
+        "validation-00233"
+      ],
+      "positive_answers": [
+        "white",
+        "blue"
+      ],
+      "negative_answers": [
+        "blue",
+        "white"
+      ],
+      "margins": [
+        -0.04481029510498047,
+        0.04346752166748047
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00044-context-1",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00234",
+        "validation-00235"
+      ],
+      "positive_answers": [
+        "green",
+        "blue"
+      ],
+      "negative_answers": [
+        "blue",
+        "green"
+      ],
+      "margins": [
+        0.2958660125732422,
+        -0.3062324523925781
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00045-context-0",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00237",
+        "validation-00238"
+      ],
+      "positive_answers": [
+        "hitam",
+        "merah"
+      ],
+      "negative_answers": [
+        "merah",
+        "hitam"
+      ],
+      "margins": [
+        1.7942657470703125,
+        -1.493950366973877
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00045-context-1",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00239",
+        "validation-00240"
+      ],
+      "positive_answers": [
+        "hijau",
+        "merah"
+      ],
+      "negative_answers": [
+        "merah",
+        "hijau"
+      ],
+      "margins": [
+        0.22157669067382812,
+        -0.24684619903564453
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00046-context-0",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00242",
+        "validation-00243"
+      ],
+      "positive_answers": [
+        "white",
+        "blue"
+      ],
+      "negative_answers": [
+        "blue",
+        "white"
+      ],
+      "margins": [
+        -0.04110431671142578,
+        0.040294647216796875
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00046-context-1",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00244",
+        "validation-00245"
+      ],
+      "positive_answers": [
+        "green",
+        "blue"
+      ],
+      "negative_answers": [
+        "blue",
+        "green"
+      ],
+      "margins": [
+        0.36926841735839844,
+        -0.3699655532836914
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00047-context-0",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00247",
+        "validation-00248"
+      ],
+      "positive_answers": [
+        "merah",
+        "kuning"
+      ],
+      "negative_answers": [
+        "kuning",
+        "merah"
+      ],
+      "margins": [
+        -1.2329421043395996,
+        1.2023582458496094
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00047-context-1",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00249",
+        "validation-00250"
+      ],
+      "positive_answers": [
+        "hitam",
+        "kuning"
+      ],
+      "negative_answers": [
+        "kuning",
+        "hitam"
+      ],
+      "margins": [
+        0.17565393447875977,
+        -0.12122249603271484
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00048-context-0",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00252",
+        "validation-00253"
+      ],
+      "positive_answers": [
+        "red",
+        "green"
+      ],
+      "negative_answers": [
+        "green",
+        "red"
+      ],
+      "margins": [
+        0.3525047302246094,
+        -0.36827564239501953
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00048-context-1",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00254",
+        "validation-00255"
+      ],
+      "positive_answers": [
+        "yellow",
+        "green"
+      ],
+      "negative_answers": [
+        "green",
+        "yellow"
+      ],
+      "margins": [
+        0.6360130310058594,
+        -0.5963344573974609
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00049-context-0",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00258",
+        "validation-00259"
+      ],
+      "positive_answers": [
+        "merah",
+        "kuning"
+      ],
+      "negative_answers": [
+        "kuning",
+        "merah"
+      ],
+      "margins": [
+        -1.3357725143432617,
+        1.1238069534301758
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00049-context-1",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00260",
+        "validation-00261"
+      ],
+      "positive_answers": [
+        "hitam",
+        "kuning"
+      ],
+      "negative_answers": [
+        "kuning",
+        "hitam"
+      ],
+      "margins": [
+        0.3534860610961914,
+        -0.29817962646484375
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00050-context-0",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00264",
+        "validation-00265"
+      ],
+      "positive_answers": [
+        "blue",
+        "yellow"
+      ],
+      "negative_answers": [
+        "yellow",
+        "blue"
+      ],
+      "margins": [
+        -0.9358205795288086,
+        0.9518146514892578
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00050-context-1",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00266",
+        "validation-00267"
+      ],
+      "positive_answers": [
+        "black",
+        "yellow"
+      ],
+      "negative_answers": [
+        "yellow",
+        "black"
+      ],
+      "margins": [
+        -1.1892995834350586,
+        1.2001543045043945
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00051-context-0",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00269",
+        "validation-00270"
+      ],
+      "positive_answers": [
+        "biru",
+        "kuning"
+      ],
+      "negative_answers": [
+        "kuning",
+        "biru"
+      ],
+      "margins": [
+        -0.37160587310791016,
+        0.3450498580932617
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00051-context-1",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00271",
+        "validation-00272"
+      ],
+      "positive_answers": [
+        "hitam",
+        "kuning"
+      ],
+      "negative_answers": [
+        "kuning",
+        "hitam"
+      ],
+      "margins": [
+        0.32347917556762695,
+        -0.1457352638244629
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00052-context-0",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00274",
+        "validation-00275"
+      ],
+      "positive_answers": [
+        "green",
+        "black"
+      ],
+      "negative_answers": [
+        "black",
+        "green"
+      ],
+      "margins": [
+        0.5627527236938477,
+        -0.5673789978027344
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00052-context-1",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00276",
+        "validation-00277"
+      ],
+      "positive_answers": [
+        "white",
+        "black"
+      ],
+      "negative_answers": [
+        "black",
+        "white"
+      ],
+      "margins": [
+        0.1569652557373047,
+        -0.1509561538696289
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00053-context-0",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00279",
+        "validation-00280"
+      ],
+      "positive_answers": [
+        "hijau",
+        "hitam"
+      ],
+      "negative_answers": [
+        "hitam",
+        "hijau"
+      ],
+      "margins": [
+        -1.10919189453125,
+        1.1091971397399902
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00053-context-1",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00281",
+        "validation-00282"
+      ],
+      "positive_answers": [
+        "putih",
+        "hitam"
+      ],
+      "negative_answers": [
+        "hitam",
+        "putih"
+      ],
+      "margins": [
+        -1.945054054260254,
+        1.9482812881469727
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00054-context-0",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00284",
+        "validation-00285"
+      ],
+      "positive_answers": [
+        "yellow",
+        "white"
+      ],
+      "negative_answers": [
+        "white",
+        "yellow"
+      ],
+      "margins": [
+        0.9486579895019531,
+        -0.965245246887207
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00054-context-1",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00286",
+        "validation-00287"
+      ],
+      "positive_answers": [
+        "red",
+        "white"
+      ],
+      "negative_answers": [
+        "white",
+        "red"
+      ],
+      "margins": [
+        0.6532602310180664,
+        -0.6739587783813477
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00055-context-0",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00289",
+        "validation-00290"
+      ],
+      "positive_answers": [
+        "kuning",
+        "putih"
+      ],
+      "negative_answers": [
+        "putih",
+        "kuning"
+      ],
+      "margins": [
+        1.7011909484863281,
+        -2.180563449859619
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00055-context-1",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00291",
+        "validation-00292"
+      ],
+      "positive_answers": [
+        "biru",
+        "putih"
+      ],
+      "negative_answers": [
+        "putih",
+        "biru"
+      ],
+      "margins": [
+        1.5962042808532715,
+        -1.3666133880615234
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00056-context-0",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00294",
+        "validation-00295"
+      ],
+      "positive_answers": [
+        "black",
+        "red"
+      ],
+      "negative_answers": [
+        "red",
+        "black"
+      ],
+      "margins": [
+        -0.9092416763305664,
+        0.9055938720703125
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00056-context-1",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00296",
+        "validation-00297"
+      ],
+      "positive_answers": [
+        "blue",
+        "red"
+      ],
+      "negative_answers": [
+        "red",
+        "blue"
+      ],
+      "margins": [
+        -0.645660400390625,
+        0.6430730819702148
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00057-context-0",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00300",
+        "validation-00301"
+      ],
+      "positive_answers": [
+        "hitam",
+        "merah"
+      ],
+      "negative_answers": [
+        "merah",
+        "hitam"
+      ],
+      "margins": [
+        1.251542091369629,
+        -1.458728313446045
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00057-context-1",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00302",
+        "validation-00303"
+      ],
+      "positive_answers": [
+        "biru",
+        "merah"
+      ],
+      "negative_answers": [
+        "merah",
+        "biru"
+      ],
+      "margins": [
+        1.00856351852417,
+        -1.0159635543823242
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00058-context-0",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00306",
+        "validation-00307"
+      ],
+      "positive_answers": [
+        "red",
+        "green"
+      ],
+      "negative_answers": [
+        "green",
+        "red"
+      ],
+      "margins": [
+        0.2794351577758789,
+        -0.27807140350341797
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00058-context-1",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00308",
+        "validation-00309"
+      ],
+      "positive_answers": [
+        "yellow",
+        "green"
+      ],
+      "negative_answers": [
+        "green",
+        "yellow"
+      ],
+      "margins": [
+        0.6938724517822266,
+        -0.6973257064819336
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00059-context-0",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00311",
+        "validation-00312"
+      ],
+      "positive_answers": [
+        "putih",
+        "biru"
+      ],
+      "negative_answers": [
+        "biru",
+        "putih"
+      ],
+      "margins": [
+        -1.1498661041259766,
+        1.1587896347045898
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00059-context-1",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00313",
+        "validation-00314"
+      ],
+      "positive_answers": [
+        "kuning",
+        "biru"
+      ],
+      "negative_answers": [
+        "biru",
+        "kuning"
+      ],
+      "margins": [
+        0.15467453002929688,
+        -0.09555959701538086
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00060-context-0",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00316",
+        "validation-00317"
+      ],
+      "positive_answers": [
+        "red",
+        "green"
+      ],
+      "negative_answers": [
+        "green",
+        "red"
+      ],
+      "margins": [
+        0.3424205780029297,
+        -0.3470497131347656
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00060-context-1",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00318",
+        "validation-00319"
+      ],
+      "positive_answers": [
+        "black",
+        "green"
+      ],
+      "negative_answers": [
+        "green",
+        "black"
+      ],
+      "margins": [
+        -0.5734672546386719,
+        0.5490760803222656
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00061-context-0",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00321",
+        "validation-00322"
+      ],
+      "positive_answers": [
+        "biru",
+        "kuning"
+      ],
+      "negative_answers": [
+        "kuning",
+        "biru"
+      ],
+      "margins": [
+        -0.25250959396362305,
+        0.4121689796447754
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00061-context-1",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00323",
+        "validation-00324"
+      ],
+      "positive_answers": [
+        "hitam",
+        "kuning"
+      ],
+      "negative_answers": [
+        "kuning",
+        "hitam"
+      ],
+      "margins": [
+        0.3343024253845215,
+        -0.2668280601501465
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00062-context-0",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00326",
+        "validation-00327"
+      ],
+      "positive_answers": [
+        "green",
+        "black"
+      ],
+      "negative_answers": [
+        "black",
+        "green"
+      ],
+      "margins": [
+        0.5529632568359375,
+        -0.5496120452880859
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00062-context-1",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00328",
+        "validation-00329"
+      ],
+      "positive_answers": [
+        "white",
+        "black"
+      ],
+      "negative_answers": [
+        "black",
+        "white"
+      ],
+      "margins": [
+        0.1520977020263672,
+        -0.1421976089477539
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00063-context-0",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00331",
+        "validation-00332"
+      ],
+      "positive_answers": [
+        "biru",
+        "kuning"
+      ],
+      "negative_answers": [
+        "kuning",
+        "biru"
+      ],
+      "margins": [
+        -0.08672285079956055,
+        0.13187646865844727
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00063-context-1",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00333",
+        "validation-00334"
+      ],
+      "positive_answers": [
+        "putih",
+        "kuning"
+      ],
+      "negative_answers": [
+        "kuning",
+        "putih"
+      ],
+      "margins": [
+        -1.6957769393920898,
+        1.8751821517944336
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00064-context-0",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00336",
+        "validation-00337"
+      ],
+      "positive_answers": [
+        "green",
+        "black"
+      ],
+      "negative_answers": [
+        "black",
+        "green"
+      ],
+      "margins": [
+        0.5608634948730469,
+        -0.5589437484741211
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00064-context-1",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00338",
+        "validation-00339"
+      ],
+      "positive_answers": [
+        "white",
+        "black"
+      ],
+      "negative_answers": [
+        "black",
+        "white"
+      ],
+      "margins": [
+        0.19838809967041016,
+        -0.1976909637451172
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00065-context-0",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00342",
+        "validation-00343"
+      ],
+      "positive_answers": [
+        "hijau",
+        "hitam"
+      ],
+      "negative_answers": [
+        "hitam",
+        "hijau"
+      ],
+      "margins": [
+        -1.0345640182495117,
+        0.9251909255981445
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00065-context-1",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00344",
+        "validation-00345"
+      ],
+      "positive_answers": [
+        "putih",
+        "hitam"
+      ],
+      "negative_answers": [
+        "hitam",
+        "putih"
+      ],
+      "margins": [
+        -1.9082870483398438,
+        2.185225486755371
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00066-context-0",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00348",
+        "validation-00349"
+      ],
+      "positive_answers": [
+        "yellow",
+        "red"
+      ],
+      "negative_answers": [
+        "red",
+        "yellow"
+      ],
+      "margins": [
+        0.26721668243408203,
+        -0.2739400863647461
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00066-context-1",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00350",
+        "validation-00351"
+      ],
+      "positive_answers": [
+        "blue",
+        "red"
+      ],
+      "negative_answers": [
+        "red",
+        "blue"
+      ],
+      "margins": [
+        -0.6484136581420898,
+        0.6415166854858398
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00067-context-0",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00353",
+        "validation-00354"
+      ],
+      "positive_answers": [
+        "hitam",
+        "merah"
+      ],
+      "negative_answers": [
+        "merah",
+        "hitam"
+      ],
+      "margins": [
+        1.4105148315429688,
+        -1.3829345703125
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00067-context-1",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00355",
+        "validation-00356"
+      ],
+      "positive_answers": [
+        "biru",
+        "merah"
+      ],
+      "negative_answers": [
+        "merah",
+        "biru"
+      ],
+      "margins": [
+        0.9261455535888672,
+        -0.9312162399291992
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00068-context-0",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00358",
+        "validation-00359"
+      ],
+      "positive_answers": [
+        "black",
+        "red"
+      ],
+      "negative_answers": [
+        "red",
+        "black"
+      ],
+      "margins": [
+        -0.8887605667114258,
+        0.895411491394043
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00068-context-1",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00360",
+        "validation-00361"
+      ],
+      "positive_answers": [
+        "blue",
+        "red"
+      ],
+      "negative_answers": [
+        "red",
+        "blue"
+      ],
+      "margins": [
+        -0.6127243041992188,
+        0.6142196655273438
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00069-context-0",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00363",
+        "validation-00364"
+      ],
+      "positive_answers": [
+        "hitam",
+        "merah"
+      ],
+      "negative_answers": [
+        "merah",
+        "hitam"
+      ],
+      "margins": [
+        1.4017577171325684,
+        -1.854684829711914
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00069-context-1",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00365",
+        "validation-00366"
+      ],
+      "positive_answers": [
+        "biru",
+        "merah"
+      ],
+      "negative_answers": [
+        "merah",
+        "biru"
+      ],
+      "margins": [
+        0.9115071296691895,
+        -1.497117519378662
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00070-context-0",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00368",
+        "validation-00369"
+      ],
+      "positive_answers": [
+        "white",
+        "blue"
+      ],
+      "negative_answers": [
+        "blue",
+        "white"
+      ],
+      "margins": [
+        -0.03989219665527344,
+        0.040508270263671875
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00070-context-1",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00370",
+        "validation-00371"
+      ],
+      "positive_answers": [
+        "green",
+        "blue"
+      ],
+      "negative_answers": [
+        "blue",
+        "green"
+      ],
+      "margins": [
+        0.2841930389404297,
+        -0.29154014587402344
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00071-context-0",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00373",
+        "validation-00374"
+      ],
+      "positive_answers": [
+        "putih",
+        "biru"
+      ],
+      "negative_answers": [
+        "biru",
+        "putih"
+      ],
+      "margins": [
+        -1.4439640045166016,
+        1.5968008041381836
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00071-context-1",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00375",
+        "validation-00376"
+      ],
+      "positive_answers": [
+        "kuning",
+        "biru"
+      ],
+      "negative_answers": [
+        "biru",
+        "kuning"
+      ],
+      "margins": [
+        0.2299799919128418,
+        -0.20507383346557617
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00072-context-0",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00378",
+        "validation-00379"
+      ],
+      "positive_answers": [
+        "blue",
+        "yellow"
+      ],
+      "negative_answers": [
+        "yellow",
+        "blue"
+      ],
+      "margins": [
+        -0.9085884094238281,
+        0.9086971282958984
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00072-context-1",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00380",
+        "validation-00381"
+      ],
+      "positive_answers": [
+        "black",
+        "yellow"
+      ],
+      "negative_answers": [
+        "yellow",
+        "black"
+      ],
+      "margins": [
+        -1.267613410949707,
+        1.2779216766357422
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00073-context-0",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00384",
+        "validation-00385"
+      ],
+      "positive_answers": [
+        "merah",
+        "hijau"
+      ],
+      "negative_answers": [
+        "hijau",
+        "merah"
+      ],
+      "margins": [
+        -0.3182063102722168,
+        0.3594398498535156
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00073-context-1",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00386",
+        "validation-00387"
+      ],
+      "positive_answers": [
+        "hitam",
+        "hijau"
+      ],
+      "negative_answers": [
+        "hijau",
+        "hitam"
+      ],
+      "margins": [
+        1.1658635139465332,
+        -1.1065096855163574
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00074-context-0",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00390",
+        "validation-00391"
+      ],
+      "positive_answers": [
+        "blue",
+        "yellow"
+      ],
+      "negative_answers": [
+        "yellow",
+        "blue"
+      ],
+      "margins": [
+        -0.9122962951660156,
+        0.9169292449951172
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00074-context-1",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00392",
+        "validation-00393"
+      ],
+      "positive_answers": [
+        "white",
+        "yellow"
+      ],
+      "negative_answers": [
+        "yellow",
+        "white"
+      ],
+      "margins": [
+        -0.9649524688720703,
+        1.026681900024414
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00075-context-0",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00395",
+        "validation-00396"
+      ],
+      "positive_answers": [
+        "biru",
+        "kuning"
+      ],
+      "negative_answers": [
+        "kuning",
+        "biru"
+      ],
+      "margins": [
+        -0.1345067024230957,
+        0.37432336807250977
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00075-context-1",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00397",
+        "validation-00398"
+      ],
+      "positive_answers": [
+        "hitam",
+        "kuning"
+      ],
+      "negative_answers": [
+        "kuning",
+        "hitam"
+      ],
+      "margins": [
+        0.40519142150878906,
+        -0.2827134132385254
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00076-context-0",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00400",
+        "validation-00401"
+      ],
+      "positive_answers": [
+        "yellow",
+        "white"
+      ],
+      "negative_answers": [
+        "white",
+        "yellow"
+      ],
+      "margins": [
+        1.0168895721435547,
+        -1.0310850143432617
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00076-context-1",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00402",
+        "validation-00403"
+      ],
+      "positive_answers": [
+        "red",
+        "white"
+      ],
+      "negative_answers": [
+        "white",
+        "red"
+      ],
+      "margins": [
+        0.7203941345214844,
+        -0.7028894424438477
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00077-context-0",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00405",
+        "validation-00406"
+      ],
+      "positive_answers": [
+        "hijau",
+        "hitam"
+      ],
+      "negative_answers": [
+        "hitam",
+        "hijau"
+      ],
+      "margins": [
+        -1.0954999923706055,
+        1.3143315315246582
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00077-context-1",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00407",
+        "validation-00408"
+      ],
+      "positive_answers": [
+        "putih",
+        "hitam"
+      ],
+      "negative_answers": [
+        "hitam",
+        "putih"
+      ],
+      "margins": [
+        -2.163266181945801,
+        1.9023537635803223
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00078-context-0",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00410",
+        "validation-00411"
+      ],
+      "positive_answers": [
+        "black",
+        "red"
+      ],
+      "negative_answers": [
+        "red",
+        "black"
+      ],
+      "margins": [
+        -0.9084196090698242,
+        0.9124860763549805
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00078-context-1",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00412",
+        "validation-00413"
+      ],
+      "positive_answers": [
+        "blue",
+        "red"
+      ],
+      "negative_answers": [
+        "red",
+        "blue"
+      ],
+      "margins": [
+        -0.6324243545532227,
+        0.6359529495239258
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00079-context-0",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00415",
+        "validation-00416"
+      ],
+      "positive_answers": [
+        "kuning",
+        "putih"
+      ],
+      "negative_answers": [
+        "putih",
+        "kuning"
+      ],
+      "margins": [
+        1.712651252746582,
+        -1.7539596557617188
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00079-context-1",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00417",
+        "validation-00418"
+      ],
+      "positive_answers": [
+        "merah",
+        "putih"
+      ],
+      "negative_answers": [
+        "putih",
+        "merah"
+      ],
+      "margins": [
+        0.5160503387451172,
+        -0.3565244674682617
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00080-context-0",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00420",
+        "validation-00421"
+      ],
+      "positive_answers": [
+        "black",
+        "red"
+      ],
+      "negative_answers": [
+        "red",
+        "black"
+      ],
+      "margins": [
+        -0.8815813064575195,
+        0.8973112106323242
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00080-context-1",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00422",
+        "validation-00423"
+      ],
+      "positive_answers": [
+        "blue",
+        "red"
+      ],
+      "negative_answers": [
+        "red",
+        "blue"
+      ],
+      "margins": [
+        -0.6001119613647461,
+        0.618708610534668
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00081-context-0",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00426",
+        "validation-00427"
+      ],
+      "positive_answers": [
+        "hitam",
+        "merah"
+      ],
+      "negative_answers": [
+        "merah",
+        "hitam"
+      ],
+      "margins": [
+        1.4512710571289062,
+        -1.1739873886108398
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00081-context-1",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00428",
+        "validation-00429"
+      ],
+      "positive_answers": [
+        "hijau",
+        "merah"
+      ],
+      "negative_answers": [
+        "merah",
+        "hijau"
+      ],
+      "margins": [
+        0.4237861633300781,
+        -0.3054533004760742
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00082-context-0",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00432",
+        "validation-00433"
+      ],
+      "positive_answers": [
+        "white",
+        "blue"
+      ],
+      "negative_answers": [
+        "blue",
+        "white"
+      ],
+      "margins": [
+        -0.041534423828125,
+        0.05768013000488281
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00082-context-1",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00434",
+        "validation-00435"
+      ],
+      "positive_answers": [
+        "green",
+        "blue"
+      ],
+      "negative_answers": [
+        "blue",
+        "green"
+      ],
+      "margins": [
+        0.30529022216796875,
+        -0.36769962310791016
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00083-context-0",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00437",
+        "validation-00438"
+      ],
+      "positive_answers": [
+        "putih",
+        "biru"
+      ],
+      "negative_answers": [
+        "biru",
+        "putih"
+      ],
+      "margins": [
+        -1.437199592590332,
+        1.4934148788452148
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00083-context-1",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00439",
+        "validation-00440"
+      ],
+      "positive_answers": [
+        "hijau",
+        "biru"
+      ],
+      "negative_answers": [
+        "biru",
+        "hijau"
+      ],
+      "margins": [
+        -0.5958118438720703,
+        0.5927314758300781
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00084-context-0",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00442",
+        "validation-00443"
+      ],
+      "positive_answers": [
+        "red",
+        "green"
+      ],
+      "negative_answers": [
+        "green",
+        "red"
+      ],
+      "margins": [
+        0.30329036712646484,
+        -0.3394136428833008
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00084-context-1",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00444",
+        "validation-00445"
+      ],
+      "positive_answers": [
+        "yellow",
+        "green"
+      ],
+      "negative_answers": [
+        "green",
+        "yellow"
+      ],
+      "margins": [
+        0.6332082748413086,
+        -0.6236419677734375
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00085-context-0",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00447",
+        "validation-00448"
+      ],
+      "positive_answers": [
+        "merah",
+        "kuning"
+      ],
+      "negative_answers": [
+        "kuning",
+        "merah"
+      ],
+      "margins": [
+        -1.4433393478393555,
+        1.8511509895324707
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00085-context-1",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00449",
+        "validation-00450"
+      ],
+      "positive_answers": [
+        "hitam",
+        "kuning"
+      ],
+      "negative_answers": [
+        "kuning",
+        "hitam"
+      ],
+      "margins": [
+        0.4549241065979004,
+        -0.38110780715942383
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00086-context-0",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00452",
+        "validation-00453"
+      ],
+      "positive_answers": [
+        "blue",
+        "yellow"
+      ],
+      "negative_answers": [
+        "yellow",
+        "blue"
+      ],
+      "margins": [
+        -0.9366912841796875,
+        0.9371824264526367
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00086-context-1",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00454",
+        "validation-00455"
+      ],
+      "positive_answers": [
+        "black",
+        "yellow"
+      ],
+      "negative_answers": [
+        "yellow",
+        "black"
+      ],
+      "margins": [
+        -1.188105583190918,
+        1.1809091567993164
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00087-context-0",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00457",
+        "validation-00458"
+      ],
+      "positive_answers": [
+        "biru",
+        "kuning"
+      ],
+      "negative_answers": [
+        "kuning",
+        "biru"
+      ],
+      "margins": [
+        -0.2902202606201172,
+        0.40470218658447266
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00087-context-1",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00459",
+        "validation-00460"
+      ],
+      "positive_answers": [
+        "hitam",
+        "kuning"
+      ],
+      "negative_answers": [
+        "kuning",
+        "hitam"
+      ],
+      "margins": [
+        0.19230890274047852,
+        -0.13012456893920898
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00088-context-0",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00462",
+        "validation-00463"
+      ],
+      "positive_answers": [
+        "green",
+        "black"
+      ],
+      "negative_answers": [
+        "black",
+        "green"
+      ],
+      "margins": [
+        0.47553539276123047,
+        -0.4733896255493164
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00088-context-1",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00464",
+        "validation-00465"
+      ],
+      "positive_answers": [
+        "white",
+        "black"
+      ],
+      "negative_answers": [
+        "black",
+        "white"
+      ],
+      "margins": [
+        0.19835948944091797,
+        -0.20027828216552734
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00089-context-0",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00468",
+        "validation-00469"
+      ],
+      "positive_answers": [
+        "hijau",
+        "hitam"
+      ],
+      "negative_answers": [
+        "hitam",
+        "hijau"
+      ],
+      "margins": [
+        -1.1334190368652344,
+        1.1049509048461914
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00089-context-1",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00470",
+        "validation-00471"
+      ],
+      "positive_answers": [
+        "putih",
+        "hitam"
+      ],
+      "negative_answers": [
+        "hitam",
+        "putih"
+      ],
+      "margins": [
+        -2.0303640365600586,
+        2.0452842712402344
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00090-context-0",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00474",
+        "validation-00475"
+      ],
+      "positive_answers": [
+        "yellow",
+        "white"
+      ],
+      "negative_answers": [
+        "white",
+        "yellow"
+      ],
+      "margins": [
+        0.946685791015625,
+        -0.9710674285888672
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00090-context-1",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00476",
+        "validation-00477"
+      ],
+      "positive_answers": [
+        "red",
+        "white"
+      ],
+      "negative_answers": [
+        "white",
+        "red"
+      ],
+      "margins": [
+        0.6615324020385742,
+        -0.7050266265869141
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00091-context-0",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00479",
+        "validation-00480"
+      ],
+      "positive_answers": [
+        "kuning",
+        "putih"
+      ],
+      "negative_answers": [
+        "putih",
+        "kuning"
+      ],
+      "margins": [
+        1.5377206802368164,
+        -1.5314955711364746
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00091-context-1",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00481",
+        "validation-00482"
+      ],
+      "positive_answers": [
+        "merah",
+        "putih"
+      ],
+      "negative_answers": [
+        "putih",
+        "merah"
+      ],
+      "margins": [
+        0.499603271484375,
+        -0.4364967346191406
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00092-context-0",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00484",
+        "validation-00485"
+      ],
+      "positive_answers": [
+        "white",
+        "blue"
+      ],
+      "negative_answers": [
+        "blue",
+        "white"
+      ],
+      "margins": [
+        -0.03871440887451172,
+        0.04024696350097656
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00092-context-1",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00486",
+        "validation-00487"
+      ],
+      "positive_answers": [
+        "green",
+        "blue"
+      ],
+      "negative_answers": [
+        "blue",
+        "green"
+      ],
+      "margins": [
+        0.36132240295410156,
+        -0.36188411712646484
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00093-context-0",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00489",
+        "validation-00490"
+      ],
+      "positive_answers": [
+        "hitam",
+        "merah"
+      ],
+      "negative_answers": [
+        "merah",
+        "hitam"
+      ],
+      "margins": [
+        1.3146910667419434,
+        -1.6537647247314453
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00093-context-1",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00491",
+        "validation-00492"
+      ],
+      "positive_answers": [
+        "biru",
+        "merah"
+      ],
+      "negative_answers": [
+        "merah",
+        "biru"
+      ],
+      "margins": [
+        0.9040727615356445,
+        -1.1015758514404297
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00094-context-0",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00494",
+        "validation-00495"
+      ],
+      "positive_answers": [
+        "red",
+        "yellow"
+      ],
+      "negative_answers": [
+        "yellow",
+        "red"
+      ],
+      "margins": [
+        -0.2796154022216797,
+        0.27048587799072266
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00094-context-1",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00496",
+        "validation-00497"
+      ],
+      "positive_answers": [
+        "black",
+        "yellow"
+      ],
+      "negative_answers": [
+        "yellow",
+        "black"
+      ],
+      "margins": [
+        -1.1634292602539062,
+        1.1764612197875977
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00095-context-0",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00499",
+        "validation-00500"
+      ],
+      "positive_answers": [
+        "putih",
+        "biru"
+      ],
+      "negative_answers": [
+        "biru",
+        "putih"
+      ],
+      "margins": [
+        -1.5086784362792969,
+        1.2968950271606445
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00095-context-1",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00501",
+        "validation-00502"
+      ],
+      "positive_answers": [
+        "hijau",
+        "biru"
+      ],
+      "negative_answers": [
+        "biru",
+        "hijau"
+      ],
+      "margins": [
+        -0.6330013275146484,
+        0.49890804290771484
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00096-context-0",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00504",
+        "validation-00505"
+      ],
+      "positive_answers": [
+        "red",
+        "yellow"
+      ],
+      "negative_answers": [
+        "yellow",
+        "red"
+      ],
+      "margins": [
+        -0.2912578582763672,
+        0.2786064147949219
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00096-context-1",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00506",
+        "validation-00507"
+      ],
+      "positive_answers": [
+        "black",
+        "yellow"
+      ],
+      "negative_answers": [
+        "yellow",
+        "black"
+      ],
+      "margins": [
+        -1.165740966796875,
+        1.1619892120361328
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00097-context-0",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00510",
+        "validation-00511"
+      ],
+      "positive_answers": [
+        "biru",
+        "kuning"
+      ],
+      "negative_answers": [
+        "kuning",
+        "biru"
+      ],
+      "margins": [
+        -0.16420745849609375,
+        0.1538715362548828
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00097-context-1",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00512",
+        "validation-00513"
+      ],
+      "positive_answers": [
+        "hitam",
+        "kuning"
+      ],
+      "negative_answers": [
+        "kuning",
+        "hitam"
+      ],
+      "margins": [
+        0.31116580963134766,
+        -0.21485280990600586
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00098-context-0",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00516",
+        "validation-00517"
+      ],
+      "positive_answers": [
+        "blue",
+        "yellow"
+      ],
+      "negative_answers": [
+        "yellow",
+        "blue"
+      ],
+      "margins": [
+        -1.0243110656738281,
+        1.0140552520751953
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00098-context-1",
+      "split": "validation",
+      "language": "en",
+      "row_ids": [
+        "validation-00518",
+        "validation-00519"
+      ],
+      "positive_answers": [
+        "black",
+        "yellow"
+      ],
+      "negative_answers": [
+        "yellow",
+        "black"
+      ],
+      "margins": [
+        -1.088644027709961,
+        1.0950040817260742
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00099-context-0",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00521",
+        "validation-00522"
+      ],
+      "positive_answers": [
+        "biru",
+        "kuning"
+      ],
+      "negative_answers": [
+        "kuning",
+        "biru"
+      ],
+      "margins": [
+        -0.15216493606567383,
+        0.18131732940673828
+      ],
+      "both_ranked_correctly": false
+    },
+    {
+      "group_id": "validation-group-00099-context-1",
+      "split": "validation",
+      "language": "id",
+      "row_ids": [
+        "validation-00523",
+        "validation-00524"
+      ],
+      "positive_answers": [
+        "hitam",
+        "kuning"
+      ],
+      "negative_answers": [
+        "kuning",
+        "hitam"
+      ],
+      "margins": [
+        0.4831080436706543,
+        -0.47069263458251953
+      ],
+      "both_ranked_correctly": false
+    }
+  ]
+}

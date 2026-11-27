@@ -1,0 +1,17 @@
+[
+  {
+    "work_id": "azab-dan-sengsara-1920-wikisource",
+    "title": "Azab dan Sengsara",
+    "author": "Merari Siregar",
+    "publication_year": 1920,
+    "edition": "Wikisource chapter transcription; later spelling edits possible; 2011 book edition excluded",
+    "rights_basis": "Original work marked public domain in Indonesia on work page; this locally cleaned transcription uses Wikisource contributor text under CC BY-SA 4.0. Chapter revision/history URLs retained. This does not certify that the transcription matches the 1920 spelling or that all non-Indonesian jurisdictions treat the original identically.",
+    "rights_url": "https://id.wikisource.org/wiki/Azab_dan_Sengsara",
+    "source_url": "https://id.wikisource.org/wiki/Azab_dan_Sengsara",
+    "attribution": "Azab dan Sengsara by Merari Siregar; Indonesian Wikisource contributors via retained chapter revision/history URL; cleaned markup and footnotes; CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/",
+    "license": "Wikisource transcription CC BY-SA 4.0; original work marked PD in Indonesia",
+    "reviewer": "Ultralocal v0.10d source review, 2026-10-19",
+    "approved": false,
+    "quarantine_reason": "Wikisource talk-page provenance raises a credible possibility of copied/edited text from a later edition. The 2011 edition names an editor and carries a copyright notice. Work-level public-domain status does not establish rights for that modern text. Keep this slice out of training until its textual edition is verified."
+  }
+]

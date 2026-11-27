@@ -1,0 +1,75 @@
+{
+  "offline_guard": "Parent Qt process restricted to loopback sockets",
+  "tiny_initial_load": {
+    "type": "ready",
+    "context_length": 128,
+    "parameter_count": 937472,
+    "load_seconds": 0.0482120999995459,
+    "checkpoint_bytes": 11298115,
+    "peak_ram_bytes": 236679168,
+    "model_switch_seconds": 3.3129477000002225,
+    "warning_visible": true
+  },
+  "tiny_chat": {
+    "response": "\n\n\n\n““\n“ a\n\n“s a\n\nI\n\n“\n“\nI",
+    "stopped": false,
+    "ttft_visible_seconds": 0.034099200000127894,
+    "usage": {
+      "generated_tokens": 24,
+      "generation_seconds": 0.056705199999669276,
+      "peak_ram_bytes": 263573504,
+      "prompt_tokens": 4,
+      "stopped": false,
+      "tokens_per_second": 423.24160747409366,
+      "truncated_prompt_tokens": 0,
+      "type": "done"
+    },
+    "wall_seconds": 0.06751299999996263,
+    "ui_visible_ttft_seconds": 0.046018300000469026
+  },
+  "history_reopened": true,
+  "tiny_stop": {
+    "response": " of the\n\n\n",
+    "stopped": true,
+    "ttft_visible_seconds": 0.005857299999661336,
+    "usage": {
+      "generated_tokens": 5,
+      "generation_seconds": 0.010285599999406259,
+      "peak_ram_bytes": 263581696,
+      "prompt_tokens": 7,
+      "stopped": true,
+      "tokens_per_second": 486.11651243375474,
+      "truncated_prompt_tokens": 0,
+      "type": "done"
+    },
+    "wall_seconds": 0.013738399999965623,
+    "ui_visible_ttft_seconds": 0.015377600000647362
+  },
+  "qwen_switch_seconds": 20.468406999999388,
+  "tiny_released_for_qwen": true,
+  "qwen_chat": {
+    "response": "Ready.",
+    "server_timings": {
+      "cache_n": 0,
+      "predicted_ms": 67.534,
+      "predicted_n": 3,
+      "predicted_per_second": 29.614712589214317,
+      "predicted_per_token_ms": 33.767,
+      "prompt_ms": 147.699,
+      "prompt_n": 18,
+      "prompt_per_second": 121.86947778928766,
+      "prompt_per_token_ms": 8.2055
+    },
+    "stopped": false,
+    "ttft_visible_seconds": 0.25669959999959246,
+    "usage": null,
+    "wall_seconds": 0.36236639999970066,
+    "ui_visible_ttft_seconds": 0.2641739000000598
+  },
+  "tiny_reload_seconds": 3.5706796000004033,
+  "qwen_released_for_tiny": true,
+  "shutdown": {
+    "tiny_stopped": true,
+    "qwen_stopped": true
+  }
+}

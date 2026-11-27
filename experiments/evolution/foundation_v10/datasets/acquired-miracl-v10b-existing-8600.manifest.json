@@ -1,0 +1,35 @@
+{
+  "output": "acquired-miracl-v10b-existing-8600.jsonl",
+  "sha256": "e3ac4c4e86bbc32e2d5dcc9762799d099f4785c0e2539d8c65f534e6023d5e8f",
+  "response_bytes": 5685010,
+  "sources": [
+    {
+      "path": "experiments\\evolution\\foundation_v10\\datasets\\acquired-miracl-v10b-batch-50k\\combined.jsonl",
+      "sha256": "a12e15b35a0db2849fa2c18445b47ee0e16525ce95ea7408da7d5389425ae799",
+      "start_offset": 50000,
+      "end_offset": 51000,
+      "response_bytes": 1282536
+    },
+    {
+      "path": "experiments\\evolution\\foundation_v10\\datasets\\acquired-miracl-v10b-batch-51k\\combined.jsonl",
+      "sha256": "ea0fe2efeca4b110fb3206520a34946744a9a89fcd871e737475e86f4b0fcab3",
+      "start_offset": 51000,
+      "end_offset": 52500,
+      "response_bytes": 1747537
+    },
+    {
+      "path": "experiments\\evolution\\foundation_v10\\datasets\\acquired-miracl-v10b-batch-52500\\combined.jsonl",
+      "sha256": "6d3dd97c167eec1c38464052cb7f75215f9ca37eb0da9f8b631b102f723a39ae",
+      "start_offset": 52500,
+      "end_offset": 53000,
+      "response_bytes": 648014
+    },
+    {
+      "path": "experiments\\evolution\\foundation_v10\\datasets\\acquired-miracl-v10b-batch-53k\\combined.jsonl",
+      "sha256": "f0e7c3d56a5872aac3ca416246260fb99079e7cade200aefc359a96b57073626",
+      "start_offset": 53000,
+      "end_offset": 54800,
+      "response_bytes": 2006923
+    }
+  ]
+}

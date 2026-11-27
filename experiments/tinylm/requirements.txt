@@ -1,0 +1,7 @@
+# The Windows 3.14 environment was verified with these versions.
+torch==2.13.0
+numpy==2.5.1
+tokenizers==0.23.3
+PyYAML==6.0.3
+psutil==7.2.2
+pytest==9.1.1

@@ -1,0 +1,95 @@
+{
+  "timestamp_utc": "2026-10-11T12:28:35.732461+00:00",
+  "prompt": "What is 7 plus 5? Reply with the number only.",
+  "native_gui": [
+    {
+      "repeat": 1,
+      "response": "12",
+      "ui_ttft_seconds": 0.16660249999767984,
+      "transport_ttft_seconds": 0.16037189999769907,
+      "wall_seconds": 0.2626400000008289,
+      "gui_working_set_bytes": 71278592
+    },
+    {
+      "repeat": 2,
+      "response": "12",
+      "ui_ttft_seconds": 0.16203760000280454,
+      "transport_ttft_seconds": 0.15618240000185324,
+      "wall_seconds": 0.20825410000179545,
+      "gui_working_set_bytes": 71430144
+    },
+    {
+      "repeat": 3,
+      "response": "12",
+      "ui_ttft_seconds": 0.17244320000099833,
+      "transport_ttft_seconds": 0.15652810000028694,
+      "wall_seconds": 0.1675814000009268,
+      "gui_working_set_bytes": 71507968
+    }
+  ],
+  "direct_http": [
+    {
+      "repeat": 1,
+      "response": "12",
+      "ttft_seconds": 0.12281259999872418,
+      "wall_seconds": 0.17822230000092532
+    },
+    {
+      "repeat": 2,
+      "response": "12",
+      "ttft_seconds": 0.13809049999690615,
+      "wall_seconds": 0.19310779999796068
+    },
+    {
+      "repeat": 3,
+      "response": "12",
+      "ttft_seconds": 0.11080840000067838,
+      "wall_seconds": 0.16590589999759686
+    }
+  ],
+  "model_switch": {
+    "four_b_ready": true,
+    "history_preserved": true,
+    "four_b_owned_pid": 6380
+  },
+  "history": {
+    "saved_chat_count": 5,
+    "saving_disabled_created_no_chat": true,
+    "reopened": true
+  },
+  "regenerate": {
+    "one_user_one_assistant": true,
+    "stored_messages": 2
+  },
+  "stop": {
+    "stopped": true
+  },
+  "shutdown": {
+    "owned_server_stopped": true,
+    "gui_closed": true
+  },
+  "long_generation": [
+    {
+      "repeat": 1,
+      "gui_server_tokens_per_second": 37.46985805395864,
+      "direct_server_tokens_per_second": 37.61926160913314,
+      "gui_output_tokens": null,
+      "direct_output_tokens": null,
+      "same_response": true
+    },
+    {
+      "repeat": 2,
+      "gui_server_tokens_per_second": 37.85166346017196,
+      "direct_server_tokens_per_second": 37.923449792800064,
+      "gui_output_tokens": null,
+      "direct_output_tokens": null,
+      "same_response": true
+    }
+  ],
+  "offline_guard": "Python socket connections restricted to loopback",
+  "initial_owned_pid": 6944,
+  "initial_model": "Qwen3.5 2B Q4 — default",
+  "paired_median_ui_ttft_seconds": 0.16660249999767984,
+  "paired_median_direct_ttft_seconds": 0.12281259999872418,
+  "median_observed_delta_seconds": 0.04378989999895566
+}

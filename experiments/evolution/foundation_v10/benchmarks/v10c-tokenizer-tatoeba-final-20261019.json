@@ -1,0 +1,96 @@
+{
+  "corpus_manifest_sha256": "c2397f659aba06ad7e57babcdfca2113ec842972e7c4be823afd2aba3320c7ee",
+  "corpus_tokenizer_sha256": "5d6caa41314ca174a4aef07000078b94973572c198dde1177d6fdcedc105b8d7",
+  "tokenizers": {
+    "baseline": {
+      "en:encyclopedia": {
+        "documents": 200,
+        "characters": 311842,
+        "words": 50859,
+        "tokens": 86922,
+        "tokens_per_character": 0.2787373092784166,
+        "tokens_per_word": 1.7090780392850824
+      },
+      "en:narrative": {
+        "documents": 52,
+        "characters": 235269,
+        "words": 43807,
+        "tokens": 76983,
+        "tokens_per_character": 0.32721267995358505,
+        "tokens_per_word": 1.7573218891957907
+      },
+      "id:conversation": {
+        "documents": 5,
+        "characters": 5626,
+        "words": 879,
+        "tokens": 1697,
+        "tokens_per_character": 0.3016352648418059,
+        "tokens_per_word": 1.930602957906712
+      },
+      "id:encyclopedia": {
+        "documents": 200,
+        "characters": 269600,
+        "words": 37594,
+        "tokens": 67234,
+        "tokens_per_character": 0.24938427299703264,
+        "tokens_per_word": 1.7884236846305261
+      },
+      "id:everyday_statement": {
+        "documents": 4,
+        "characters": 5252,
+        "words": 812,
+        "tokens": 1569,
+        "tokens_per_character": 0.29874333587204877,
+        "tokens_per_word": 1.9322660098522169
+      },
+      "roundtrip": true,
+      "sha256": "1e9df5bd540ded96f2632c5502d01b0af5bd95ed9684f934d252814714e5bb31",
+      "vocab_size": 8192
+    },
+    "candidate": {
+      "en:encyclopedia": {
+        "documents": 200,
+        "characters": 311842,
+        "words": 50859,
+        "tokens": 87555,
+        "tokens_per_character": 0.2807671833813277,
+        "tokens_per_word": 1.7215242140034213
+      },
+      "en:narrative": {
+        "documents": 52,
+        "characters": 235269,
+        "words": 43807,
+        "tokens": 77421,
+        "tokens_per_character": 0.3290743786899252,
+        "tokens_per_word": 1.7673202912776498
+      },
+      "id:conversation": {
+        "documents": 5,
+        "characters": 5626,
+        "words": 879,
+        "tokens": 1452,
+        "tokens_per_character": 0.2580874511198009,
+        "tokens_per_word": 1.651877133105802
+      },
+      "id:encyclopedia": {
+        "documents": 200,
+        "characters": 269600,
+        "words": 37594,
+        "tokens": 67068,
+        "tokens_per_character": 0.24876854599406528,
+        "tokens_per_word": 1.7840080863967653
+      },
+      "id:everyday_statement": {
+        "documents": 4,
+        "characters": 5252,
+        "words": 812,
+        "tokens": 1453,
+        "tokens_per_character": 0.27665651180502665,
+        "tokens_per_word": 1.7894088669950738
+      },
+      "roundtrip": true,
+      "sha256": "5d6caa41314ca174a4aef07000078b94973572c198dde1177d6fdcedc105b8d7",
+      "vocab_size": 8192
+    }
+  }
+}

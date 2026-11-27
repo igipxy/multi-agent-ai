@@ -1,0 +1,124 @@
+{
+  "status": "frozen_before_training",
+  "tokenizer_sha256": "5d6caa41314ca174a4aef07000078b94973572c198dde1177d6fdcedc105b8d7",
+  "splits": {
+    "train": {
+      "works": 4,
+      "families": 4,
+      "tokens": 2708,
+      "sha256": "4808f497fa876a3b9a0fd86c50e8b0178103dea15ec912975006c3dea83b4c61",
+      "v10d_tokenizer_tokens": 2703,
+      "v10c_tokenizer_tokens_with_eod": 2712,
+      "v10c_efficiency": {
+        "documents": 4,
+        "characters": 9022,
+        "words": 1301,
+        "tokens": 2708,
+        "tokens_per_word": 2.0814757878554957,
+        "tokens_per_character": 0.3001551762358679,
+        "unicode_roundtrip": true
+      },
+      "v10d_efficiency": {
+        "documents": 4,
+        "characters": 9022,
+        "words": 1301,
+        "tokens": 2699,
+        "tokens_per_word": 2.074558032282859,
+        "tokens_per_character": 0.29915761471957436,
+        "unicode_roundtrip": true
+      }
+    },
+    "narrative_validation": {
+      "works": 2,
+      "families": 2,
+      "tokens": 487,
+      "sha256": "c7c23578ec78a50a111443c1057ddb1a421a31018b62560bef93b31c59304401",
+      "v10d_tokenizer_tokens": 495,
+      "v10c_tokenizer_tokens_with_eod": 489,
+      "v10c_efficiency": {
+        "documents": 2,
+        "characters": 1624,
+        "words": 219,
+        "tokens": 487,
+        "tokens_per_word": 2.223744292237443,
+        "tokens_per_character": 0.2998768472906404,
+        "unicode_roundtrip": true
+      },
+      "v10d_efficiency": {
+        "documents": 2,
+        "characters": 1624,
+        "words": 219,
+        "tokens": 493,
+        "tokens_per_word": 2.2511415525114153,
+        "tokens_per_character": 0.30357142857142855,
+        "unicode_roundtrip": true
+      }
+    },
+    "narrative_confirmation": {
+      "works": 2,
+      "families": 2,
+      "tokens": 913,
+      "sha256": "a6b04fac03ddb12b12baed9378c4496de296bcc20244a6d228eb5e2e7619007a",
+      "v10d_tokenizer_tokens": 918,
+      "v10c_tokenizer_tokens_with_eod": 915,
+      "v10c_efficiency": {
+        "documents": 2,
+        "characters": 3247,
+        "words": 478,
+        "tokens": 913,
+        "tokens_per_word": 1.9100418410041842,
+        "tokens_per_character": 0.28118263012011085,
+        "unicode_roundtrip": true
+      },
+      "v10d_efficiency": {
+        "documents": 2,
+        "characters": 3247,
+        "words": 478,
+        "tokens": 916,
+        "tokens_per_word": 1.9163179916317992,
+        "tokens_per_character": 0.2821065599014475,
+        "unicode_roundtrip": true
+      }
+    }
+  },
+  "family_ids": {
+    "train": [
+      "letsread:313fe881-9102-462c-a93a-62006ac5ecb7",
+      "letsread:75c3c3f0-c5b8-4c03-8afb-ff9bfb38bedb",
+      "letsread:8652488e-c9b3-4df1-95d9-0c45058324de",
+      "letsread:f5045539-3782-4189-94ca-e6d37dcc9e27"
+    ],
+    "narrative_validation": [
+      "letsread:2dae7d26-9113-4a7d-a9e2-7101755eec57",
+      "letsread:40797f85-7ac1-4bc1-a9d3-281e56564459"
+    ],
+    "narrative_confirmation": [
+      "letsread:d88cf65e-287b-4ade-a730-890f1bae2a69",
+      "letsread:f2917dc3-8b5f-4c15-b9e6-5d8b4549aafa"
+    ]
+  },
+  "source_record_count": 8,
+  "source": "Let's Read",
+  "source_catalog_sha256": "aadb45ba66cf252712448cd6b6e87f9e9321ccb82496849579929c4a223084dd",
+  "review_sha256": "690a94998c275498373952bddfdcfad6756e510d2ea51c7f2e49f42fa39331ae",
+  "rejected": [
+    {
+      "family_id": "bc3634c4-cea0-4378-9a09-f1ddd39338e0",
+      "reason": "Preview metadata states CC-BY-4.0, but final-page source notice says CC BY 4.0 IGO; precise underlying and translation terms need reconciliation. No text admitted.",
+      "raw_sha256": "e5cb787271094d9fb8310b8abb27fca44175fe6954a6c4ddd0375d7938f9a21a"
+    }
+  ],
+  "acquisition_budget": {
+    "bytes": 1655147,
+    "max_bytes": 5000000,
+    "max_requests": 40,
+    "note": "Conservative 7-request and 500 KB debit for pre-journal public API inspection and browser research; exact browser transfer was not recorded. No model training.",
+    "requests": 19
+  },
+  "baseline_corpus_id": "local-v10d-djamin-scan-v2-20261019",
+  "baseline_manifest_sha256": "f36bf43e1254ed11b38e5d487057b7c6f9c9c6981125d9866d161ba43a91caaa",
+  "admitted_works": 8,
+  "rejected_works": 1,
+  "confirmation_sealed": true,
+  "training_started": false
+}

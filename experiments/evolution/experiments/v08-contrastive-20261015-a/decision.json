@@ -1,0 +1,76 @@
+{
+  "decision": "rejected",
+  "selection": {
+    "selected": null,
+    "judgments": {
+      "a": {
+        "eligible": false,
+        "first_failure": "question_pairs",
+        "failures": [
+          "question_pairs",
+          "question_pairs_wilson",
+          "strong_distractors",
+          "answerable",
+          "ranking_pairs",
+          "ranking_margin"
+        ],
+        "checks": {
+          "integrity": true,
+          "complete_training": true,
+          "memory": true,
+          "regressions": true,
+          "english_retention": true,
+          "indonesian_retention": true,
+          "question_pairs": false,
+          "question_pairs_wilson": false,
+          "strong_distractors": false,
+          "answerable": false,
+          "ranking_pairs": false,
+          "ranking_margin": false,
+          "above_first": true,
+          "above_last": true,
+          "not_unknown_prior": true
+        },
+        "prose_loss_increase": {
+          "en": 0.15613234043121338,
+          "id": 0.20575380325317383
+        }
+      },
+      "b": {
+        "eligible": false,
+        "first_failure": "question_pairs",
+        "failures": [
+          "question_pairs",
+          "question_pairs_wilson",
+          "strong_distractors",
+          "answerable",
+          "ranking_pairs",
+          "ranking_margin"
+        ],
+        "checks": {
+          "integrity": true,
+          "complete_training": true,
+          "memory": true,
+          "regressions": true,
+          "english_retention": true,
+          "indonesian_retention": true,
+          "question_pairs": false,
+          "question_pairs_wilson": false,
+          "strong_distractors": false,
+          "answerable": false,
+          "ranking_pairs": false,
+          "ranking_margin": false,
+          "above_first": true,
+          "above_last": true,
+          "not_unknown_prior": true
+        },
+        "prose_loss_increase": {
+          "en": 0.1632843017578125,
+          "id": 0.20919346809387207
+        }
+      }
+    },
+    "rule": "integrity, retention, free-generation grounding, ranking, then tie-breakers"
+  },
+  "confirmation_opened": false
+}

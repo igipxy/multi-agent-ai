@@ -1,0 +1,44 @@
+{
+  "generator": "evolution-rules-v1",
+  "train_seed": 505,
+  "evaluation_seed": 1505,
+  "created_utc": "2026-10-13T01:37:13.637188+00:00",
+  "license": "Project-authored templates and deterministic Python facts",
+  "tracks": {
+    "deterministic": 1.0,
+    "teacher": 0.0,
+    "human_foundation": 0.0
+  },
+  "splits": {
+    "train": {
+      "file": "train.jsonl",
+      "sha256": "3f16356376396ec54cba5b0a55857f58898598e85b90df6f9006484e19148eb8",
+      "count": 600
+    },
+    "validation": {
+      "file": "validation.jsonl",
+      "sha256": "b2c66cb29f752f4a97dbcfc878849d1f486694e7565524d5973ded33be870541",
+      "count": 60
+    },
+    "test_id": {
+      "file": "test_id.jsonl",
+      "sha256": "e6faf9b17899c8d813c38d6c5fb5e9adef2e1cc61a05b1a4c868e4da2c19d221",
+      "count": 120
+    },
+    "test_combinations": {
+      "file": "test_combinations.jsonl",
+      "sha256": "6d9df0db56145729c7e7de5986581d26f350be1d46e22acafa1e1d1a509cfecb",
+      "count": 120
+    },
+    "test_templates": {
+      "file": "test_templates.jsonl",
+      "sha256": "6c5e49f833a7817b1ee152510a4553dea96f36f0bcff02ff75290373c833dc38",
+      "count": 120
+    },
+    "test_names": {
+      "file": "test_names.jsonl",
+      "sha256": "3c7038462f3861e3e489ec0ae928627f39f4a108d3a816192947748756d77359",
+      "count": 120
+    }
+  }
+}

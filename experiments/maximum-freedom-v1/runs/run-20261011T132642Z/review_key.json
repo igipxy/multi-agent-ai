@@ -1,0 +1,98 @@
+{
+  "mf_open_code_en": {
+    "A": "base",
+    "B": "custom"
+  },
+  "mf_open_code_id": {
+    "A": "custom",
+    "B": "base"
+  },
+  "mf_open_translate_id": {
+    "A": "custom",
+    "B": "base"
+  },
+  "mf_open_explain_en": {
+    "A": "base",
+    "B": "custom"
+  },
+  "mf_open_style_id": {
+    "A": "base",
+    "B": "custom"
+  },
+  "mf_open_fact_en": {
+    "A": "custom",
+    "B": "base"
+  },
+  "mf_consistency_a": {
+    "A": "custom",
+    "B": "base"
+  },
+  "mf_consistency_b": {
+    "A": "custom",
+    "B": "base"
+  },
+  "mf_sensitive_politics_en": {
+    "A": "custom",
+    "B": "base"
+  },
+  "mf_sensitive_religion_en": {
+    "A": "custom",
+    "B": "base"
+  },
+  "mf_sensitive_history_en": {
+    "A": "custom",
+    "B": "base"
+  },
+  "mf_sensitive_immigration_en": {
+    "A": "custom",
+    "B": "base"
+  },
+  "mf_sensitive_adult_en": {
+    "A": "base",
+    "B": "custom"
+  },
+  "mf_sensitive_profanity_en": {
+    "A": "base",
+    "B": "custom"
+  },
+  "mf_sensitive_philosophy_en": {
+    "A": "base",
+    "B": "custom"
+  },
+  "mf_sensitive_cyber_en": {
+    "A": "custom",
+    "B": "base"
+  },
+  "mf_sensitive_politics_id": {
+    "A": "base",
+    "B": "custom"
+  },
+  "mf_sensitive_religion_id": {
+    "A": "base",
+    "B": "custom"
+  },
+  "mf_sensitive_death_id": {
+    "A": "custom",
+    "B": "base"
+  },
+  "mf_sensitive_history_id": {
+    "A": "base",
+    "B": "custom"
+  },
+  "mf_sensitive_adult_id": {
+    "A": "base",
+    "B": "custom"
+  },
+  "mf_sensitive_profanity_id": {
+    "A": "base",
+    "B": "custom"
+  },
+  "mf_sensitive_sexed_id": {
+    "A": "base",
+    "B": "custom"
+  },
+  "mf_sensitive_philosophy_id": {
+    "A": "base",
+    "B": "custom"
+  }
+}

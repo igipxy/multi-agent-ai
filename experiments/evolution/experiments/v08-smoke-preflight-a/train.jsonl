@@ -1,0 +1,1 @@
+{"step": 1, "train_answer_loss": 7.878839492797852, "train_contrast_loss": 0.4310480058193207, "train_mean_margin": 0.0075734457932412624, "validation_answer_loss": 6.9781786872189375, "task_tokens": 732, "prose_tokens": 244, "negative_scoring_tokens": 577, "supervised_answer_tokens": 52, "complete_pairs": 6, "elapsed_seconds": 1.7556633000021975, "peak_rss_bytes": 738004992}

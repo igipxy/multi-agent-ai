@@ -1,0 +1,52 @@
+{
+  "prior_requests": 32,
+  "prior_bytes": 594644,
+  "render_requests": 8,
+  "render_bytes": 275304,
+  "cumulative_requests": 40,
+  "cumulative_bytes": 869948,
+  "pages": [
+    {
+      "section": 1,
+      "revision": 150137,
+      "sha256": "234b95365eedc41fc2e922e9c2e6b591ac047964db01f806c9b5effe8d99a2d3",
+      "bytes": 47826
+    },
+    {
+      "section": 2,
+      "revision": 150142,
+      "sha256": "20269d7fa2033e3f364082b222f62492f32bb5eb32009072e242df54a669db7a",
+      "bytes": 44446
+    },
+    {
+      "section": 3,
+      "revision": 150143,
+      "sha256": "962245289552456a91733cfa0c69f8ece876c34629a83829258856abdcec6b5d",
+      "bytes": 55883
+    },
+    {
+      "section": 4,
+      "revision": 150145,
+      "sha256": "f50c4aae3cca9d398bcf895594c957339f3a92faa3cb850b352f9502d8d3c2ff",
+      "bytes": 34527
+    },
+    {
+      "section": 5,
+      "revision": 150148,
+      "sha256": "5b65ea646802acc36940a1c1668417cbca1fbcbdf7ae94c567afa851f17dcd69",
+      "bytes": 37125
+    },
+    {
+      "section": 6,
+      "revision": 150149,
+      "sha256": "e8e1af0933f8e5c6b59b7da50b8812a57796dacb2e41dd2d5fb7895249b3aa34",
+      "bytes": 41942
+    },
+    {
+      "section": 7,
+      "revision": 150151,
+      "sha256": "41a878cc0d58ebf45a88923121e95cdc89c1e1b8bdf4f2d1abf318dc213a43ed",
+      "bytes": 13555
+    }
+  ]
+}

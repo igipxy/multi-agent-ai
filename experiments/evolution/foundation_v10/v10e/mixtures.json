@@ -1,0 +1,34 @@
+{
+  "status": "research_configs_only_no_sampling_or_training",
+  "accounting_tokenizer_sha256": "5d6caa41314ca174a4aef07000078b94973572c198dde1177d6fdcedc105b8d7",
+  "variants": {
+    "A_existing_v10d": {
+      "status": "available_existing_corpus",
+      "corpus_id": "local-v10d-djamin-scan-v2-20261019",
+      "manifest_sha256": "f36bf43e1254ed11b38e5d487057b7c6f9c9c6981125d9866d161ba43a91caaa",
+      "unique_train_tokens_comparable_tokenizer": 1999384,
+      "language_tokens": {"en": 1022244, "id": 977140},
+      "genre_tokens": {"encyclopedia": 1762047, "narrative": 120581, "conversation_heuristic": 58711, "everyday_statement": 58045},
+      "historical_indonesian_narrative_tokens_added": 70852,
+      "repeated_exposure_factor": 1
+    },
+    "B_contemporary_expansion": {
+      "status": "available_versioned_corpus_research_only",
+      "corpus_id": "local-v10e-letsread-v4-20261020",
+      "manifest_sha256": "c7c1e66146536bd02f7731d0b5c7ef347df0530f88202418676c341a992582e1",
+      "target": "v0.10d baseline plus seven reviewed Let's Read Indonesian work families; four independent narrative works are frozen for validation and confirmation",
+      "unique_train_tokens_comparable_v10c_tokenizer": 2002973,
+      "unique_train_tokens_v10d_training_tokenizer": 1991904,
+      "language_tokens_comparable_v10c_tokenizer": {"en": 1022244, "id": 980729},
+      "genre_tokens_comparable_v10c_tokenizer": {"encyclopedia": 1762047, "narrative": 121657, "dialogic_narrative": 1195, "narrative_verse": 727, "educational_narrative": 184, "educational_description": 407, "conversation_heuristic": 58711, "everyday_statement": 58045},
+      "modern_letsread_training_tokens_comparable_v10c_tokenizer": 3589,
+      "repeated_exposure_factor": 1
+    },
+    "C_genre_balanced": {
+      "status": "unsupported_by_current_unique_data",
+      "reason": "Only 3,589 unique modern Indonesian book tokens entered training. Balancing them against 1.76M encyclopedia tokens would repeat this tiny sample extensively; no such sampling schedule is approved",
+      "token_count": null,
+      "repeated_exposure_factor": null
+    }
+  }
+}

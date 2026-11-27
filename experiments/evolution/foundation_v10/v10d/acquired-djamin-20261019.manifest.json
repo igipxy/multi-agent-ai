@@ -1,0 +1,70 @@
+{
+  "work_id": "si-djamin-si-djohan-1918-wikisource",
+  "source": "Indonesian Wikisource official API",
+  "previous_requests": 18,
+  "previous_bytes": 586776,
+  "substitute_requests": 14,
+  "substitute_bytes": 7868,
+  "cumulative_requests": 32,
+  "cumulative_bytes": 594644,
+  "sections": [
+    {
+      "section": 1,
+      "revision": 150137,
+      "raw_sha256": "2896b799e84cd76e92969328876edb80bb5a23896cefa03281d34694d2088754",
+      "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "characters": 0,
+      "url": "https://id.wikisource.org/w/index.php?title=Si_Djamin_dan_Si_Djohan/Bagian_1&oldid=150137"
+    },
+    {
+      "section": 2,
+      "revision": 150142,
+      "raw_sha256": "b2de6a841eee3b82b707974768f794ef499bcbbfff16ab6b02dcd1a364adc861",
+      "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "characters": 0,
+      "url": "https://id.wikisource.org/w/index.php?title=Si_Djamin_dan_Si_Djohan/Bagian_2&oldid=150142"
+    },
+    {
+      "section": 3,
+      "revision": 150143,
+      "raw_sha256": "44ddf5f354bf8860e0ad772b717fcd9f97ab5125ecf0f30229cabef3f8b8b2fe",
+      "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "characters": 0,
+      "url": "https://id.wikisource.org/w/index.php?title=Si_Djamin_dan_Si_Djohan/Bagian_3&oldid=150143"
+    },
+    {
+      "section": 4,
+      "revision": 150145,
+      "raw_sha256": "471715f2a4707a266b38efe4c0f474dbfe1eb7112843f66c1b9be07cff3f0ced",
+      "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "characters": 0,
+      "url": "https://id.wikisource.org/w/index.php?title=Si_Djamin_dan_Si_Djohan/Bagian_4&oldid=150145"
+    },
+    {
+      "section": 5,
+      "revision": 150148,
+      "raw_sha256": "256baf3bcebf95ce4062e0f7775bb0c755b51b976b751acc1294204a8d918eab",
+      "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "characters": 0,
+      "url": "https://id.wikisource.org/w/index.php?title=Si_Djamin_dan_Si_Djohan/Bagian_5&oldid=150148"
+    },
+    {
+      "section": 6,
+      "revision": 150149,
+      "raw_sha256": "730f621477eb2a094ce8d77351cf58bc57f479ae91382e96834c62d4b1700a14",
+      "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "characters": 0,
+      "url": "https://id.wikisource.org/w/index.php?title=Si_Djamin_dan_Si_Djohan/Bagian_6&oldid=150149"
+    },
+    {
+      "section": 7,
+      "revision": 150151,
+      "raw_sha256": "02e96afb98df7c33b3cfaacdcf91557c429d1dd5f1ac2b75cd5929a708e5d5ef",
+      "text_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "characters": 0,
+      "url": "https://id.wikisource.org/w/index.php?title=Si_Djamin_dan_Si_Djohan/Bagian_7&oldid=150151"
+    }
+  ],
+  "output_sha256": "da89ddd846255646298c42ffbd806b79c36c1e793e11ffa2b01d94a4399f1db0",
+  "scan_url": "https://id.wikisource.org/wiki/Berkas:Si_Djamin_dan_si_Djohan.pdf"
+}

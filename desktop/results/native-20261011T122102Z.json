@@ -1,0 +1,76 @@
+{
+  "timestamp_utc": "2026-10-11T12:20:17.812850+00:00",
+  "prompt": "What is 7 plus 5? Reply with the number only.",
+  "native_gui": [
+    {
+      "repeat": 1,
+      "response": "12",
+      "ui_ttft_seconds": 0.1620187000007718,
+      "transport_ttft_seconds": 0.15687270000125864,
+      "wall_seconds": 0.2591449999999895,
+      "gui_working_set_bytes": 71528448
+    },
+    {
+      "repeat": 2,
+      "response": "12",
+      "ui_ttft_seconds": 0.16319359999761218,
+      "transport_ttft_seconds": 0.15736509999987902,
+      "wall_seconds": 0.25973460000022897,
+      "gui_working_set_bytes": 71544832
+    },
+    {
+      "repeat": 3,
+      "response": "12",
+      "ui_ttft_seconds": 0.26395919999777107,
+      "transport_ttft_seconds": 0.25839970000015455,
+      "wall_seconds": 0.3600886000022001,
+      "gui_working_set_bytes": 71573504
+    }
+  ],
+  "direct_http": [
+    {
+      "repeat": 1,
+      "response": "12",
+      "ttft_seconds": 0.12244949999876553,
+      "wall_seconds": 0.17726039999979548
+    },
+    {
+      "repeat": 2,
+      "response": "12",
+      "ttft_seconds": 0.12190090000149212,
+      "wall_seconds": 0.17630280000230414
+    },
+    {
+      "repeat": 3,
+      "response": "12",
+      "ttft_seconds": 0.12017689999993308,
+      "wall_seconds": 0.17512139999962528
+    }
+  ],
+  "model_switch": {
+    "four_b_ready": true,
+    "history_preserved": true,
+    "four_b_owned_pid": 11796
+  },
+  "history": {
+    "saved_chat_count": 3,
+    "saving_disabled_created_no_chat": true,
+    "reopened": true
+  },
+  "regenerate": {
+    "one_user_one_assistant": true,
+    "stored_messages": 2
+  },
+  "stop": {
+    "stopped": true
+  },
+  "shutdown": {
+    "owned_server_stopped": true,
+    "gui_closed": true
+  },
+  "initial_owned_pid": 1056,
+  "initial_model": "Qwen3.5 2B Q4 — default",
+  "paired_median_ui_ttft_seconds": 0.16319359999761218,
+  "paired_median_direct_ttft_seconds": 0.12190090000149212,
+  "median_observed_delta_seconds": 0.041292699996120064
+}

@@ -1,0 +1,90 @@
+[
+  {
+    "id": "teacher-train-00004",
+    "split": "train",
+    "track": "qwen-assisted-verified",
+    "language": "en",
+    "level": 1,
+    "pair_id": "train-pair-00002",
+    "variant": 0,
+    "template": 1,
+    "facts": {
+      "person": "Citra",
+      "other": "Kiki",
+      "object": 1,
+      "other_object": 2,
+      "color": 2,
+      "other_color": 4
+    },
+    "context": "Near Kiki's cup, Citra sees a green book.",
+    "question": "What color is the book that Citra sees?",
+    "answer": "green",
+    "teacher_output_sha256": "4f5e6875c9ce08e7441b28ef64fa91f2db2c8103f2afb5d2935acf03f98f94b4"
+  },
+  {
+    "id": "teacher-train-00005",
+    "split": "train",
+    "track": "qwen-assisted-verified",
+    "language": "en",
+    "level": 1,
+    "pair_id": "train-pair-00002",
+    "variant": 1,
+    "template": 1,
+    "facts": {
+      "person": "Citra",
+      "other": "Kiki",
+      "object": 1,
+      "other_object": 2,
+      "color": 5,
+      "other_color": 4
+    },
+    "context": "Near Kiki's cup, Citra sees a white book.",
+    "question": "What color is the book that Citra sees?",
+    "answer": "white",
+    "teacher_output_sha256": "d816da3689819cae9a4f250ca78b663c0386dc5f825da83afd566e4e801ea5b5"
+  },
+  {
+    "id": "teacher-train-00008",
+    "split": "train",
+    "track": "qwen-assisted-verified",
+    "language": "en",
+    "level": 2,
+    "pair_id": "train-pair-00004",
+    "variant": 0,
+    "template": 1,
+    "facts": {
+      "person": "Gita",
+      "other": "Bima",
+      "object": 3,
+      "other_object": 4,
+      "color": 2,
+      "other_color": 4
+    },
+    "context": "Near Bima's box, Gita sees a green hat.",
+    "question": "What color is the hat that Gita sees?",
+    "answer": "green",
+    "teacher_output_sha256": "a9ce2a166f1630806905d82071af969f2d0fd14ca31a6f83727e808424fbaba5"
+  },
+  {
+    "id": "teacher-train-00009",
+    "split": "train",
+    "track": "qwen-assisted-verified",
+    "language": "en",
+    "level": 2,
+    "pair_id": "train-pair-00004",
+    "variant": 1,
+    "template": 1,
+    "facts": {
+      "person": "Gita",
+      "other": "Bima",
+      "object": 3,
+      "other_object": 4,
+      "color": 5,
+      "other_color": 4
+    },
+    "context": "Near Bima's box, Gita sees a white hat.",
+    "question": "What color is the hat that Gita sees?",
+    "answer": "white",
+    "teacher_output_sha256": "eb56a82dc1ef86d7a327057ad76934af50b83423b387c46b0bacb9571ad27ada"
+  }
+]

@@ -1,0 +1,43 @@
+{
+  "state": "REJECTED",
+  "history": [
+    {
+      "state": "PREPARING_DATA",
+      "at": "2026-10-15T02:48:45.036812+00:00"
+    },
+    {
+      "state": "DIAGNOSING",
+      "at": "2026-10-15T02:48:45.540600+00:00"
+    },
+    {
+      "state": "TEACHER_DATA",
+      "at": "2026-10-15T02:49:44.688867+00:00"
+    },
+    {
+      "state": "SMOKE_AND_BUDGET",
+      "at": "2026-10-15T02:50:05.152688+00:00"
+    },
+    {
+      "state": "TRAINING",
+      "at": "2026-10-15T02:50:12.357395+00:00"
+    },
+    {
+      "state": "EVALUATING_VALIDATION",
+      "at": "2026-10-15T02:53:29.725639+00:00"
+    },
+    {
+      "state": "REGRESSION_TESTS",
+      "at": "2026-10-15T02:54:49.486407+00:00"
+    },
+    {
+      "state": "REGISTRY",
+      "at": "2026-10-15T02:55:17.248857+00:00"
+    },
+    {
+      "state": "REJECTED",
+      "at": "2026-10-15T02:55:20.021120+00:00"
+    }
+  ],
+  "config_sha256": "fcf6b936b2bed381913dd535982c11a9c9426b8c3a1f92304fc24f9fb24fc1a5",
+  "gate_sha256": "b682687892e790efd0e0fc66056b278051fbadc0c3b610d19311f628217f47a0"
+}

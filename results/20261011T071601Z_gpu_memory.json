@@ -1,0 +1,102 @@
+{
+  "process_id": 484,
+  "windows_gpu_dedicated_peak_sample_bytes": 168181760,
+  "limitation": "WDDM process counters are sampled and may miss brief peaks; dedicated usage on an iGPU is still system RAM. This is separate from timing tests.",
+  "sample_count": 18,
+  "timestamp_utc": "2026-10-11T07:16:27.7368864Z",
+  "windows_gpu_shared_peak_sample_bytes": 1725571072,
+  "request_count": 2,
+  "samples": [
+    {
+      "shared_bytes": 1725571072,
+      "local_time": "2026-10-11T14:16:06.8789399+07:00",
+      "dedicated_bytes": 168181760
+    },
+    {
+      "shared_bytes": 1725571072,
+      "local_time": "2026-10-11T14:16:08.1174527+07:00",
+      "dedicated_bytes": 168181760
+    },
+    {
+      "shared_bytes": 1725571072,
+      "local_time": "2026-10-11T14:16:09.3266376+07:00",
+      "dedicated_bytes": 168181760
+    },
+    {
+      "shared_bytes": 1725571072,
+      "local_time": "2026-10-11T14:16:10.5373242+07:00",
+      "dedicated_bytes": 168181760
+    },
+    {
+      "shared_bytes": 1725571072,
+      "local_time": "2026-10-11T14:16:11.7613886+07:00",
+      "dedicated_bytes": 168181760
+    },
+    {
+      "shared_bytes": 1725571072,
+      "local_time": "2026-10-11T14:16:12.9720287+07:00",
+      "dedicated_bytes": 168181760
+    },
+    {
+      "shared_bytes": 1725571072,
+      "local_time": "2026-10-11T14:16:14.1831545+07:00",
+      "dedicated_bytes": 168181760
+    },
+    {
+      "shared_bytes": 1725571072,
+      "local_time": "2026-10-11T14:16:15.3930797+07:00",
+      "dedicated_bytes": 168181760
+    },
+    {
+      "shared_bytes": 1725571072,
+      "local_time": "2026-10-11T14:16:16.6023901+07:00",
+      "dedicated_bytes": 168181760
+    },
+    {
+      "shared_bytes": 1725571072,
+      "local_time": "2026-10-11T14:16:17.8134458+07:00",
+      "dedicated_bytes": 168181760
+    },
+    {
+      "shared_bytes": 1725571072,
+      "local_time": "2026-10-11T14:16:19.0244342+07:00",
+      "dedicated_bytes": 168181760
+    },
+    {
+      "shared_bytes": 1725571072,
+      "local_time": "2026-10-11T14:16:20.2343940+07:00",
+      "dedicated_bytes": 168181760
+    },
+    {
+      "shared_bytes": 1725571072,
+      "local_time": "2026-10-11T14:16:21.4442768+07:00",
+      "dedicated_bytes": 168181760
+    },
+    {
+      "shared_bytes": 1725571072,
+      "local_time": "2026-10-11T14:16:22.6667319+07:00",
+      "dedicated_bytes": 168181760
+    },
+    {
+      "shared_bytes": 1725571072,
+      "local_time": "2026-10-11T14:16:23.8758437+07:00",
+      "dedicated_bytes": 168181760
+    },
+    {
+      "shared_bytes": 1725571072,
+      "local_time": "2026-10-11T14:16:25.0861318+07:00",
+      "dedicated_bytes": 168181760
+    },
+    {
+      "shared_bytes": 1725571072,
+      "local_time": "2026-10-11T14:16:26.2976271+07:00",
+      "dedicated_bytes": 168181760
+    },
+    {
+      "shared_bytes": 1725571072,
+      "local_time": "2026-10-11T14:16:27.5072516+07:00",
+      "dedicated_bytes": 168181760
+    }
+  ],
+  "model_path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-10-11\\project-build-my-own-ultra-efficient\\work\\models\\Qwen3.5-2B-Q4_K_M.gguf"
+}

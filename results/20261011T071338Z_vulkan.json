@@ -1,0 +1,171 @@
+{
+  "timestamp_utc": "2026-10-11T07:14:27.810156+00:00",
+  "backend_requested": "vulkan",
+  "gpu_layers_requested": 99,
+  "model_path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-10-11\\project-build-my-own-ultra-efficient\\work\\models\\Qwen3.5-2B-Q4_K_M.gguf",
+  "model_sha256": "aaf42c8b7c3cab2bf3d69c355048d4a0ee9973d48f16c731c0520ee914699223",
+  "model_file_bytes": 1280835840,
+  "model_parameter_count": 1881825088,
+  "llama_cpp_build": 11540,
+  "llama_cpp_commit": "1e6f04a75",
+  "config": {
+    "model": "../../work/models/Qwen3.5-2B-Q4_K_M.gguf",
+    "model_source": "https://huggingface.co/unsloth/Qwen3.5-2B-GGUF/blob/main/Qwen3.5-2B-Q4_K_M.gguf",
+    "base_model_source": "https://huggingface.co/Qwen/Qwen3.5-2B",
+    "threads": 8,
+    "prompt_tokens": 512,
+    "generated_tokens": 128,
+    "repetitions": 3,
+    "flash_attention": "off",
+    "prompt_suffix": "",
+    "chat_template_kwargs": {
+      "enable_thinking": false
+    },
+    "backends": {
+      "cpu": 0,
+      "vulkan": 99
+    }
+  },
+  "tests": {
+    "prompt": {
+      "tokens_per_second_mean": 556.095251,
+      "tokens_per_second_stddev": 23.789895,
+      "samples_tokens_per_second": [
+        546.023,
+        538.998,
+        583.264
+      ]
+    },
+    "generation": {
+      "tokens_per_second_mean": 24.509699,
+      "tokens_per_second_stddev": 0.177377,
+      "samples_tokens_per_second": [
+        24.6672,
+        24.3176,
+        24.5443
+      ]
+    }
+  },
+  "process_peak_working_set_bytes": 2334863360,
+  "process_wall_seconds": 22.480206099999123,
+  "gpu_shared_memory_peak_bytes": null,
+  "ttft_seconds": null,
+  "model_load_seconds": null,
+  "power_watts": null,
+  "limitations": [
+    "Peak working set is process memory, not total system RAM; mmap pages can be shared.",
+    "llama-bench measures isolated prompt and decode throughput, not TTFT or model load time.",
+    "GPU shared memory and power require separate measurement tools."
+  ],
+  "raw": [
+    {
+      "build_commit": "1e6f04a75",
+      "build_number": 11540,
+      "cpu_info": "AMD Ryzen 7 6800H with Radeon Graphics         ",
+      "gpu_info": "AMD Radeon(TM) Graphics",
+      "backends": "Vulkan",
+      "model_filename": "C:\\Users\\Administrator\\Documents\\Codex\\2026-10-11\\project-build-my-own-ultra-efficient\\work\\models\\Qwen3.5-2B-Q4_K_M.gguf",
+      "model_type": "qwen35 2B Q4_K - Medium",
+      "model_size": 1269873920,
+      "model_n_params": 1881825088,
+      "n_batch": 2048,
+      "n_ubatch": 512,
+      "n_threads": 8,
+      "cpu_mask": "0x0",
+      "cpu_strict": false,
+      "poll": 50,
+      "type_k": "f16",
+      "type_v": "f16",
+      "n_gpu_layers": 99,
+      "n_cpu_moe": 0,
+      "split_mode": "layer",
+      "main_gpu": 0,
+      "no_kv_offload": false,
+      "flash_attn": 0,
+      "devices": "auto",
+      "tensor_split": "0.00",
+      "tensor_buft_overrides": "none",
+      "load_mode": "auto",
+      "lazy_mode": "auto",
+      "embeddings": false,
+      "no_op_offload": 0,
+      "no_host": false,
+      "repack": true,
+      "fit_target": 0,
+      "fit_min_ctx": 0,
+      "n_prompt": 512,
+      "n_gen": 0,
+      "n_depth": 0,
+      "test_time": "2026-10-11T07:14:07Z",
+      "avg_ns": 921805866,
+      "stddev_ns": 38581577,
+      "avg_ts": 556.095251,
+      "stddev_ts": 23.789895,
+      "samples_ns": [
+        937689400,
+        949910200,
+        877818000
+      ],
+      "samples_ts": [
+        546.023,
+        538.998,
+        583.264
+      ]
+    },
+    {
+      "build_commit": "1e6f04a75",
+      "build_number": 11540,
+      "cpu_info": "AMD Ryzen 7 6800H with Radeon Graphics         ",
+      "gpu_info": "AMD Radeon(TM) Graphics",
+      "backends": "Vulkan",
+      "model_filename": "C:\\Users\\Administrator\\Documents\\Codex\\2026-10-11\\project-build-my-own-ultra-efficient\\work\\models\\Qwen3.5-2B-Q4_K_M.gguf",
+      "model_type": "qwen35 2B Q4_K - Medium",
+      "model_size": 1269873920,
+      "model_n_params": 1881825088,
+      "n_batch": 2048,
+      "n_ubatch": 512,
+      "n_threads": 8,
+      "cpu_mask": "0x0",
+      "cpu_strict": false,
+      "poll": 50,
+      "type_k": "f16",
+      "type_v": "f16",
+      "n_gpu_layers": 99,
+      "n_cpu_moe": 0,
+      "split_mode": "layer",
+      "main_gpu": 0,
+      "no_kv_offload": false,
+      "flash_attn": 0,
+      "devices": "auto",
+      "tensor_split": "0.00",
+      "tensor_buft_overrides": "none",
+      "load_mode": "auto",
+      "lazy_mode": "auto",
+      "embeddings": false,
+      "no_op_offload": 0,
+      "no_host": false,
+      "repack": true,
+      "fit_target": 0,
+      "fit_min_ctx": 0,
+      "n_prompt": 0,
+      "n_gen": 128,
+      "n_depth": 0,
+      "test_time": "2026-10-11T07:14:11Z",
+      "avg_ns": 5222605100,
+      "stddev_ns": 37873941,
+      "avg_ts": 24.509699,
+      "stddev_ts": 0.177377,
+      "samples_ns": [
+        5189073000,
+        5263684400,
+        5215057900
+      ],
+      "samples_ts": [
+        24.6672,
+        24.3176,
+        24.5443
+      ]
+    }
+  ],
+  "stderr": "load_backend: loaded RPC backend from C:\\Users\\Administrator\\AppData\\Local\\Microsoft\\WinGet\\Packages\\ggml.llamacpp_Microsoft.Winget.Source_8wekyb3d8bbwe\\ggml-rpc.dll\nggml_vulkan: Found 1 Vulkan devices:\nggml_vulkan: 0 = AMD Radeon(TM) Graphics (AMD proprietary driver) | uma: 1 | fp16: 1 | bf16: 0 | fp4: 0 | warp size: 32 | shared memory: 32768 | int dot: 1 | matrix cores: none\nload_backend: loaded Vulkan backend from C:\\Users\\Administrator\\AppData\\Local\\Microsoft\\WinGet\\Packages\\ggml.llamacpp_Microsoft.Winget.Source_8wekyb3d8bbwe\\ggml-vulkan.dll\nload_backend: loaded CPU backend from C:\\Users\\Administrator\\AppData\\Local\\Microsoft\\WinGet\\Packages\\ggml.llamacpp_Microsoft.Winget.Source_8wekyb3d8bbwe\\ggml-cpu-haswell.dll\n"
+}

@@ -1,0 +1,121 @@
+{
+  "manifest_sha256": "c2397f659aba06ad7e57babcdfca2113ec842972e7c4be823afd2aba3320c7ee",
+  "train_split_sha256": "5ff749ef268daf36a321e84af3b38b0f842f137a9fded5672b789568616e2a34",
+  "tokenizer_sha256": "5d6caa41314ca174a4aef07000078b94973572c198dde1177d6fdcedc105b8d7",
+  "tokenizer_count_note": "Document encodings omit packed end-of-document separators; compare packed totals separately.",
+  "genre_language_counts": {
+    "empty_parentheses": 133,
+    "en:encyclopedia:characters": 3529962,
+    "en:encyclopedia:documents": 3253,
+    "en:encyclopedia:tokens": 969262,
+    "en:narrative:characters": 149784,
+    "en:narrative:documents": 37,
+    "en:narrative:tokens": 49692,
+    "id:conversation:characters": 221313,
+    "id:conversation:documents": 98,
+    "id:conversation:tokens": 58613,
+    "id:encyclopedia:characters": 3256014,
+    "id:encyclopedia:documents": 2835,
+    "id:encyclopedia:tokens": 786697,
+    "id:everyday_statement:characters": 214210,
+    "id:everyday_statement:documents": 93,
+    "id:everyday_statement:tokens": 57952
+  },
+  "quality_flags_by_source": {
+    "miracl_2019_wikipedia:empty_parentheses": 133
+  },
+  "genre_token_proportions": {
+    "en:encyclopedia": 0.5042419790491808,
+    "id:encyclopedia": 0.4092656600506915,
+    "en:narrative": 0.025851413160643755,
+    "id:conversation": 0.030492410842485964,
+    "id:everyday_statement": 0.03014853689699805
+  },
+  "train_only_samples": {
+    "en:encyclopedia": [
+      {
+        "document_id": "wiki:en:39",
+        "url": "https://en.wikipedia.org/wiki/Albedo",
+        "preview": "Albedo () (, meaning 'whiteness') is the measure of the diffuse reflection of solar radiation out of the total solar radiation received by an astronomical body (e.g. a planet like Earth). It is dimensionless and measured on a scale from 0 ("
+      },
+      {
+        "document_id": "wiki:en:290",
+        "url": "https://en.wikipedia.org/wiki/A",
+        "preview": "A (named , plural \"As\", \"A's\", \"a\"s, \"a's\" or \"aes\") is the first letter and the first vowel of the modern English alphabet and the ISO basic Latin alphabet. It is similar to the Ancient Greek letter alpha, from which it derives. The upperc"
+      },
+      {
+        "document_id": "wiki:en:303",
+        "url": "https://en.wikipedia.org/wiki/Alabama",
+        "preview": "Alabama is a state in the southeastern region of the United States. It is bordered by Tennessee to the north, Georgia to the east, Florida and the Gulf of Mexico to the south, and Mississippi to the west. Alabama is the 30th largest by area"
+      }
+    ],
+    "id:encyclopedia": [
+      {
+        "document_id": "wiki:id:1",
+        "url": "https://id.wikipedia.org/wiki/Asam_deoksiribonukleat",
+        "preview": "Asam deoksiribonukleat, lebih dikenal dengan singkatan DNA (bahasa Inggris: \"deoxyribonucleic acid\"), adalah sejenis biomolekul yang menyimpan dan menyandi instruksi-instruksi genetika setiap organisme dan banyak jenis virus. Instruksi-inst"
+      },
+      {
+        "document_id": "wiki:id:4",
+        "url": "https://id.wikipedia.org/wiki/Azhar_Mansor",
+        "preview": "Datuk Azhar Mansor adalah orang Malaysia pertama yang berhasil mengelilingi dunia dengan berlayar. Mulanya ia merencanakan untuk melakukan pelayaran tersebut dalam waktu kurang dari 100 hari, tetapi ia menghadapi masalah dengan tiang layar "
+      },
+      {
+        "document_id": "wiki:id:5",
+        "url": "https://id.wikipedia.org/wiki/Arkeologi",
+        "preview": "Arkeologi atau ilmu kepurbakalaan berasal dari bahasa Indonesia , \"archaeo\" yang berarti \"kuno\" dan \"logos\", \"ilmu\". Nama alternatif arkeologi adalah ilmu sejarah kebudayaan material. Arkeologi adalah ilmu yang mempelajari kebudayaan (manus"
+      }
+    ],
+    "en:narrative": [
+      {
+        "document_id": "gutenberg:11:1",
+        "url": "https://www.gutenberg.org/ebooks/11",
+        "preview": "[Illustration]\n\nAlice’s Adventures in Wonderland\n\nby Lewis Carroll\n\nTHE MILLENNIUM FULCRUM EDITION 3.0\n\nContents\n\n CHAPTER I. Down the Rabbit-Hole\n CHAPTER II. The Pool of Tears\n CHAPTER III. A Caucus-Race and a Long Tale\n CHAPTER IV. The R"
+      },
+      {
+        "document_id": "gutenberg:11:2",
+        "url": "https://www.gutenberg.org/ebooks/11",
+        "preview": "Down, down, down. There was nothing else to do, so Alice soon began\ntalking again. “Dinah’ll miss me very much to-night, I should think!”\n(Dinah was the cat.) “I hope they’ll remember her saucer of milk at\ntea-time. Dinah my dear! I wish yo"
+      },
+      {
+        "document_id": "gutenberg:11:3",
+        "url": "https://www.gutenberg.org/ebooks/11",
+        "preview": "However, this bottle was _not_ marked “poison,” so Alice ventured to\ntaste it, and finding it very nice, (it had, in fact, a sort of mixed\nflavour of cherry-tart, custard, pine-apple, roast turkey, toffee, and\nhot buttered toast,) she very "
+      }
+    ],
+    "id:conversation": [
+      {
+        "document_id": "tatoeba:ind:Bilmanda:conversation:0001",
+        "url": "https://tatoeba.org/en/user/profile/Bilmanda",
+        "preview": "Bagaimana kabar Anda?\nAku mau mati bersama Getter Jaani.\nSaya percaya pada Kylie Minogue sejak 12 Juni 1998.\nSaya bukan dokter.\nRencananya kita akan pergi ke Estonia bulan depan.\nSaya punya rumah.\nApakah Anda kenal dengan orang yang berdiri"
+      },
+      {
+        "document_id": "tatoeba:ind:Bilmanda:conversation:0002",
+        "url": "https://tatoeba.org/en/user/profile/Bilmanda",
+        "preview": "Para penumpang berteriak-teriak di dalam kapal yang terbakar itu, namun tidak ada jalan bagi kami untuk dapat menyelamatkan mereka.\nKamu paham kan kenapa kamu sedang dihukum?\nKamu berbeda dengan Tom.\nKetika aku kecil, ayahku adalah seorang "
+      },
+      {
+        "document_id": "tatoeba:ind:Bilmanda:conversation:0003",
+        "url": "https://tatoeba.org/en/user/profile/Bilmanda",
+        "preview": "Pisaunya terlalu tumpul sampai tidak bisa digunakan untuk memotong daging, akhirnya aku menggunakan pisau saku milikku.\nTolong kecilkan volume suaranya.\nSaya ingin mendengar nasihat Anda.\nSaya sedikitpun tidak punya uang.\nKamu tidak bisa me"
+      }
+    ],
+    "id:everyday_statement": [
+      {
+        "document_id": "tatoeba:ind:Bilmanda:everyday_statement:0001",
+        "url": "https://tatoeba.org/en/user/profile/Bilmanda",
+        "preview": "Tidak.\nIni alamat e-mail saya.\nSebelah matanya buta.\nBundarkan tepinya sedikit.\nTetangga sebelah melihat ke luar jendela saat Tom berteriak.\nNaoko tinggal di rumah putih.\nPelajaran akan dimulai.\nRambut Tom sudah memutih.\nMerauke adalah kota"
+      },
+      {
+        "document_id": "tatoeba:ind:Bilmanda:everyday_statement:0002",
+        "url": "https://tatoeba.org/en/user/profile/Bilmanda",
+        "preview": "Tufts adalah universitas paling berbahaya di dunia.\nMereka mengajukan kasus itu ke pengadilan.\nDia tidak lain dan tidak bukan adalah seorang pembohong.\nTom dan Mary telah menikah selama kurang lebih 3 tahun.\nMereka pulang lebih awal.\nMereka"
+      },
+      {
+        "document_id": "tatoeba:ind:Bilmanda:everyday_statement:0003",
+        "url": "https://tatoeba.org/en/user/profile/Bilmanda",
+        "preview": "Anak-anak berlari ke sana kemari di taman.\nSeekor anjing mengikutiku sampai ke sekolah.\nTim itu memiliki kesempatan yang kecil untuk menang.\nJangan katakan kalau kau berhenti.\nTom memutuskan untuk tidak menginap sampai hari Senin.\nDia membe"
+      }
+    ]
+  }
+}

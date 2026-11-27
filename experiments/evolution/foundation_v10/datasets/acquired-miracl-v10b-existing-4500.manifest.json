@@ -1,0 +1,21 @@
+{
+  "output": "acquired-miracl-v10b-existing-4500.jsonl",
+  "sha256": "8dd74e4594703b324fa73ddbd3506a8cefacfa5467671eed7027b1f9c18a4cfd",
+  "response_bytes": 3030073,
+  "sources": [
+    {
+      "path": "experiments\\evolution\\foundation_v10\\datasets\\acquired-miracl-v10b-batch-50k\\combined.jsonl",
+      "sha256": "a12e15b35a0db2849fa2c18445b47ee0e16525ce95ea7408da7d5389425ae799",
+      "start_offset": 50000,
+      "end_offset": 51000,
+      "response_bytes": 1282536
+    },
+    {
+      "path": "experiments\\evolution\\foundation_v10\\datasets\\acquired-miracl-v10b-batch-51k\\combined.jsonl",
+      "sha256": "ea0fe2efeca4b110fb3206520a34946744a9a89fcd871e737475e86f4b0fcab3",
+      "start_offset": 51000,
+      "end_offset": 52500,
+      "response_bytes": 1747537
+    }
+  ]
+}

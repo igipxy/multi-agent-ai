@@ -1,0 +1,23 @@
+{
+  "validation_selection": "5m",
+  "new_model_recommended": false,
+  "candidates": {
+    "20m": {
+      "both_language_loss_better": false,
+      "question_pairs_better": false,
+      "training_time_ratio": 2.5038855508806726,
+      "inference_time_ratio": 2.7760499655988404,
+      "practically_eligible": false
+    },
+    "50m": {
+      "both_language_loss_better": false,
+      "question_pairs_better": false,
+      "training_time_ratio": 5.337956351333789,
+      "inference_time_ratio": 6.156172499449742,
+      "practically_eligible": false
+    }
+  },
+  "finalized_before_test": true,
+  "context_confirmation_opened": false,
+  "desktop_deployment": false
+}

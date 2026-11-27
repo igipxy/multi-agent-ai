@@ -1,0 +1,12 @@
+{
+  "checkpoint_sha256": {
+    "5m": "ab44c213e522c7d7da0d23cb153fd71a6ec218642fd0ee3657d082f11af256cc",
+    "20m": "814c4a0cd6d2351523d9957814a08384fe82638bce76288a117dede3d6dd1e0d",
+    "50m": "f1c9e6fa4ea02ab679d2ac5f4e18ed8689d6f83a3a763b8226b139af5dd5ec27"
+  },
+  "frozen_data_verified": true,
+  "balanced_schedule_verified": true,
+  "context_confirmation_sealed": true,
+  "resumed_5m_weights_identical": true,
+  "resumed_5m_scheduler_identical": true
+}

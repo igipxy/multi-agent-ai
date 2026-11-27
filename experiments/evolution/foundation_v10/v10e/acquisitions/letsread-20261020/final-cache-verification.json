@@ -1,0 +1,89 @@
+{
+  "review_sha256": "0693aaab67af69f4111e430f7fe5a3b3f9fc5d30d9554c951f62bcd00a9ce9f7",
+  "catalog_sha256": {
+    "catalog-100.json": "aadb45ba66cf252712448cd6b6e87f9e9321ccb82496849579929c4a223084dd",
+    "catalog-201.json": "537b23d530e7abc935ae5ca4e4c371a2144b003cb7ff29c7cf2e8d72c23bee02"
+  },
+  "books": [
+    {
+      "family_id": "21eca8cf-7f35-4a0c-9552-b5b1b8178ef6",
+      "status": "verified_existing",
+      "sha256": "86e60a89d88bb513134fe3ee48b70a17351edcaa84e5e16b13fc0897d6909c62",
+      "bytes": 23332
+    },
+    {
+      "family_id": "29b227e2-4b81-4f78-941f-e1bb216a6a40",
+      "status": "verified_existing",
+      "sha256": "c93aca0633d843c7063f794ea279a82791ac38d14d9c71b21b5892e144864144",
+      "bytes": 32118
+    },
+    {
+      "family_id": "2dae7d26-9113-4a7d-a9e2-7101755eec57",
+      "status": "verified_existing",
+      "sha256": "175eeb51840a8471f5836882ea4ae0b5f0b6bfb99c51c9330eaf3db410895397",
+      "bytes": 26318
+    },
+    {
+      "family_id": "313fe881-9102-462c-a93a-62006ac5ecb7",
+      "status": "verified_existing",
+      "sha256": "a1782ea37c00d6bbe96d6f8487922d79104ffa59a3f11642987531e7754c035f",
+      "bytes": 28507
+    },
+    {
+      "family_id": "40797f85-7ac1-4bc1-a9d3-281e56564459",
+      "status": "verified_existing",
+      "sha256": "f46447bf331c303a62b96e083ce9a2f5ec81f942c56a0e4c23814ffd8ec37844",
+      "bytes": 24207
+    },
+    {
+      "family_id": "75c3c3f0-c5b8-4c03-8afb-ff9bfb38bedb",
+      "status": "verified_existing",
+      "sha256": "3ca3749318d5f6c9545079fff0dd7b61eba16721380008c550e36ae54a6a6af5",
+      "bytes": 32280
+    },
+    {
+      "family_id": "8652488e-c9b3-4df1-95d9-0c45058324de",
+      "status": "verified_existing",
+      "sha256": "7f8b04e67f0d174f5850942da473158e78b1f449b9fb22798856df703d641864",
+      "bytes": 39772
+    },
+    {
+      "family_id": "a1d75991-6150-4c35-91cd-ebc316bb843d",
+      "status": "verified_existing",
+      "sha256": "c8ac56e654a137525d22abaebe22bdcd0209a6f5b9b44f5ec60c90532c69a8d1",
+      "bytes": 26534
+    },
+    {
+      "family_id": "bc3634c4-cea0-4378-9a09-f1ddd39338e0",
+      "status": "verified_existing",
+      "sha256": "e5cb787271094d9fb8310b8abb27fca44175fe6954a6c4ddd0375d7938f9a21a",
+      "bytes": 27776
+    },
+    {
+      "family_id": "d88cf65e-287b-4ade-a730-890f1bae2a69",
+      "status": "verified_existing",
+      "sha256": "da270c305bb200755f4c0e7c5c99e7934054c5e0e4f7dafde3e5fffd529cef70",
+      "bytes": 28222
+    },
+    {
+      "family_id": "f2917dc3-8b5f-4c15-b9e6-5d8b4549aafa",
+      "status": "verified_existing",
+      "sha256": "577017c5753557d2bd2d46a08a5c602d3967cd32ab749b631d61e5bfbc70f682",
+      "bytes": 29943
+    },
+    {
+      "family_id": "f5045539-3782-4189-94ca-e6d37dcc9e27",
+      "status": "verified_existing",
+      "sha256": "0a9ba7cf5d91730f7829604ef4d79113d5c2343064ea173cdc6b7225e4eaf48b",
+      "bytes": 25368
+    }
+  ],
+  "budget": {
+    "bytes": 3557131,
+    "max_bytes": 5000000,
+    "max_requests": 40,
+    "note": "Conservative 7-request and 500 KB debit for pre-journal public API inspection and browser research; exact browser transfer was not recorded. No model training.",
+    "requests": 23
+  },
+  "rights_review_and_corpus_admission": "separate offline steps"
+}

@@ -1,0 +1,20 @@
+name: TinyLM-v0.3-control
+model:
+  vocab_size: 8192
+  n_layers: 2
+  d_model: 128
+  n_heads: 4
+  d_ff: 512
+  context_length: 256
+training:
+  seed: 2026
+  threads: 8
+  batch_size: 2
+  gradient_accumulation: 4
+  max_steps: 403
+  learning_rate: 0.0005
+  min_lr_ratio: 0.1
+  warmup_steps: 20
+  grad_clip: 1.0
+  eval_interval: 50
+  save_interval: 100

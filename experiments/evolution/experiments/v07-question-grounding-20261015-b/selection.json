@@ -1,0 +1,96 @@
+{
+  "selected": null,
+  "judgments": {
+    "a": {
+      "eligible": false,
+      "first_failure": "english_retention",
+      "failures": [
+        "english_retention",
+        "indonesian_retention",
+        "question_pairs",
+        "question_pair_lower_bound",
+        "strong_distractors",
+        "answerable"
+      ],
+      "checks": {
+        "english_retention": false,
+        "indonesian_retention": false,
+        "complete_training": true,
+        "memory": true,
+        "integrity": true,
+        "regressions": true,
+        "question_pairs": false,
+        "question_pair_lower_bound": false,
+        "strong_distractors": false,
+        "answerable": false,
+        "above_first_attribute": true,
+        "above_last_attribute": true,
+        "not_unknown_prior": true
+      },
+      "prose_loss_increase": {
+        "en": 2.5008960962295532,
+        "id": 1.9502216577529907
+      }
+    },
+    "b": {
+      "eligible": false,
+      "first_failure": "question_pairs",
+      "failures": [
+        "question_pairs",
+        "question_pair_lower_bound",
+        "strong_distractors",
+        "answerable"
+      ],
+      "checks": {
+        "english_retention": true,
+        "indonesian_retention": true,
+        "complete_training": true,
+        "memory": true,
+        "integrity": true,
+        "regressions": true,
+        "question_pairs": false,
+        "question_pair_lower_bound": false,
+        "strong_distractors": false,
+        "answerable": false,
+        "above_first_attribute": true,
+        "above_last_attribute": true,
+        "not_unknown_prior": true
+      },
+      "prose_loss_increase": {
+        "en": 0.17515158653259277,
+        "id": 0.2291020154953003
+      }
+    },
+    "c": {
+      "eligible": false,
+      "first_failure": "question_pairs",
+      "failures": [
+        "question_pairs",
+        "question_pair_lower_bound",
+        "strong_distractors",
+        "answerable"
+      ],
+      "checks": {
+        "english_retention": true,
+        "indonesian_retention": true,
+        "complete_training": true,
+        "memory": true,
+        "integrity": true,
+        "regressions": true,
+        "question_pairs": false,
+        "question_pair_lower_bound": false,
+        "strong_distractors": false,
+        "answerable": false,
+        "above_first_attribute": true,
+        "above_last_attribute": true,
+        "not_unknown_prior": true
+      },
+      "prose_loss_increase": {
+        "en": 0.22522234916687012,
+        "id": 0.27313292026519775
+      }
+    }
+  },
+  "confirmation_opened": false,
+  "rule": "retention and integrity first; then question pairs, distractors, inference"
+}

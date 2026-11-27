@@ -1,0 +1,123 @@
+{
+  "checkpoint": "C:\\Users\\Administrator\\Documents\\Codex\\2026-10-11\\project-build-my-own-ultra-efficient\\outputs\\ultra-efficient-llm-lab\\experiments\\tinylm\\results\\runs\\v02-dialogue-dedup-pilot-20261012\\step_000300.pt",
+  "manifest": "C:\\Users\\Administrator\\Documents\\Codex\\2026-10-11\\project-build-my-own-ultra-efficient\\outputs\\ultra-efficient-llm-lab\\experiments\\tinylm\\data\\processed\\v02-books-20261012\\manifest.json",
+  "parameter_count": 937472,
+  "checkpoint_bytes": 11298691,
+  "model_loading_seconds": 0.039565699999911885,
+  "peak_process_ram_bytes": 277565440,
+  "losses": {
+    "train": {
+      "cross_entropy": 5.938803424105119,
+      "perplexity": 379.48058044563044,
+      "evaluated_tokens": 107008,
+      "full_split": true
+    },
+    "validation": {
+      "cross_entropy": 6.433358151861962,
+      "perplexity": 622.260087136483,
+      "evaluated_tokens": 84224,
+      "full_split": true
+    },
+    "test": {
+      "cross_entropy": 6.491601347923279,
+      "perplexity": 659.578733016931,
+      "evaluated_tokens": 2048,
+      "full_split": true
+    }
+  },
+  "samples": [
+    {
+      "prompt": "Once upon a time",
+      "prompt_tokens": 4,
+      "generated_ids": [
+        224,
+        17,
+        0
+      ],
+      "generated_text": " .<|endofdoc|>",
+      "generated_tokens": 3,
+      "seconds": 0.003975499999796739,
+      "tokens_per_second": 754.6220601568068,
+      "greedy": true,
+      "temperature": 1.0,
+      "top_k": 40,
+      "seed": 2026
+    },
+    {
+      "prompt": "The little boy found",
+      "prompt_tokens": 4,
+      "generated_ids": [
+        266,
+        224,
+        17,
+        0
+      ],
+      "generated_text": " the .<|endofdoc|>",
+      "generated_tokens": 4,
+      "seconds": 0.0039235999993252335,
+      "tokens_per_second": 1019.4719137241068,
+      "greedy": true,
+      "temperature": 1.0,
+      "top_k": 40,
+      "seed": 2026
+    },
+    {
+      "prompt": "One morning in the forest",
+      "prompt_tokens": 7,
+      "generated_ids": [
+        75,
+        224,
+        17,
+        0
+      ],
+      "generated_text": "h .<|endofdoc|>",
+      "generated_tokens": 4,
+      "seconds": 0.0047844000000623055,
+      "tokens_per_second": 836.0504974391584,
+      "greedy": true,
+      "temperature": 1.0,
+      "top_k": 40,
+      "seed": 2026
+    },
+    {
+      "prompt": "Pada suatu hari",
+      "prompt_tokens": 8,
+      "generated_ids": [
+        75,
+        224,
+        17,
+        0
+      ],
+      "generated_text": "h .<|endofdoc|>",
+      "generated_tokens": 4,
+      "seconds": 0.004435899999407411,
+      "tokens_per_second": 901.7335829334199,
+      "greedy": true,
+      "temperature": 1.0,
+      "top_k": 40,
+      "seed": 2026
+    },
+    {
+      "prompt": "Seekor kucing sedang",
+      "prompt_tokens": 9,
+      "generated_ids": [
+        224,
+        17,
+        0
+      ],
+      "generated_text": " .<|endofdoc|>",
+      "generated_tokens": 3,
+      "seconds": 0.002939400000286696,
+      "tokens_per_second": 1020.6164522376653,
+      "greedy": true,
+      "temperature": 1.0,
+      "top_k": 40,
+      "seed": 2026
+    }
+  ],
+  "limitations": [
+    "Qualitative text is saved exactly; early output may be nonsensical.",
+    "English-only real-text training cannot establish Indonesian ability.",
+    "Synthetic debug loss is not real-world language quality."
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "dataset_id": "evolution-v05-cycle-20261013-a",
+  "created_utc": "2026-10-13T01:37:37.549576+00:00",
+  "rule_manifest_sha256": "38277bc08564a055fc4a3936545f716f1cfe371bd92886303b950ea9f598bc4a",
+  "rule_generator": "evolution-rules-v1",
+  "train_seed": 505,
+  "evaluation_seed": 1505,
+  "tracks": {
+    "deterministic_train": 600,
+    "qwen_assisted_verified_train": 3,
+    "human_foundation_training_windows": "see training log"
+  },
+  "teacher_requests": 4,
+  "accepted": 3,
+  "rejected": 1,
+  "rejection_reasons": {
+    "unverified_paraphrase_quarantine": 1
+  },
+  "teacher_models": [
+    "aaf42c8b7c3cab2bf3d69c355048d4a0ee9973d48f16c731c0520ee914699223"
+  ],
+  "teacher_prompt_versions": [
+    "constrained-paraphrase-v1"
+  ],
+  "validation": "reviewed grammar plus independent structured-fact rules",
+  "license": {
+    "teacher": "Qwen3.5-2B / Unsloth GGUF Apache-2.0; retain notices on redistribution",
+    "rule_text": "project-authored",
+    "foundation_prose": "2019 Wikipedia via MIRACL; attribution/share-alike applies"
+  },
+  "splits": {
+    "train": {
+      "file": "train.jsonl",
+      "sha256": "3f16356376396ec54cba5b0a55857f58898598e85b90df6f9006484e19148eb8",
+      "count": 600
+    },
+    "validation": {
+      "file": "validation.jsonl",
+      "sha256": "b2c66cb29f752f4a97dbcfc878849d1f486694e7565524d5973ded33be870541",
+      "count": 60
+    },
+    "test_id": {
+      "file": "test_id.jsonl",
+      "sha256": "e6faf9b17899c8d813c38d6c5fb5e9adef2e1cc61a05b1a4c868e4da2c19d221",
+      "count": 120
+    },
+    "test_combinations": {
+      "file": "test_combinations.jsonl",
+      "sha256": "6d9df0db56145729c7e7de5986581d26f350be1d46e22acafa1e1d1a509cfecb",
+      "count": 120
+    },
+    "test_templates": {
+      "file": "test_templates.jsonl",
+      "sha256": "6c5e49f833a7817b1ee152510a4553dea96f36f0bcff02ff75290373c833dc38",
+      "count": 120
+    },
+    "test_names": {
+      "file": "test_names.jsonl",
+      "sha256": "3c7038462f3861e3e489ec0ae928627f39f4a108d3a816192947748756d77359",
+      "count": 120
+    }
+  }
+}

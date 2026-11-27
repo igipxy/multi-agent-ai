@@ -1,0 +1,275 @@
+{
+  "checkpoint": "results\\runs\\v04-tiny-overfit-20261012-a\\step_000150.pt",
+  "settings": {
+    "greedy": true,
+    "max_new_tokens": 12,
+    "stop_on_eod": true
+  },
+  "aggregates": {
+    "train": {
+      "n": 8,
+      "exact": 0,
+      "normalized": 8,
+      "complete": 8,
+      "empty": 0,
+      "repeated": 0,
+      "majority": 1,
+      "last_color": 1
+    },
+    "train_en": {
+      "n": 4,
+      "exact": 0,
+      "normalized": 4,
+      "complete": 4,
+      "empty": 0,
+      "repeated": 0,
+      "majority": 1,
+      "last_color": 1
+    },
+    "train_id": {
+      "n": 4,
+      "exact": 0,
+      "normalized": 4,
+      "complete": 4,
+      "empty": 0,
+      "repeated": 0,
+      "majority": 0,
+      "last_color": 0
+    },
+    "train_color": {
+      "n": 4,
+      "exact": 0,
+      "normalized": 4,
+      "complete": 4,
+      "empty": 0,
+      "repeated": 0,
+      "majority": 1,
+      "last_color": 1
+    },
+    "train_owner": {
+      "n": 2,
+      "exact": 0,
+      "normalized": 2,
+      "complete": 2,
+      "empty": 0,
+      "repeated": 0,
+      "majority": 0,
+      "last_color": 0
+    },
+    "train_missing": {
+      "n": 2,
+      "exact": 0,
+      "normalized": 2,
+      "complete": 2,
+      "empty": 0,
+      "repeated": 0,
+      "majority": 0,
+      "last_color": 0
+    }
+  },
+  "rows": [
+    {
+      "split": "train",
+      "language": "en",
+      "task": "color",
+      "context": "Gita has a white box. Bima has a blue cup.",
+      "question": "What color is the box?",
+      "expected": "white",
+      "prompt": "<|user|>Context: Gita has a white box. Bima has a blue cup.\nQuestion: What color is the box?\nAnswer:<|assistant|>",
+      "raw_output": "white<|endofdoc|>",
+      "generated_ids": [
+        3224,
+        898,
+        0
+      ],
+      "metrics": {
+        "exact": false,
+        "normalized": true,
+        "complete": true,
+        "empty": false,
+        "repeated": false
+      },
+      "majority_correct": true,
+      "last_color_correct": false,
+      "seconds": 0.04507279999961611
+    },
+    {
+      "split": "train",
+      "language": "id",
+      "task": "color",
+      "context": "Gita memiliki cangkir biru. Bima memiliki topi putih.",
+      "question": "Apa warna cangkir itu?",
+      "expected": "biru",
+      "prompt": "<|user|>Context: Gita memiliki cangkir biru. Bima memiliki topi putih.\nQuestion: Apa warna cangkir itu?\nAnswer:<|assistant|>",
+      "raw_output": "biru<|endofdoc|>",
+      "generated_ids": [
+        69,
+        327,
+        88,
+        0
+      ],
+      "metrics": {
+        "exact": false,
+        "normalized": true,
+        "complete": true,
+        "empty": false,
+        "repeated": false
+      },
+      "majority_correct": false,
+      "last_color_correct": false,
+      "seconds": 0.042189699999653385
+    },
+    {
+      "split": "train",
+      "language": "en",
+      "task": "owner",
+      "context": "The box of Dewi is green. The bag of Citra is black.",
+      "question": "Who owns the bag?",
+      "expected": "Citra",
+      "prompt": "<|user|>Context: The box of Dewi is green. The bag of Citra is black.\nQuestion: Who owns the bag?\nAnswer:<|assistant|>",
+      "raw_output": "Citra<|endofdoc|>",
+      "generated_ids": [
+        38,
+        280,
+        531,
+        0
+      ],
+      "metrics": {
+        "exact": false,
+        "normalized": true,
+        "complete": true,
+        "empty": false,
+        "repeated": false
+      },
+      "majority_correct": false,
+      "last_color_correct": false,
+      "seconds": 0.0726728000008734
+    },
+    {
+      "split": "train",
+      "language": "id",
+      "task": "owner",
+      "context": "kotak milik Fajar berwarna merah. tas milik Iwan berwarna merah.",
+      "question": "Siapa pemilik tas itu?",
+      "expected": "Iwan",
+      "prompt": "<|user|>Context: kotak milik Fajar berwarna merah. tas milik Iwan berwarna merah.\nQuestion: Siapa pemilik tas itu?\nAnswer:<|assistant|>",
+      "raw_output": "Iwan<|endofdoc|>",
+      "generated_ids": [
+        44,
+        952,
+        0
+      ],
+      "metrics": {
+        "exact": false,
+        "normalized": true,
+        "complete": true,
+        "empty": false,
+        "repeated": false
+      },
+      "majority_correct": false,
+      "last_color_correct": false,
+      "seconds": 0.043419100000392064
+    },
+    {
+      "split": "train",
+      "language": "en",
+      "task": "missing",
+      "context": "Hana has a white box. Gita has a black bag.",
+      "question": "What color is the cup?",
+      "expected": "unknown",
+      "prompt": "<|user|>Context: Hana has a white box. Gita has a black bag.\nQuestion: What color is the cup?\nAnswer:<|assistant|>",
+      "raw_output": "unknown<|endofdoc|>",
+      "generated_ids": [
+        285,
+        5209,
+        0
+      ],
+      "metrics": {
+        "exact": false,
+        "normalized": true,
+        "complete": true,
+        "empty": false,
+        "repeated": false
+      },
+      "majority_correct": false,
+      "last_color_correct": false,
+      "seconds": 0.039203800000905176
+    },
+    {
+      "split": "train",
+      "language": "id",
+      "task": "missing",
+      "context": "buku milik Lina berwarna kuning. sepatu milik Iwan berwarna biru.",
+      "question": "Apa warna tas itu?",
+      "expected": "tidak diketahui",
+      "prompt": "<|user|>Context: buku milik Lina berwarna kuning. sepatu milik Iwan berwarna biru.\nQuestion: Apa warna tas itu?\nAnswer:<|assistant|>",
+      "raw_output": "tidak diketahui<|endofdoc|>",
+      "generated_ids": [
+        6552,
+        3021,
+        0
+      ],
+      "metrics": {
+        "exact": false,
+        "normalized": true,
+        "complete": true,
+        "empty": false,
+        "repeated": false
+      },
+      "majority_correct": false,
+      "last_color_correct": false,
+      "seconds": 0.03821790000074543
+    },
+    {
+      "split": "train",
+      "language": "en",
+      "task": "color",
+      "context": "Gita has a yellow book. Eka has a blue box.",
+      "question": "What color is the box?",
+      "expected": "blue",
+      "prompt": "<|user|>Context: Gita has a yellow book. Eka has a blue box.\nQuestion: What color is the box?\nAnswer:<|assistant|>",
+      "raw_output": "blue<|endofdoc|>",
+      "generated_ids": [
+        6578,
+        823,
+        0
+      ],
+      "metrics": {
+        "exact": false,
+        "normalized": true,
+        "complete": true,
+        "empty": false,
+        "repeated": false
+      },
+      "majority_correct": false,
+      "last_color_correct": true,
+      "seconds": 0.026830900000277325
+    },
+    {
+      "split": "train",
+      "language": "id",
+      "task": "color",
+      "context": "Hana memiliki topi merah. Bima memiliki cangkir hitam.",
+      "question": "Apa warna topi itu?",
+      "expected": "merah",
+      "prompt": "<|user|>Context: Hana memiliki topi merah. Bima memiliki cangkir hitam.\nQuestion: Apa warna topi itu?\nAnswer:<|assistant|>",
+      "raw_output": "merah<|endofdoc|>",
+      "generated_ids": [
+        80,
+        808,
+        0
+      ],
+      "metrics": {
+        "exact": false,
+        "normalized": true,
+        "complete": true,
+        "empty": false,
+        "repeated": false
+      },
+      "majority_correct": false,
+      "last_color_correct": false,
+      "seconds": 0.04054859999996552
+    }
+  ],
+  "caveat": "Exact-match scoring is conservative; inspect raw outputs for ambiguous cases."
+}

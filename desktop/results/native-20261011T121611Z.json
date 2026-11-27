@@ -1,0 +1,76 @@
+{
+  "timestamp_utc": "2026-10-11T12:15:20.159919+00:00",
+  "prompt": "What is 7 plus 5? Reply with the number only.",
+  "native_gui": [
+    {
+      "repeat": 1,
+      "response": "12",
+      "ui_ttft_seconds": 0.16384040000048117,
+      "transport_ttft_seconds": 0.15860470000188798,
+      "wall_seconds": 0.3107993000012357,
+      "gui_working_set_bytes": 70778880
+    },
+    {
+      "repeat": 2,
+      "response": "12",
+      "ui_ttft_seconds": 0.16160790000139968,
+      "transport_ttft_seconds": 0.15658959999927902,
+      "wall_seconds": 0.2584074000005785,
+      "gui_working_set_bytes": 71077888
+    },
+    {
+      "repeat": 3,
+      "response": "12",
+      "ui_ttft_seconds": 0.17389539999931003,
+      "transport_ttft_seconds": 0.15794350000214763,
+      "wall_seconds": 0.16892659999939497,
+      "gui_working_set_bytes": 71127040
+    }
+  ],
+  "direct_http": [
+    {
+      "repeat": 1,
+      "response": "12",
+      "ttft_seconds": 0.12649420000161626,
+      "wall_seconds": 0.1809264000003168
+    },
+    {
+      "repeat": 2,
+      "response": "12",
+      "ttft_seconds": 0.10923449999972945,
+      "wall_seconds": 0.1634600999968825
+    },
+    {
+      "repeat": 3,
+      "response": "12",
+      "ttft_seconds": 0.11122939999768278,
+      "wall_seconds": 0.16602829999828828
+    }
+  ],
+  "model_switch": {
+    "four_b_ready": true,
+    "history_preserved": true,
+    "four_b_owned_pid": 16236
+  },
+  "history": {
+    "saved_chat_count": 3,
+    "saving_disabled_created_no_chat": true,
+    "reopened": true
+  },
+  "regenerate": {
+    "one_user_one_assistant": true,
+    "stored_messages": 2
+  },
+  "stop": {
+    "stopped": true
+  },
+  "shutdown": {
+    "owned_server_stopped": true,
+    "gui_closed": true
+  },
+  "initial_owned_pid": 12700,
+  "initial_model": "Qwen3.5 2B Q4 — default",
+  "paired_median_ui_ttft_seconds": 0.16384040000048117,
+  "paired_median_direct_ttft_seconds": 0.11122939999768278,
+  "median_observed_delta_seconds": 0.05261100000279839
+}

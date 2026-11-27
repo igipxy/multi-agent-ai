@@ -1,0 +1,78 @@
+{
+  "probes": [
+    {
+      "name": "5m",
+      "threads": 16,
+      "parameters": 5322240,
+      "median_step_seconds": 0.11943810000047961,
+      "training_tokens_per_second": 4286.739323531972,
+      "peak_rss_bytes": 576671744,
+      "available_system_bytes": 6166704128,
+      "initialization_seconds": 0.08181960000001709,
+      "inference_tokens_per_second": 146.80784688038983,
+      "last_training_loss": 8.607966423034668,
+      "timed_steps": 3
+    },
+    {
+      "name": "20m",
+      "threads": 8,
+      "parameters": 20989440,
+      "median_step_seconds": 0.3317176999989897,
+      "training_tokens_per_second": 1543.4810985411975,
+      "peak_rss_bytes": 835383296,
+      "available_system_bytes": 5829898240,
+      "initialization_seconds": 0.2904765999992378,
+      "inference_tokens_per_second": 72.19649720688675,
+      "last_training_loss": 8.488395690917969,
+      "timed_steps": 3
+    },
+    {
+      "name": "50m",
+      "threads": 16,
+      "parameters": 48459776,
+      "median_step_seconds": 0.6836216000010609,
+      "training_tokens_per_second": 748.9523443952114,
+      "peak_rss_bytes": 1356013568,
+      "available_system_bytes": 5413863424,
+      "initialization_seconds": 0.5373948999986169,
+      "inference_tokens_per_second": 26.126808424214598,
+      "last_training_loss": 8.266050338745117,
+      "timed_steps": 3
+    }
+  ],
+  "estimates": {
+    "corpus_manifest_sha256": "e6884fe3a6eccf8581236bf393ea82d0c515f3784c933aadc5a90318d952c859",
+    "unique_training_tokens": 1946210,
+    "balanced_unique_token_ceiling": 1596500,
+    "warning": "Equal-token proposal exceeds the unique balanced stream if equal_tokens > balanced_unique; repeats must be reported explicitly.",
+    "formula": "6*parameters*tokens + 12*layers*width*context*tokens; approximate FLOPs",
+    "timing_note": "Only three warmed optimizer steps per model. Estimates use a 50 percent margin and are not measured training durations.",
+    "approval_threshold_seconds_per_run": 900,
+    "budgets": {
+      "5m": {
+        "equal_tokens": 1500000,
+        "equal_token_estimated_seconds_with_50pct_margin": 525,
+        "approximately_equal_flop_tokens": 1499648,
+        "matched_flop_estimated_seconds_with_50pct_margin": 525,
+        "checkpoint_estimated_bytes_model_plus_optimizer": 63866880,
+        "measured_probe_peak_rss_bytes": 576671744
+      },
+      "20m": {
+        "equal_tokens": 1500000,
+        "equal_token_estimated_seconds_with_50pct_margin": 1458,
+        "approximately_equal_flop_tokens": 381952,
+        "matched_flop_estimated_seconds_with_50pct_margin": 371,
+        "checkpoint_estimated_bytes_model_plus_optimizer": 251873280,
+        "measured_probe_peak_rss_bytes": 835383296
+      },
+      "50m": {
+        "equal_tokens": 1500000,
+        "equal_token_estimated_seconds_with_50pct_margin": 3004,
+        "approximately_equal_flop_tokens": 167936,
+        "matched_flop_estimated_seconds_with_50pct_margin": 336,
+        "checkpoint_estimated_bytes_model_plus_optimizer": 581517312,
+        "measured_probe_peak_rss_bytes": 1356013568
+      }
+    }
+  }
+}

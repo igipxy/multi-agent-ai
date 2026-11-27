@@ -1,0 +1,12 @@
+{
+  "method": "one fresh nonoverlapping 256-token English window and one Indonesian window per step; shared order across all model sizes",
+  "steps": 195,
+  "batch_size": 2,
+  "context_length": 256,
+  "input_tokens_per_language": 49920,
+  "source_sha256": {
+    "en": "65fc56c1a81213bdfc52df66b139dc671893e68d7f68864aae9798844c0cbca9",
+    "id": "856c75e8c22f888fca31c708b9bbb9a58bed4e26409ae2c8b4bef7a78999c60f"
+  },
+  "frozen_manifest_sha256": "8e3aa5368a23a0a16253e1bdf23975af3bad2048500f723a7cc8af768bbdfedb"
+}

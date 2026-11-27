@@ -1,0 +1,113 @@
+{
+  "old_manifest_sha256": "c2397f659aba06ad7e57babcdfca2113ec842972e7c4be823afd2aba3320c7ee",
+  "new_manifest_sha256": "d999645b9a4273acc69568a1eeb1cb9bf200c6e8fc9e67be8f36c0cf8ff4b844",
+  "old_tokenizer_sha256": "5d6caa41314ca174a4aef07000078b94973572c198dde1177d6fdcedc105b8d7",
+  "new_candidate_tokenizer_sha256": "de2964dd3fbdc85d73a0568cb09e059062462a4986253f4dbd348d2cc5bc7e46",
+  "old_reported_train_tokens": 1928532,
+  "v10d_train_tokens_under_frozen_v10c_tokenizer": 2009706,
+  "frozen_tokenizer_delta": 81174,
+  "added_train_tokens_under_frozen_v10c_tokenizer": 81174,
+  "new_corpus_candidate_tokenizer_train_tokens": 2006094,
+  "added_train_documents": 9,
+  "split_comparison": {
+    "train": {
+      "prior_documents": 6316,
+      "added_documents": 9,
+      "added_ids": [
+        "azab-dan-sengsara-1920-wikisource:chapter:1",
+        "azab-dan-sengsara-1920-wikisource:chapter:2",
+        "azab-dan-sengsara-1920-wikisource:chapter:3",
+        "azab-dan-sengsara-1920-wikisource:chapter:4",
+        "azab-dan-sengsara-1920-wikisource:chapter:5",
+        "azab-dan-sengsara-1920-wikisource:chapter:6",
+        "azab-dan-sengsara-1920-wikisource:chapter:7",
+        "azab-dan-sengsara-1920-wikisource:chapter:8",
+        "azab-dan-sengsara-1920-wikisource:chapter:9"
+      ]
+    },
+    "validation": {
+      "prior_documents": 881,
+      "added_documents": 0,
+      "added_ids": []
+    },
+    "test": {
+      "prior_documents": 449,
+      "added_documents": 0,
+      "added_ids": []
+    }
+  },
+  "narrative_tokenizer_comparison": {
+    "v10c_tokens": 81174,
+    "v10d_candidate_tokens": 73973,
+    "v10c_tokens_per_word": 2.0016768179912705,
+    "v10d_tokens_per_word": 1.8241067245333267,
+    "v10c_tokens_per_character": 0.28590649412858643,
+    "v10d_tokens_per_character": 0.26054353721849266,
+    "characters": 283918,
+    "words": 40553
+  },
+  "indonesian_spot_token_counts": {
+    "membacakan": {
+      "v10c": 4,
+      "v10d_candidate": 4,
+      "roundtrip_v10c": true,
+      "roundtrip_v10d": true
+    },
+    "berjalan": {
+      "v10c": 3,
+      "v10d_candidate": 2,
+      "roundtrip_v10c": true,
+      "roundtrip_v10d": true
+    },
+    "menyampaikan": {
+      "v10c": 4,
+      "v10d_candidate": 4,
+      "roundtrip_v10c": true,
+      "roundtrip_v10d": true
+    },
+    "Mariamin": {
+      "v10c": 2,
+      "v10d_candidate": 2,
+      "roundtrip_v10c": true,
+      "roundtrip_v10d": true
+    },
+    "Sipirok": {
+      "v10c": 4,
+      "v10d_candidate": 3,
+      "roundtrip_v10c": true,
+      "roundtrip_v10d": true
+    },
+    "\"Halo,\" katanya.": {
+      "v10c": 8,
+      "v10d_candidate": 7,
+      "roundtrip_v10c": true,
+      "roundtrip_v10d": true
+    },
+    "Café 🌿": {
+      "v10c": 8,
+      "v10d_candidate": 8,
+      "roundtrip_v10c": true,
+      "roundtrip_v10d": true
+    }
+  },
+  "narrative_paragraph_sequence_tokens_v10c": {
+    "count": 559,
+    "median": 91,
+    "p95": 399
+  },
+  "train_language_tokens": {
+    "en": 1022244,
+    "id": 987462
+  },
+  "train_genre_tokens": {
+    "encyclopedia": 1762047,
+    "narrative": 130903,
+    "conversation": 58711,
+    "everyday_statement": 58045
+  },
+  "manual_review_samples": [
+    "Hari yang panas itu berangsur-angsur menjadi dingin, karena matahari, raja siang itu, akan masuk ke dalam peraduannya, ke balik Gunung Sibualbuali, yang menjadi watas dataran tinggi Sipirok yang bagus itu. Langit di sebelah barat pun merah kuning rupanya, dan sinar matahari yang turun itu nampaklah di atas puncak kayu yang tinggi-tinggi, indah rupanya, sebagai disepuh dengan emas juwita. Angin gunung yang lemah-lembut itu pun berembuslah, sedap dan nyaman rasanya bagi orang-orang kampung yang se",
+    "Sekarang baiklah kita tinggalkan rumah kecil tempat kediaman ibu dan\nanaknya itu; kita biarkan mereka tidur dengan senangnya, karena tidur\nyang nyenyak itu amat berguna kepada mereka, untuk menguatkan\nbadannya menanggung kemiskinan yang akan datang waktu besok atau\nlusa. Marilah kita berjalan melalui jalan besar yang menuju ke luar kota\nSipirok, yang menuju ke sebelah utara. Kalau sekiranya waktu itu siang\ndan hari baik, tentu dapatlah kita melihat arah tujuan kita.\n\nTetapi tak mengapa, kita tak"
+  ],
+  "vocab_size": 8192
+}

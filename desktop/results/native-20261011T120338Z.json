@@ -1,0 +1,68 @@
+{
+  "timestamp_utc": "2026-10-11T12:02:47.983594+00:00",
+  "prompt": "What is 7 plus 5? Reply with the number only.",
+  "native_gui": [
+    {
+      "repeat": 1,
+      "response": "12",
+      "ui_ttft_seconds": 0.16634659999908763,
+      "transport_ttft_seconds": 0.16023760000098264,
+      "wall_seconds": 0.2619998000009218,
+      "gui_working_set_bytes": 69226496
+    },
+    {
+      "repeat": 2,
+      "response": "12",
+      "ui_ttft_seconds": 0.16140660000019125,
+      "transport_ttft_seconds": 0.1561318999993091,
+      "wall_seconds": 0.25890719999733847,
+      "gui_working_set_bytes": 69238784
+    },
+    {
+      "repeat": 3,
+      "response": "12",
+      "ui_ttft_seconds": 0.16388240000014775,
+      "transport_ttft_seconds": 0.15843799999856856,
+      "wall_seconds": 0.26084999999875436,
+      "gui_working_set_bytes": 69238784
+    }
+  ],
+  "direct_http": [
+    {
+      "repeat": 1,
+      "response": "12",
+      "ttft_seconds": 0.12074410000059288,
+      "wall_seconds": 0.1772047999984352
+    },
+    {
+      "repeat": 2,
+      "response": "12",
+      "ttft_seconds": 0.12024150000070222,
+      "wall_seconds": 0.17599309999786783
+    },
+    {
+      "repeat": 3,
+      "response": "12",
+      "ttft_seconds": 0.12165649999951711,
+      "wall_seconds": 0.17769010000120034
+    }
+  ],
+  "model_switch": {
+    "four_b_ready": true,
+    "history_preserved": true,
+    "four_b_owned_pid": 13056
+  },
+  "history": {
+    "saved_chat_count": 3,
+    "reopened": true
+  },
+  "shutdown": {
+    "owned_server_stopped": true,
+    "gui_closed": true
+  },
+  "initial_owned_pid": 11700,
+  "initial_model": "Qwen3.5 2B Q4 — default",
+  "paired_median_ui_ttft_seconds": 0.16388240000014775,
+  "paired_median_direct_ttft_seconds": 0.12074410000059288,
+  "median_observed_delta_seconds": 0.043138299999554874
+}

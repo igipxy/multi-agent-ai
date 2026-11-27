@@ -1,0 +1,49 @@
+{
+  "status": "complete",
+  "checkpoint": "experiments\\v08-smoke-preflight-a\\step_000001.pt",
+  "checkpoint_sha256": "d4f90757e2441e08b569cbda4e4d9e2b1f186b9cd8dbb41ad02c8a8bba554d18",
+  "checkpoint_bytes": 63944579,
+  "steps": 1,
+  "duration_seconds": 1.8298128999995242,
+  "task_tokens": 732,
+  "prose_tokens": 244,
+  "processed_tokens": 976,
+  "negative_scoring_tokens": 577,
+  "supervised_answer_tokens": 52,
+  "complete_pairs": 6,
+  "unique_pair_groups": 6,
+  "pair_completeness": 1.0,
+  "tokens_per_second": 533.3878671421836,
+  "peak_rss_bytes": 738004992,
+  "plan_sha256": "9e9321a489498cf77aad1c0ee05541bf423c688a4602323d77f5b94ba46bf51a",
+  "settings": {
+    "steps": 1,
+    "seed": 808,
+    "threads": 8,
+    "lr": 0.0003,
+    "max_seconds": 120,
+    "prose_ratio": 0.25,
+    "prose_loss_weight": 0.25,
+    "contrast_weight": 0.5,
+    "contrast_temperature": 1.0,
+    "plan_sha256": "9e9321a489498cf77aad1c0ee05541bf423c688a4602323d77f5b94ba46bf51a",
+    "source_sha256": "52e044a21bb89236c2e4e6d75549b5beb65b0669e06be4a01b87a25d8c6f2bd5",
+    "optimizer_reset": true
+  },
+  "curve": [
+    {
+      "step": 1,
+      "train_answer_loss": 7.878839492797852,
+      "train_contrast_loss": 0.4310480058193207,
+      "train_mean_margin": 0.0075734457932412624,
+      "validation_answer_loss": 6.9781786872189375,
+      "task_tokens": 732,
+      "prose_tokens": 244,
+      "negative_scoring_tokens": 577,
+      "supervised_answer_tokens": 52,
+      "complete_pairs": 6,
+      "elapsed_seconds": 1.7556633000021975,
+      "peak_rss_bytes": 738004992
+    }
+  ]
+}

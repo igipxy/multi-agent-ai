@@ -1,0 +1,7 @@
+{
+  "rows": 800,
+  "threshold": 0.8,
+  "max_cross_split_similarity": 0.3684210526315789,
+  "flagged_pairs": [],
+  "method": "Jaccard similarity of casefolded word trigrams; misses semantic paraphrases and short utterance equivalents"
+}

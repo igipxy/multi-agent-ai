@@ -1,0 +1,4230 @@
+{
+  "schema": 1,
+  "generated_local": "2026-10-19T18:24:35.4988684+07:00",
+  "project_root_at_audit": "C:\\Users\\Administrator\\Documents\\Codex\\2026-10-11\\project-build-my-own-ultra-efficient\\outputs\\ultra-efficient-llm-lab",
+  "git_repository": false,
+  "history_basis": "versioned project files; no .git metadata present",
+  "summary": {
+    "safe_transfer_files": 593,
+    "safe_transfer_bytes": 29477919,
+    "checkpoint_files": 78,
+    "checkpoint_bytes": 5670140906,
+    "tokenizer_files": 11,
+    "external_gguf_files": 4,
+    "external_gguf_bytes": 5524971328
+  },
+  "safe_transfer_files": [
+    {
+      "path": "AI_AGENT_START_HERE.md",
+      "bytes": 4380,
+      "sha256": "1e35b03a2d5f7739c17dad038dd5156326ccab45827d5b87ccc5efbc7bff7f06",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "configs/phase1_1p7b.json",
+      "bytes": 336,
+      "sha256": "def6bfe9be11ee1df8e8699dcb7be1502d39047c2e70fc93b1a3ad0f6fc40b65",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "configs/phase1_4b.json",
+      "bytes": 286,
+      "sha256": "fd31a2c81fe7171779f923187e56901e24348c997fb7b84bb851f622b1bb7a40",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "configs/phase1_hybrid2b.json",
+      "bytes": 468,
+      "sha256": "30e6ab99e1069d099a9f7a6f309dd03f63d917b0fbcb3692cb51aa0b6d809845",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "configs/phase1.json",
+      "bytes": 288,
+      "sha256": "501900cb0edea074110411dbdad048e9a6a46bc42a077d9d21bfec9e4b7d739b",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "DEPENDENCIES_AND_SETUP.md",
+      "bytes": 6133,
+      "sha256": "d241106122378131e9bb5634bb1881284f487b28f0fe3cc46e51a7e0023b0826",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "desktop/__init__.py",
+      "bytes": 73,
+      "sha256": "6953b2452e8bf20d614b14db10ac0543ef7695bd565a475f37ed86084b08ea7a",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "desktop/app.py",
+      "bytes": 39791,
+      "sha256": "96ead681b21525f143a55e162c127e7f7a661b07d4c53569ef382ae665caeb97",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "desktop/benchmark_gui.py",
+      "bytes": 9822,
+      "sha256": "f4a1af1e105691b3f6eae3450d00a18a00ea2746834dc506cf970248fd43097f",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "desktop/build-requirements.txt",
+      "bytes": 62,
+      "sha256": "268da499b72b942b4704e0fc732afa638dc3a44738461da3b96e7b53c0c59298",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "desktop/build.ps1",
+      "bytes": 1317,
+      "sha256": "69e41b5593d0a21d890d32b76f382ad034a69e24da419d70ebc0d49dd6377ea2",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "desktop/install_shortcut.ps1",
+      "bytes": 789,
+      "sha256": "5349fb2aee21492bdbc68ed267b83bc5caa99da838d888190622a77e5075e9cf",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "desktop/install_tinylm_runtime.ps1",
+      "bytes": 1051,
+      "sha256": "f95c176d417e648a335979078e40e871264faf79bd463c6698f26d17bb95fce7",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "desktop/launcher.py",
+      "bytes": 17381,
+      "sha256": "1a6d660d9d5662c7c314ce655d4e4abd9c137d3d5449be42a8e1f577c56aa262",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "desktop/make_icon.py",
+      "bytes": 992,
+      "sha256": "567df0ab2c6f587affa3059952af6cf8b89690be3025cadaf62ed09e9fe042e1",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "desktop/README.md",
+      "bytes": 12395,
+      "sha256": "f8f9f45cda4837083041a951290b93263f1bc40ba6805e854573363bae54fc8f",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "desktop/results/crash-smoke.json",
+      "bytes": 87,
+      "sha256": "bdf2d46b8abc8291de123e19b79e0cc9591edc1a828870da74bb63f6f3be7c5e",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "desktop/results/native-20261011T120338Z.json",
+      "bytes": 1875,
+      "sha256": "3029ac4766ab5068c81369e212c4c6f322364fa636400e8c5dcef7cf55c47857",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "desktop/results/native-20261011T121611Z.json",
+      "bytes": 2047,
+      "sha256": "28c41a040486def6f6f2f98fabea437623418e10da932242ec146f8764b243ea",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "desktop/results/native-20261011T122102Z.json",
+      "bytes": 2048,
+      "sha256": "923b509479dec565c0dbd6816191fc298908d49545741dc021033cde8bfc9dd1",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "desktop/results/native-20261011T122445Z.json",
+      "bytes": 2575,
+      "sha256": "00ac9bfa07a246eb25e24df19b0149de3ca805a090cc547c62b20dd4190f87b2",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "desktop/results/native-20261011T122934Z.json",
+      "bytes": 2657,
+      "sha256": "8b007cb2cb22ebdc904de03fd8d8a521103ed1ff31cfcc08329b2f4a04bc9e5b",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "desktop/results/packaged-smoke.json",
+      "bytes": 352,
+      "sha256": "d767fe8ff421f3167de0c3b208ced77d89bed85da06a4cbc6cc55932daa969aa",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "desktop/results/shortcut-smoke.json",
+      "bytes": 354,
+      "sha256": "1aa297224d8f63c0c948019948d75801e1c556d41e0f1bb32393f3162c71726b",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "desktop/results/smoke-20261011.json",
+      "bytes": 972,
+      "sha256": "a17715e2f4f2837577969a13ecb0fc607929f5838b13175dfa1fbe53e90f203e",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "desktop/results/tinylm-gui-smoke-20261012.json",
+      "bytes": 2314,
+      "sha256": "10b9a2e2302950ba2002f7f8efc1310e97669502fef142a8a673a07a5dca028a",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "desktop/results/tinylm-gui-smoke-memory-20261012.json",
+      "bytes": 2416,
+      "sha256": "d096a5a22b3b46c1ba17ae37b904737ae3d5571f02f5c1a1cb47a4978e7ba912",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "desktop/smoke_tinylm_gui.py",
+      "bytes": 6884,
+      "sha256": "c652a288cb7877594a56e2216d77cfb13a6817171cd2f1da62f7d0155ec95552",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "desktop/storage.py",
+      "bytes": 6047,
+      "sha256": "be2bfc7190fa1bbc3068b46f72c329a0eeed82b080597817984525855db3474c",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "desktop/streaming.py",
+      "bytes": 2380,
+      "sha256": "7ce73f306ea050991fe4df055ad754529ad6dff1275adbaf1cdce780f5859e3a",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "desktop/test_app.py",
+      "bytes": 12664,
+      "sha256": "5ff332b3e41228195a9a4bca1844659754a3a696279a91fbb7cf16ed456db13a",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "desktop/test_launcher.py",
+      "bytes": 2180,
+      "sha256": "2ed94f78c824a7e837dc42926d17ba679658aa559b10f78016bada2b29642fc8",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "desktop/test_tinylm_backend.py",
+      "bytes": 3602,
+      "sha256": "93d7e62dee35d62a64e192c2c6450e416b3f1fe3c9610a6ae3315a93603a9b1f",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "desktop/tinylm_backend.py",
+      "bytes": 7693,
+      "sha256": "afde7f8349af01255a4f7a57386291581f8866fc255233250136d91714f7fa82",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "desktop/Ultralocal AI.spec",
+      "bytes": 1202,
+      "sha256": "1993378045113fad7f0565408d6d3ea6165e0eea7c882fcd91b640f23177aa40",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "EXPERIMENT_LEDGER.md",
+      "bytes": 6190,
+      "sha256": "25e4e4d7bf75c3c913dd9409324df22d51679070cbda970e7f4c1786bf579360",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/behavior-set-v2/runs/run-20261011T084706Z/paired_results.json",
+      "bytes": 98951,
+      "sha256": "33020ca4cb85eab76e73f924333e39e3e3beb84276826727a3b7e2f2d40f64d1",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/behavior-v1/runs/run-20261011T083650Z/paired_results.json",
+      "bytes": 9483,
+      "sha256": "1285c76f91b20fd385c2687d079163c78b5b47efc2fb89e0dab14542b2198786",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/behavior-v1/runs/run-20261011T083705Z/paired_results.json",
+      "bytes": 81830,
+      "sha256": "dd735851db7009b1c26acae418d78b6b2691b6409febd2c563e6e7111e9719fc",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/behavior-v2/runs/run-20261011T083917Z/paired_results.json",
+      "bytes": 80884,
+      "sha256": "bd1fb452d6583028b7b11c5e776bf262abc92478869df78f2c5158a3d26a9410",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/configs/experiment.yaml",
+      "bytes": 234,
+      "sha256": "7d32dc45e8180e3e72ff9acc76c5d663b80f56b7763e14ed6bcc54b2328f7028",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/configs/promotion.yaml",
+      "bytes": 214,
+      "sha256": "3f99c649f9305430cd9d85ad78aa8bd5ff1e2fc934643b5df8ce5d6b558ba60a",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/configs/student.yaml",
+      "bytes": 353,
+      "sha256": "efe43bb555c55cecbe6ef45a39a058f37b0a3fda3f8bb11e9a2d63c46ae3a5be",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/configs/teacher.yaml",
+      "bytes": 200,
+      "sha256": "c5dfb4cef8dbf470fb636853336a6a55325d3c252757767458b294963b47059e",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/configs/v06_experiment.yaml",
+      "bytes": 601,
+      "sha256": "82429fa42cb2729cb34f03abc90442bb86a3f77ca38c503b042e490fe74e71b1",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/configs/v06_promotion.yaml",
+      "bytes": 418,
+      "sha256": "abfa991fdbbcba2bb97ab915e6cd9a74f9c426a717468ddc6ae5ed0098ac5867",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/configs/v07_experiment.yaml",
+      "bytes": 827,
+      "sha256": "fcf6b936b2bed381913dd535982c11a9c9426b8c3a1f92304fc24f9fb24fc1a5",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/configs/v07_promotion.yaml",
+      "bytes": 517,
+      "sha256": "b682687892e790efd0e0fc66056b278051fbadc0c3b610d19311f628217f47a0",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/configs/v08_experiment.yaml",
+      "bytes": 537,
+      "sha256": "eb47c34dccec336faeba1c815efa1a9c9f4e59d8b049cf836ddda4cda00a1ab8",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/configs/v08_promotion.yaml",
+      "bytes": 631,
+      "sha256": "81f76a9daadf859f313e7f372aae11c9858868988af9915565aeb79685f433ee",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/datasets/generated/evolution-v05-cycle-20261013-a/manifest.json",
+      "bytes": 1359,
+      "sha256": "38277bc08564a055fc4a3936545f716f1cfe371bd92886303b950ea9f598bc4a",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/datasets/generated/v05-preflight-b-20261012/manifest.json",
+      "bytes": 1359,
+      "sha256": "efa430029b116d8269ba122eebbbc505e9f5cac52fe94c49da8c40477f7878c1",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/datasets/generated/v06-grounded-20261013-a/manifest.json",
+      "bytes": 5370,
+      "sha256": "926eb0f4297427d80cf155af1f13419578d231e025a2266ae0861e287bd0d249",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/datasets/generated/v06-preflight-20261013-a/manifest.json",
+      "bytes": 5370,
+      "sha256": "63fffbf8d47dc79ff2515eda83f6784c32f3b09fc082de53ae6873a23b7f4391",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/datasets/generated/v07-preflight-b/manifest.json",
+      "bytes": 6256,
+      "sha256": "77b20de0a25e2227ecd41e016d48431d502ce75f072c8f5c94dae1651490c45c",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/datasets/generated/v07-preflight-c/manifest.json",
+      "bytes": 6261,
+      "sha256": "90e5c8053b0aa9543d97909f236145c79dccc05ecdfebd89f20f840fd8778e64",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/datasets/generated/v07-question-grounding-20261015-a/manifest.json",
+      "bytes": 6261,
+      "sha256": "603382bac7657576683bb09b83b35f51de7dc1c8f0613decfd8bf45c80c1a0e1",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/datasets/generated/v07-question-grounding-20261015-b/manifest.json",
+      "bytes": 6261,
+      "sha256": "9d5ffd534ce937e982d936df44856ae9b7e01d3ecf7f22fe8a438bf0c526884d",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/datasets/generated/v08-contrastive-20261015-a/manifest.json",
+      "bytes": 6257,
+      "sha256": "c1d4b3a1f5ecb63fea40ba91ccdc92e507acf8fde3bb69b01ecd45e4290a33ce",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/datasets/generated/v08-contrastive-20261015-a/pair_manifest.json",
+      "bytes": 1576,
+      "sha256": "4d6ecf7d11eb79aa7182e375e066bbda9e794016181c7ea7cb71f74096e337f7",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/datasets/generated/v08-preflight-a/manifest.json",
+      "bytes": 6257,
+      "sha256": "69657af7083c5e1fee85ba1121d49d438f09b80b26643cabe498852b9d982be0",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/datasets/generated/v08-preflight-a/pair_manifest.json",
+      "bytes": 1576,
+      "sha256": "ff40f6ee8e7df0540eb019ea2c4f2d781646bc448e76de769bc021d0f2b73a61",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/datasets/generated/v08-preflight-b/manifest.json",
+      "bytes": 6257,
+      "sha256": "b727118b39ab1562bfde1256ff5f8915c88a0e03d3ac2a0b672540b7df11ec80",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/datasets/generated/v08-preflight-b/pair_manifest.json",
+      "bytes": 1576,
+      "sha256": "7b9335f777e3d3bd1f56c0e9c6d366461d848de9bc177a0cc760a4327ce3bd13",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/datasets/manifests/evolution-v05-cycle-20261013-a.json",
+      "bytes": 2113,
+      "sha256": "ef24040bec7de34b7ff97797d7f13761ebbc17654def592088496f225e2b9fbb",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/docs/ARCHITECTURE.md",
+      "bytes": 1372,
+      "sha256": "d103e7bef18efaecce825e3b4bf9eeb58ffe136220c4c58a6e7585faf23e3a8e",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/docs/DATA_VERIFICATION.md",
+      "bytes": 1799,
+      "sha256": "d98d681e4d1efd86b12c34c3d497b99ccd32dd0aab5a8d7d873535295d368393",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/docs/EVALUATION.md",
+      "bytes": 1188,
+      "sha256": "cc2a4816f6dfb698f65935b4e0adb0fc3545799286b5489a98e810069690b06b",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/docs/ROADMAP.md",
+      "bytes": 862,
+      "sha256": "27ab215fe8ca550d006af9b84fd1d5b5b80193cb53e7ee56fb03d153b9254ad9",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/docs/TRAINING_LOOP.md",
+      "bytes": 1257,
+      "sha256": "15f823111e90670e8aa7cb1aa030fb91ba2e9cc3501305e152a54e25e29401d3",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/docs/V06_PROTOCOL.md",
+      "bytes": 4669,
+      "sha256": "b5b867973d5b0a2971cd08222ecccebcde7a60c0f58cdb4163a8a49f4b18dc8b",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/docs/V07_PROTOCOL.md",
+      "bytes": 4966,
+      "sha256": "76d3880b04e024672eba96caaae4a2dddd20ed8f5117aa014a02ddb79694482f",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/docs/V08_PROTOCOL.md",
+      "bytes": 5190,
+      "sha256": "3b9713ff79e2d853acff5ae48a2d81edbcfa426d5fdc35439f1754d0c775a802",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/evolution-v05-cycle-20261013-a/baseline_evaluation.json",
+      "bytes": 434509,
+      "sha256": "afdaeaaf9f652c72ea92acc512507a244899d1ccfc49bd80d6f4e047f2769478",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/evolution-v05-cycle-20261013-a/candidate_evaluation.json",
+      "bytes": 365150,
+      "sha256": "5d59caac8d4a82e7aa18f8a75bee19ffc8e9310858d2bae603995b1567c97f12",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/evolution-v05-cycle-20261013-a/decision.json",
+      "bytes": 772,
+      "sha256": "2f8b1e5a70409e934a07df512f415f761b0cf1fe1df73824583d207d18905cee",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/evolution-v05-cycle-20261013-a/regressions.json",
+      "bytes": 330,
+      "sha256": "0b0776a1ef74cd4634098190d1a9c7d55994b13fc4c8c36b0142adf1a53e693e",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/evolution-v05-cycle-20261013-a/result.json",
+      "bytes": 34235,
+      "sha256": "c3e03fabea719c5b509068884af6927460d01b9a1d441c57de9a541439bd5380",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/evolution-v05-cycle-20261013-a/state.json",
+      "bytes": 1490,
+      "sha256": "98a294134005468884cca7902768a913616792d229e6fe3db081f2c740b79e70",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/evolution-v05-cycle-20261013-a/teacher_accepted.json",
+      "bytes": 2428,
+      "sha256": "03bdf7e2dc865d4b2bbb39c7dbe2d2ed94f7d1e7d741d82aacc1e26bf853ff25",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/evolution-v05-cycle-20261013-a/teacher_rejected.json",
+      "bytes": 599,
+      "sha256": "d21c2f6ef28c9e4e21ae04b93691c46526f193a4ae48cddfa1256a84853ef106",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/evolution-v05-cycle-20261013-a/teacher_requests.json",
+      "bytes": 3215,
+      "sha256": "93f4b7bb21816f906081b4248c09c9f748aea25658ace5cbc925effa3e8aed55",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/evolution-v05-cycle-20261013-a/training/latest.json",
+      "bytes": 56,
+      "sha256": "46efc0af409fa01c879431fe7e369abeb7ff0512bbdf01ebc27143bf46e93fa8",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/evolution-v05-cycle-20261013-a/training/summary.json",
+      "bytes": 5293,
+      "sha256": "f76ffcac5469c438430d79d4cb7fa93c2988e3a8d79de213e167984c0d257df1",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/evolution-v05-cycle-20261013-a/verification.json",
+      "bytes": 317,
+      "sha256": "8002e054615dced82d31827d408ea8d60ab4d1c2765bd4dc5b8f4e7d0ad6c750",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/v06-grounded-20261013-a/arm_a_task_only/latest.json",
+      "bytes": 56,
+      "sha256": "64f01c33c8181489e04ffabd80bc76c7d72d4ed5d633d74ff327c1dbab8a1919",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/v06-grounded-20261013-a/arm_a_task_only/settings.json",
+      "bytes": 415,
+      "sha256": "7413c535d5de3db629330cd5701c44e7a2436a8b63ba4efedcf76982fd9a8810",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/v06-grounded-20261013-a/arm_a_task_only/summary.json",
+      "bytes": 4067,
+      "sha256": "db2a57a0d6502d2f8cf25e5961e895b31a54a450eaf9d22170198b454c2a8da6",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/v06-grounded-20261013-a/arm_a_validation_and_tests.json",
+      "bytes": 569129,
+      "sha256": "f68ab7099fb8eb270f61531fc5b3ac3149cb5d03f27cf8b5df4b1eb12a2b7f21",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/v06-grounded-20261013-a/arm_b_task_prose/latest.json",
+      "bytes": 56,
+      "sha256": "64f01c33c8181489e04ffabd80bc76c7d72d4ed5d633d74ff327c1dbab8a1919",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/v06-grounded-20261013-a/arm_b_task_prose/settings.json",
+      "bytes": 417,
+      "sha256": "d364d60cce7cf99b38c492356218203b876fd5345ce80a71395e7f1c25320b37",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/v06-grounded-20261013-a/arm_b_task_prose/summary.json",
+      "bytes": 4092,
+      "sha256": "6c05d2a7412e16fdc3e9f184b8e667726f0b31d70294eac1354d6a27ac8c3a9c",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/v06-grounded-20261013-a/arm_b_validation_and_tests.json",
+      "bytes": 570275,
+      "sha256": "3fd0454102a92b5e42547848a76dc20160e291cf71241c2bb6ba68f302055669",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/v06-grounded-20261013-a/baseline_validation.json",
+      "bytes": 136924,
+      "sha256": "5646ed1a2482f19010eadd32d06916d5359ab548f53d3ae72e5ffb21d47f26f3",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/v06-grounded-20261013-a/dataset_audit.json",
+      "bytes": 2166,
+      "sha256": "046b71e344c1dc9356f5b6cafe65ed95e9e721232d6401d4c937a655357643c7",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/v06-grounded-20261013-a/decision.json",
+      "bytes": 1009,
+      "sha256": "092e5cc90cf95e6af598acde3bc0280db3d18e2f1c01bd28f64b96140cde0c65",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/v06-grounded-20261013-a/question_swap_probe.json",
+      "bytes": 23473,
+      "sha256": "a59d701b0355398c48e5f6aadcacbeed232d097268eec900f8f0428666765505",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/v06-grounded-20261013-a/regressions.json",
+      "bytes": 494,
+      "sha256": "5ada481a5293bf4e8c10fd0229b8fdd6dd24659674ffb124499aee12464603c4",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/v06-grounded-20261013-a/result.json",
+      "bytes": 84542,
+      "sha256": "9d03a0c08e150a4245d08386cb2ff69a0b4f70a800ba5577ae80db44814fc3ef",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/v06-grounded-20261013-a/selected_confirmation.json",
+      "bytes": 96504,
+      "sha256": "ac349d51af02f449ba70034327432421b9f1839b388a25c16c698418f8fe2b60",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/v06-grounded-20261013-a/selection.json",
+      "bytes": 189,
+      "sha256": "f2b5329c8300ee2948984973f0ee002b4e9e3a7b07ce094a12b3b2eaa9d47f07",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/v06-grounded-20261013-a/smoke_task_only/latest.json",
+      "bytes": 54,
+      "sha256": "b707ee3eee1b759b75adf0f1cb9c96b4b592f79555915b996c065ebe18e9a581",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/v06-grounded-20261013-a/smoke_task_only/settings.json",
+      "bytes": 411,
+      "sha256": "85d6e7492180b7b577f5c7f4436ba947d4e611a3ffd2aa0049e3459c98d43d2a",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/v06-grounded-20261013-a/smoke_task_only/summary.json",
+      "bytes": 1965,
+      "sha256": "4c18f5ce6640e529e3239bb938874da1c6ad13455dbdd7bbedd28d38b7c82392",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/v06-grounded-20261013-a/state.json",
+      "bytes": 1102,
+      "sha256": "6ddc5696c8348bfee22677bad190c9296576b3005656401308d50228d1e38307",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/v06-grounded-20261013-a/teacher_accepted.json",
+      "bytes": 2507,
+      "sha256": "2619a61e4f6e0974a1627e95d098d15a8332ade5464312238eba38e0039efbe2",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/v06-grounded-20261013-a/teacher_calls.json",
+      "bytes": 4932,
+      "sha256": "91634c6255826a0635199050d0339edb7be87caf07b82a0a4e01476719303893",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/v06-grounded-20261013-a/teacher_rejected.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/v06-grounded-20261013-a/v05_candidate_validation.json",
+      "bytes": 123918,
+      "sha256": "fa91595660a2eb7ac8a596b83c54c1738b92a53ed2d8a834521f531039019696",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/v07-question-grounding-20261015-a/baseline_validation.json",
+      "bytes": 881554,
+      "sha256": "7039e02eb2cda89f6d994d2fa9f98983f8109fa787d2b967b08fd401e1624bcf",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/v07-question-grounding-20261015-a/dataset_audit.json",
+      "bytes": 1691,
+      "sha256": "9ef527a37d584cb610e57fb725218aed08191cd5c3db3bf99527e53afda1a5f8",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/v07-question-grounding-20261015-a/error.json",
+      "bytes": 51,
+      "sha256": "16b4ce0a3d035cf31ed48fd6cdb612f333c094a7545db96efac3610e0b1dd6df",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/v07-question-grounding-20261015-a/frozen_before_training.json",
+      "bytes": 1097,
+      "sha256": "79881428296f00ebb37fb09fdbc611481cfbc7db0cc2dc3b10a9e9603b2eaaaf",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/v07-question-grounding-20261015-a/state.json",
+      "bytes": 596,
+      "sha256": "361fe6724198cc3977c91ca8a3619d21964f8fd1ac1b7f535dc473f9213c01f3",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/v07-question-grounding-20261015-a/v06_a_validation.json",
+      "bytes": 812133,
+      "sha256": "1ebbfa834fa105e519edfba9eb61f395eb8978e3dd2ac31ed54f0da59ab8ce82",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/v07-question-grounding-20261015-a/v06_b_validation.json",
+      "bytes": 667631,
+      "sha256": "e6998c20277512389317c0a93e3b97123be2b8bf49d9067e47c5aba43f5ff2de",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/v07-question-grounding-20261015-b/arm_a_validation_tests.json",
+      "bytes": 1702833,
+      "sha256": "18225cf9f2fa43af53f7bc886b6bd9118946854280348fa693a9a3273b9e51d5",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/v07-question-grounding-20261015-b/arm_a/latest.json",
+      "bytes": 56,
+      "sha256": "64f01c33c8181489e04ffabd80bc76c7d72d4ed5d633d74ff327c1dbab8a1919",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/v07-question-grounding-20261015-b/arm_a/settings.json",
+      "bytes": 448,
+      "sha256": "fab3b7ce69ac84db795b86f09813c8b26e6a3a3003ce0e135e776b8c2e6307f0",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/v07-question-grounding-20261015-b/arm_a/summary.json",
+      "bytes": 4093,
+      "sha256": "36bf20ebee5c210462ac7de8210cfe4f9eaf97d2b93eac25c982d18d6505d18c",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/v07-question-grounding-20261015-b/arm_b_validation_tests.json",
+      "bytes": 1704152,
+      "sha256": "f63eca789f07cbda1111b06031c133b397760ccd6e7427763d993f1ac87a821b",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/v07-question-grounding-20261015-b/arm_b/latest.json",
+      "bytes": 56,
+      "sha256": "64f01c33c8181489e04ffabd80bc76c7d72d4ed5d633d74ff327c1dbab8a1919",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/v07-question-grounding-20261015-b/arm_b/settings.json",
+      "bytes": 450,
+      "sha256": "1cd5e77ff7c96ae61cd458a029f19705794a07ba8bb9b36d9f7c0c46a56ad916",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/v07-question-grounding-20261015-b/arm_b/summary.json",
+      "bytes": 4117,
+      "sha256": "6fbebe44cede621b9a568be3232a34a74c24c55d92bb46784b4b9057cde204b7",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/v07-question-grounding-20261015-b/arm_c_validation_tests.json",
+      "bytes": 1703375,
+      "sha256": "6bf57dd0b791d1d3a586d2d2b736009f0e8104097b9a8ca14fb3a7577c35479b",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/v07-question-grounding-20261015-b/arm_c/latest.json",
+      "bytes": 56,
+      "sha256": "64f01c33c8181489e04ffabd80bc76c7d72d4ed5d633d74ff327c1dbab8a1919",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/v07-question-grounding-20261015-b/arm_c/settings.json",
+      "bytes": 451,
+      "sha256": "5b7332ff7af8c821c3e1087d66fb54e6636b07147bba3d71859491e1884f660f",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/v07-question-grounding-20261015-b/arm_c/summary.json",
+      "bytes": 4118,
+      "sha256": "cfcc10873b2c2fa181d49fdb51c3adb36d277296a0a3a363cb3c1c6b7494d432",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/v07-question-grounding-20261015-b/baseline_validation.json",
+      "bytes": 881589,
+      "sha256": "77927223ad3780e3fdafca7ec16b3cd4f7540ffacccaa4a9d8c01f5ff1243e6b",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/v07-question-grounding-20261015-b/budget_before_training.json",
+      "bytes": 346,
+      "sha256": "2436615003c1d70c040e6ff0faed74133ff9b41293b74d2497685065f6ec425f",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/v07-question-grounding-20261015-b/curriculum.json",
+      "bytes": 25226,
+      "sha256": "ed9fde349cf300f4a0a4e977c760e6fb0bfaa6c0768e2b656ed5a760cedfd34b",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/v07-question-grounding-20261015-b/dataset_audit.json",
+      "bytes": 1691,
+      "sha256": "e4b826811af7745e3457f738dcaaac376dd1566d7176ef748dacc58a7bc1eb51",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/v07-question-grounding-20261015-b/decision.json",
+      "bytes": 3006,
+      "sha256": "34f747e063c4956555508987e73c040ef0ceb4147ed85c33150624a8868535a2",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/v07-question-grounding-20261015-b/exact_answer_audit.json",
+      "bytes": 1987,
+      "sha256": "497af3be8650c97f8222d0a9102898a4bbf49ebee7e603d5c7d9837914f12dc4",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/v07-question-grounding-20261015-b/frozen_before_training.json",
+      "bytes": 1097,
+      "sha256": "43190fef7458e6f537436e4507a3e051ee9f36ed9b5a146d60ee44adab624c44",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/v07-question-grounding-20261015-b/language_pair_audit.json",
+      "bytes": 2339,
+      "sha256": "8c7b97192d23e56aa0490746e65aee2379114b44ce0bf1e6fe07a9d4feab995c",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/v07-question-grounding-20261015-b/pair_coverage_audit.json",
+      "bytes": 410,
+      "sha256": "bd5fe6f6493c159bd88f9c3f111aa95514a2e497882904119cb52596edc58052",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/v07-question-grounding-20261015-b/regressions.json",
+      "bytes": 494,
+      "sha256": "0777ab644b9e037d67d17b594a2c9f52cf8b435039bb4fc2b7510effd8e1cd0a",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/v07-question-grounding-20261015-b/result.json",
+      "bytes": 107302,
+      "sha256": "9a0ab9be7778072c152df079a820b8903b99c733ffe459e11bbde15c2d77ab75",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/v07-question-grounding-20261015-b/selection.json",
+      "bytes": 2735,
+      "sha256": "b20a46a2eed437f3c9ba055a86f120b1acb05d8c5c586c0c714711ef1da67cdc",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/v07-question-grounding-20261015-b/smoke/latest.json",
+      "bytes": 54,
+      "sha256": "b707ee3eee1b759b75adf0f1cb9c96b4b592f79555915b996c065ebe18e9a581",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/v07-question-grounding-20261015-b/smoke/settings.json",
+      "bytes": 444,
+      "sha256": "a468f6b36eb5b4e6e93c5c6a3c290dbf6956e30dd83ac33e85255d4d96bda48f",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/v07-question-grounding-20261015-b/smoke/summary.json",
+      "bytes": 2001,
+      "sha256": "4997ab9047ccaf58526f474f6df85a9cf00dc219ecee997bdaf8080eb7692f09",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/v07-question-grounding-20261015-b/state.json",
+      "bytes": 1084,
+      "sha256": "3b926e5a8f1b190f3b4df216d0c25a9e7fb040ec04481ac2f25165500c832862",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/v07-question-grounding-20261015-b/teacher_accepted.json",
+      "bytes": 4,
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/v07-question-grounding-20261015-b/teacher_calls.json",
+      "bytes": 2618,
+      "sha256": "229728dcfed0ac2b835cdea762f2b12f56d2285c7255d3f79ca90644b72e7578",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/v07-question-grounding-20261015-b/teacher_rejected.json",
+      "bytes": 1130,
+      "sha256": "e8684782a8e57e5261aec7abd0ff9a7b140649bd4eca7a6af8add5c1e68e140c",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/v07-question-grounding-20261015-b/v06_a_validation.json",
+      "bytes": 812124,
+      "sha256": "d7129e2e5d01c5740f4a60c30953df452cf64ab345f66d062b2117d726badffa",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/v07-question-grounding-20261015-b/v06_b_validation.json",
+      "bytes": 667638,
+      "sha256": "f879c21ca8022cf88b3bd8ad28139083da559731a5ca0fd8b03e8f0b16b82866",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/v08-contrastive-20261015-a/arm_a_free.json",
+      "bytes": 1701080,
+      "sha256": "5cef35f188c13c09be5bb7e28179c945badca3ba84e759e3c662820379f83153",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/v08-contrastive-20261015-a/arm_a_ranking.json",
+      "bytes": 252592,
+      "sha256": "10bfb046a06a34746cf8f6d05a93cafc48ca27314e2c9a2b7278b9549ed02455",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/v08-contrastive-20261015-a/arm_a/latest.json",
+      "bytes": 56,
+      "sha256": "64f01c33c8181489e04ffabd80bc76c7d72d4ed5d633d74ff327c1dbab8a1919",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/v08-contrastive-20261015-a/arm_a/settings.json",
+      "bytes": 412,
+      "sha256": "01544750fb6dca0b34f1723abdf9aa5f33315b2d9527bab0a56eee97c357a3c0",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/v08-contrastive-20261015-a/arm_a/summary.json",
+      "bytes": 4918,
+      "sha256": "1c560b1248af7f91c4f1c8c8f76cb0e6807bcc5297dac8919ad568fb0d90aa8b",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/v08-contrastive-20261015-a/arm_b_free.json",
+      "bytes": 1700794,
+      "sha256": "1a4c1a6ae404c785b6d9c47253ce9f4b4fb67aee5f12732103eac8be144dd7e7",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/v08-contrastive-20261015-a/arm_b_ranking.json",
+      "bytes": 252581,
+      "sha256": "7d36d119e1aa17a98750146b88ae977097b08b9378cf4882338544215ef2aa1d",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/v08-contrastive-20261015-a/arm_b/latest.json",
+      "bytes": 56,
+      "sha256": "64f01c33c8181489e04ffabd80bc76c7d72d4ed5d633d74ff327c1dbab8a1919",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/v08-contrastive-20261015-a/arm_b/settings.json",
+      "bytes": 412,
+      "sha256": "220e8ad302beb46558b44b0036a424f6619bf6c653f74667fa34e8cf0c6fc2de",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/v08-contrastive-20261015-a/arm_b/summary.json",
+      "bytes": 5211,
+      "sha256": "7751a5e4d5683be8338c284f3f5fd9c60d21627f76dd8f4f153d74f5a8617a7f",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/v08-contrastive-20261015-a/baseline_free.json",
+      "bytes": 730861,
+      "sha256": "60e1c64f4faf19de74c8ba1016aaccaae28d377e96d1a54c405592fb4ca7add4",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/v08-contrastive-20261015-a/baseline_ranking.json",
+      "bytes": 98381,
+      "sha256": "1889c0cc02a97bac048abf3338332ec8fecd08a3f92f8b7ec846f1cd036a0308",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/v08-contrastive-20261015-a/budget_before_training.json",
+      "bytes": 370,
+      "sha256": "9b976f072bec666d1b18b94bdd5843280b6acabced9aac43abf0cca6c5eaf5b6",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/v08-contrastive-20261015-a/decision.json",
+      "bytes": 2211,
+      "sha256": "4fb6cfe8e0e0bb8ffba2f0751adb4612ca44906cc88c4fc1189b4d14d7122254",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/v08-contrastive-20261015-a/frozen_before_training.json",
+      "bytes": 1182,
+      "sha256": "77424f8f48a36ce483c47d3097ed78df591115b6ffd1d2db051b5ee826163751",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/v08-contrastive-20261015-a/language_token_audit.json",
+      "bytes": 595,
+      "sha256": "39107285a3450cfd152919801df548d8d817944165dc12ef3c29b29e22f0bed4",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/v08-contrastive-20261015-a/output_audit.json",
+      "bytes": 3716,
+      "sha256": "bbf3d7f85d671691270407a62b58d82e72a718d1fe744a9710d8aef73b95e8a1",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/v08-contrastive-20261015-a/regressions.json",
+      "bytes": 494,
+      "sha256": "5d605cfd6a175eba906b29ebf30d8a07b86f1409bb0bfa6d95b2224ad267ef9b",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/v08-contrastive-20261015-a/result.json",
+      "bytes": 86688,
+      "sha256": "9c89623a676abc83735c24ae157353ac1c3898ae2597d04b23c72b8439d781b3",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/v08-contrastive-20261015-a/schedule.json",
+      "bytes": 2139,
+      "sha256": "dba14ddbd81820fca8ff10f80be554921e36f97451d93109028abf731005dccb",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/v08-contrastive-20261015-a/selection.json",
+      "bytes": 1988,
+      "sha256": "baf152fdbee02c83a0c204cc2db0810deda6362af06c34b1ab3b85896429afa2",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/v08-contrastive-20261015-a/smoke_a/latest.json",
+      "bytes": 54,
+      "sha256": "b707ee3eee1b759b75adf0f1cb9c96b4b592f79555915b996c065ebe18e9a581",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/v08-contrastive-20261015-a/smoke_a/settings.json",
+      "bytes": 410,
+      "sha256": "ab38400cf2e52a245ea02c9e3889245561be37552471bd0498ca33256b001552",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/v08-contrastive-20261015-a/smoke_a/summary.json",
+      "bytes": 2196,
+      "sha256": "0d48526bbea47ecd9a30526c07adaf1fd611038a6d7a869eec6b759e7626ad3f",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/v08-contrastive-20261015-a/smoke_b/latest.json",
+      "bytes": 54,
+      "sha256": "b707ee3eee1b759b75adf0f1cb9c96b4b592f79555915b996c065ebe18e9a581",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/v08-contrastive-20261015-a/smoke_b/settings.json",
+      "bytes": 410,
+      "sha256": "3c44d0cd8bd9e0f97841f377bb14c02707d64b2fa3c54412df19744a12f16d13",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/v08-contrastive-20261015-a/smoke_b/summary.json",
+      "bytes": 2267,
+      "sha256": "e810c98e9dc1858f7ccb73ecdaad9fe82d0bb325302a2f7c8b158957a013b162",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/v08-contrastive-20261015-a/state.json",
+      "bytes": 972,
+      "sha256": "3e6833ce4a58f849b0d8694de71958d95d3f7b7f49f09934b25ba01481424d95",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/v08-smoke-preflight-a/latest.json",
+      "bytes": 54,
+      "sha256": "994d15e340bed0c77f56a58d71b01edd5cd29d74f35bedf39e6aaee88d76e258",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/v08-smoke-preflight-a/ranking.json",
+      "bytes": 98255,
+      "sha256": "f91238a5afe691045ae371d11721aa58cc0980b0c69768faf802b94ac0fc1a97",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/v08-smoke-preflight-a/settings.json",
+      "bytes": 408,
+      "sha256": "36290af22aee9cee9215df26925586bdcffb218f82b443f7a7749a76ca0483e6",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/experiments/v08-smoke-preflight-a/summary.json",
+      "bytes": 1615,
+      "sha256": "438de0800beb6e5baf1c92f0c5d1ff6f9ac9ef368badf9c67db4c96bc118ea39",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/benchmarks/20m.json",
+      "bytes": 407,
+      "sha256": "45d76cc0b8a60edd2ee2dd7527434db3f9fd3570a3dcc446d587d25ccf919a67",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/benchmarks/50m.json",
+      "bytes": 409,
+      "sha256": "41d70a64e6216c1a1a4f05af43474a9930199e876df480a07363c6b9876db631",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/benchmarks/5m.json",
+      "bytes": 407,
+      "sha256": "c9cba96b14ac5cc9a077e717c8cd4716c3f128a6f5c1a338e803ffb26728b3ca",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/benchmarks/budget.json",
+      "bytes": 1150,
+      "sha256": "ef751593491fb2a4253145fda83c0ca44f77e2b2648c257a471b781ef0ee17ca",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/benchmarks/counts.json",
+      "bytes": 295,
+      "sha256": "7d1535e8f69bd9222611f62cf32a3d49b1c939ebe32cc27d39e8f96f615fc107",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/benchmarks/overfit-20m.json",
+      "bytes": 146,
+      "sha256": "f00d59e4bc9dd476c5d025a35e4a6ffc702de771d6dba0fde88359f49460a9f9",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/benchmarks/overfit-50m.json",
+      "bytes": 147,
+      "sha256": "d75fd1300f8b123908f718fcee72839be79c5d9e8600bbc17ba86f8fc1d069e3",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/benchmarks/overfit-5m.json",
+      "bytes": 145,
+      "sha256": "c6a5e61eb809ab646400acbd75b60f478f9f7815a8299738a5f5b26a4f96606f",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/benchmarks/probe-b-20261019.json",
+      "bytes": 1303,
+      "sha256": "ece42fe82f032882b44e3ab64abc1fad529c92915f8d2edf7e3fb02238c846c0",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/benchmarks/probe-b-cost-20261019.json",
+      "bytes": 1359,
+      "sha256": "312f5c33520e7e7708ef72bdd49c6e15705250990ae3b022dae1f8171d8572ee",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/benchmarks/recheck-20261019.json",
+      "bytes": 1307,
+      "sha256": "9186b9cc28489caef957a023fb7237d426d2253d8cfbbd9ef08ee510be00d9f7",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/benchmarks/smoke-20m.json",
+      "bytes": 2983,
+      "sha256": "6ff11cf9f41eedde45bd2235b74b80b5fee6050e6d4db39402f692566202c7ba",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/benchmarks/smoke-50m.json",
+      "bytes": 2983,
+      "sha256": "f8ee0d0349ecbcf1bdbdcf6499fc24817ac0c509536a0da64da7f811fe4299c1",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/benchmarks/smoke-5m.json",
+      "bytes": 2978,
+      "sha256": "0860d642065667a6bd5355dfc5e48a9e768ebede14aaa6b65150c7a7826bb754",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/benchmarks/tokenizer-repro-20261019.json",
+      "bytes": 206,
+      "sha256": "c70eb806db81db459ef580957068b205cbe802339adae0f03a6f7df4d33fff71",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/benchmarks/v10b-preservation-20261019.json",
+      "bytes": 1007,
+      "sha256": "ae96d3158aa65bff742e099319abb42115e30699562027302678fa6b5c8450e7",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/benchmarks/v10b-readiness-d-20261019.json",
+      "bytes": 3166,
+      "sha256": "1385794ea6724b527c8717749bb02bf8473b27efdbcd58d0e12af2957a032074",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/benchmarks/v10b-readiness-e-20261019.json",
+      "bytes": 3164,
+      "sha256": "05f0eb0b58c962fb6418650a1940d40e237a72b5c6b8f7dcbd57e6972b5e4c3e",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/benchmarks/v10b-tokenizer-d-20261019.json",
+      "bytes": 1550,
+      "sha256": "0af7ce24e5dbc316d789ccd0da5e005da78b4dcf5144df65f133343d54609054",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/benchmarks/v10b-tokenizer-e-20261019.json",
+      "bytes": 2037,
+      "sha256": "8bc6f0531d05759956cab608f82054dca2ae1d922a2ad1bcc1b39d25f036832f",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/benchmarks/v10b-tokenizer-existing-20261019.json",
+      "bytes": 1546,
+      "sha256": "9fdca0cd41cd3f0628811c1e80fca956094471b6966d2cfe1965d34bf9aea8c6",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/benchmarks/v10b-tokenizer-repro-20261019.json",
+      "bytes": 204,
+      "sha256": "f367f3e960179a5cc693c07ad6a92e683af935f0ea3e862893f96a760761f8a4",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/benchmarks/v10b-tokenizer-retrained-20261019.json",
+      "bytes": 545407,
+      "sha256": "1e9df5bd540ded96f2632c5502d01b0af5bd95ed9684f934d252814714e5bb31",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/checkpoints/v10-foundation-20261015-a-resume-audit-20261019/latest.json",
+      "bytes": 55,
+      "sha256": "ac67855376fbb551ae499b0dfaa49837061b4a3744a797508bf2050273579a6e",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/checkpoints/v10-foundation-20261015-a-resume-audit-20261019/partial_000012.json",
+      "bytes": 2198,
+      "sha256": "7967a24de353e043e721addbbb75e8afac9749d66ffbc541efdf5c7241b367f3",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/checkpoints/v10-foundation-20261015-a-resume-audit-20261019/summary.json",
+      "bytes": 3002,
+      "sha256": "b5543f2b90db11863e7cea6c49d932b4fa9c64c4e776fa2c6fad699f3850f95c",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/checkpoints/v10-foundation-20261015-a-smoke-20m/latest.json",
+      "bytes": 55,
+      "sha256": "ac67855376fbb551ae499b0dfaa49837061b4a3744a797508bf2050273579a6e",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/checkpoints/v10-foundation-20261015-a-smoke-20m/summary.json",
+      "bytes": 2981,
+      "sha256": "970dd90bc0e02bef1063c2ad9e82fbe0936a35e5a90e70da6b9ed4e0b4fb795e",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/checkpoints/v10-foundation-20261015-a-smoke-50m/latest.json",
+      "bytes": 55,
+      "sha256": "ac67855376fbb551ae499b0dfaa49837061b4a3744a797508bf2050273579a6e",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/checkpoints/v10-foundation-20261015-a-smoke-50m/summary.json",
+      "bytes": 2981,
+      "sha256": "e5a4dee35e231604ae9b235f1b03be09e7917de488b228f9ada2c2a227b2b231",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/checkpoints/v10-foundation-20261015-a-smoke-5m/latest.json",
+      "bytes": 55,
+      "sha256": "ac67855376fbb551ae499b0dfaa49837061b4a3744a797508bf2050273579a6e",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/checkpoints/v10-foundation-20261015-a-smoke-5m/summary.json",
+      "bytes": 2976,
+      "sha256": "a61344590f146e556a58110b29fae160d85af0e399b7847945563cded511318f",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/checkpoints/v10-foundation-20261019-b-probe-smoke-20m/latest.json",
+      "bytes": 55,
+      "sha256": "ac67855376fbb551ae499b0dfaa49837061b4a3744a797508bf2050273579a6e",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/checkpoints/v10-foundation-20261019-b-probe-smoke-20m/summary.json",
+      "bytes": 2991,
+      "sha256": "70307420746fdbfea8bfc8176a36290d3dce2194439b96a01c6a72ed536ef274",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/checkpoints/v10-foundation-20261019-b-probe-smoke-50m/latest.json",
+      "bytes": 55,
+      "sha256": "ac67855376fbb551ae499b0dfaa49837061b4a3744a797508bf2050273579a6e",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/checkpoints/v10-foundation-20261019-b-probe-smoke-50m/summary.json",
+      "bytes": 2997,
+      "sha256": "78e2b48282b23fe0f842a21e53e66a961f97a244da3893961ee5f2c3d592d466",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/checkpoints/v10-foundation-20261019-b-probe-smoke-5m/latest.json",
+      "bytes": 55,
+      "sha256": "ac67855376fbb551ae499b0dfaa49837061b4a3744a797508bf2050273579a6e",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/checkpoints/v10-foundation-20261019-b-probe-smoke-5m/summary.json",
+      "bytes": 2992,
+      "sha256": "015baca0bb0a547441296e390d60b1b940aba72f29a892bc1508034a307af69c",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/configs/sources.json",
+      "bytes": 1273,
+      "sha256": "3eb9cbda74069cc609d58b301b190c446b63db52b878dab527f42d5c46b47bc5",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/configs/study_b_probe.yaml",
+      "bytes": 573,
+      "sha256": "366aa17c578fd0d7e8490bdb5a50176722ec490d6ed634377ab3decb9474c536",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/configs/study.yaml",
+      "bytes": 567,
+      "sha256": "019d0626abbae3f929d5d68783e2647271309d8bf5092a3a0fd452ace4109330",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/datasets/acquired-miracl-probe.manifest.json",
+      "bytes": 670,
+      "sha256": "cce78fe11a6b5a5f7479d0266b691bb04baf2561d29b167fca2dad7a61b9cb7f",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/datasets/acquired-miracl-v10b-batch-53k-result.json",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/datasets/acquired-miracl-v10b-existing-4500.manifest.json",
+      "bytes": 804,
+      "sha256": "e5c74448af2ba4ea903b7023de9f40f32d20919db3142bc8d986a3c2585dac88",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/datasets/acquired-miracl-v10b-existing-8600.manifest.json",
+      "bytes": 1417,
+      "sha256": "7729b5eb9865f6fe96acf079ba27d8c885b9895e93c5977553054a9d47b9d856",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/datasets/acquired-miracl-v10b-existing-9600.manifest.json",
+      "bytes": 1419,
+      "sha256": "6632c9ae23747f79cde3cfa3b1064ee7b935c22347f85e022211c5e94620b808",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/datasets/acquired-miracl-v10b-probe.manifest.json",
+      "bytes": 674,
+      "sha256": "1332117c0d7ec5959d29ff709958872e04a90774f0f7eaa58c05135ecad2f237",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/datasets/context_v10/manifest.json",
+      "bytes": 6269,
+      "sha256": "111a9a7bf072e9497439bb444e894e931d765082743a8928c3c9c16a69b7099a",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/datasets/context_v10/pair_manifest.json",
+      "bytes": 1575,
+      "sha256": "284f90b527c2decd4d35fda915f7d2f82d147bf9de3fa292e2fee1b003eeae2e",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/datasets/frozen-b-probe-20261019.json",
+      "bytes": 1251,
+      "sha256": "5cc4b3a0843511d0971d3e1e9d58950cad123a7b640da0091c74cb32ded7741f",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/datasets/frozen-c-existing-20261019.json",
+      "bytes": 1768,
+      "sha256": "560f879127ef4113a3b0345e150849c9b3971c0d1c4d39c9e88c1f8b2f957cdd",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/datasets/frozen-d-miracl-20261019.json",
+      "bytes": 1768,
+      "sha256": "437b1c27e8c4f1e67809b0e0f50283c736e8c34e4a79f58f6ad3a2186a8abed3",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/datasets/frozen-e-book-holdout-20261019.json",
+      "bytes": 105807,
+      "sha256": "69b2c04c1452c0606b7285e8045eb24371d1fe0504525952ece9ad40bae51291",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/datasets/frozen.json",
+      "bytes": 1245,
+      "sha256": "51a280b7aca19b0cde855bf76e4d330e50883a2d33c1b0492d9bbe15cf8cd3f3",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/datasets/local-a/manifest.json",
+      "bytes": 67778,
+      "sha256": "68096902714d81b18138358ccb94297f465ec741737ba1506b67a4edc37cf506",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/datasets/local-a/tokenizer.json",
+      "bytes": 544945,
+      "sha256": "01d4e36b55a54340adc47087bbb8e105756a5dfc0a35b5e2af1ccfe7bbd0cc15",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/datasets/local-b-probe-20261019/manifest.json",
+      "bytes": 179952,
+      "sha256": "58196bb193ff829a2da173f38c25955d3c49754cf08356484e0193fd370253d9",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/datasets/local-b-probe-20261019/tokenizer.json",
+      "bytes": 544745,
+      "sha256": "efa3d21569f694d76dcfc749e666281b7592c1b9ed46713b1f725cf3f92c01c8",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/datasets/local-c-existing-20261019/manifest.json",
+      "bytes": 342352,
+      "sha256": "7e7e5f9288da4a93c5d477c7b88c0fc524094cf7c15cdce1575dbb13cb805221",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/datasets/local-c-existing-20261019/tokenizer.json",
+      "bytes": 544969,
+      "sha256": "de1af6b3ded04d47e2dee2602d7b18f8b95b88b897b4221a66e65ffcae6ac2ec",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/datasets/local-d-miracl-20261019/manifest.json",
+      "bytes": 585984,
+      "sha256": "e6884fe3a6eccf8581236bf393ea82d0c515f3784c933aadc5a90318d952c859",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/datasets/local-d-miracl-20261019/tokenizer.json",
+      "bytes": 544815,
+      "sha256": "fa7a4f4ae9b977ac3d4eab077ad774a2b5222b4bb4c97a8cfccbe380938b3cd2",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/datasets/local-e-book-holdout-20261019/manifest.json",
+      "bytes": 586028,
+      "sha256": "1ab391f45e994f628fc657e1cd4682d4f09c49288fbbf4d540632973f50c47ee",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/datasets/local-e-book-holdout-20261019/tokenizer.json",
+      "bytes": 545407,
+      "sha256": "1e9df5bd540ded96f2632c5502d01b0af5bd95ed9684f934d252814714e5bb31",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/datasets/wikibooks-educational-20261019/id_16184.json",
+      "bytes": 530,
+      "sha256": "1af39675f0e6d0ed413922ca43dc9015906970a626f927de19b8e5d50da963f1",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/datasets/wikibooks-educational-20261019/id_19114.json",
+      "bytes": 1636,
+      "sha256": "f9b740bc154e6861ccd31ab28b05d4c9d26585e456e60ebadf48049ce5a1ac58",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/datasets/wikibooks-educational-20261019/id_19143.json",
+      "bytes": 582,
+      "sha256": "e02d8ba1cb52d65371d2be0f87e3b72d50839cd837a8808a5366e7dd9dadd0ff",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/datasets/wikibooks-educational-20261019/id_19146.json",
+      "bytes": 538,
+      "sha256": "1b24327ed3424f251ebb477bbfcccab2be758f5846f458e4191af9041f33e561",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/datasets/wikibooks-educational-20261019/id_20147.json",
+      "bytes": 2409,
+      "sha256": "06925822a859b9acbf6034bbd30e10453d12c96c588114dc6759574b7a5b5b5d",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/datasets/wikibooks-educational-20261019/id_20148.json",
+      "bytes": 2053,
+      "sha256": "5b01ac6f0b0588b100f2a50fbe21f1192b6c09c0e81449ae58382536e06551d0",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/datasets/wikibooks-educational-20261019/id_20763.json",
+      "bytes": 725,
+      "sha256": "47dab33769b3dd7beee5e1cee45e66fe965a058c3bae960a4de23883890f2988",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/datasets/wikibooks-educational-20261019/id_20764.json",
+      "bytes": 6262,
+      "sha256": "54acbee6def190b316fde0ba37716ff22134b78e3527924f1a5180fbab7680c0",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/datasets/wikibooks-educational-20261019/id_21472.json",
+      "bytes": 577,
+      "sha256": "80c64e300faa98a60ef1e84edda5440702d0b3a9b0809063977aa482a5240f3e",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/datasets/wikibooks-educational-20261019/id_2593.json",
+      "bytes": 616,
+      "sha256": "6ec7bf5cf2d9a1497ad30ab99b15e350406b95b23e8535b4a9f54acc6bf3126e",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/datasets/wikibooks-educational-20261019/id_2594.json",
+      "bytes": 888,
+      "sha256": "adb614c576624e1fdf3a12d7c637ecaba3a85051946325174458cbe5f8f365b9",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/datasets/wikibooks-educational-20261019/id_2596.json",
+      "bytes": 899,
+      "sha256": "f4f8d594791204805babb0c3abb424c3b29f058012d5e128f873db28d931b0cc",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/datasets/wikibooks-educational-20261019/id_2657.json",
+      "bytes": 890,
+      "sha256": "0b68aecf2910577f20362a16eb2617b39a663b88beea40568851f0de222edac1",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/datasets/wikibooks-educational-20261019/id_2658.json",
+      "bytes": 879,
+      "sha256": "9f935a4a975d24f34381fa8366fb94a2ba5691f010e4ec0d9d3923511696f7a8",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/datasets/wikibooks-educational-20261019/id_2662.json",
+      "bytes": 791,
+      "sha256": "c0510c8c68bd8903174db0d56da1bc7ab5dffe15ca902f85aabfa320a88b714b",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/datasets/wikibooks-educational-20261019/id_2663.json",
+      "bytes": 761,
+      "sha256": "eae040c38f19c3d1487a3c74133110abc1fc1b62d37251c7de1d30b74c4a7497",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/datasets/wikibooks-educational-20261019/id_2666.json",
+      "bytes": 473,
+      "sha256": "4efa14a9f5ccb4ef3862d9804ba60316da05a35127bb78140cd7f1f12addf48b",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/datasets/wikibooks-educational-20261019/id_2667.json",
+      "bytes": 479,
+      "sha256": "b486691111dc0c7c85dc1d8d4d4ed02ae2ea9b98168741e2c19803bc71f4e2de",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/datasets/wikibooks-educational-20261019/id_3570.json",
+      "bytes": 1026,
+      "sha256": "9da402e22f722d06cde0fd96d83dd78640949088e1a676c2e2477095123a8832",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/datasets/wikibooks-educational-20261019/id_3640.json",
+      "bytes": 474,
+      "sha256": "d08f1dfe609ba81042d9de6d35791cef5caad37417397633db723150bbcf0fb9",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/datasets/wikibooks-educational-20261019/id_3668.json",
+      "bytes": 851,
+      "sha256": "5356c35162a0f5bb9d272d5c46c01bbbe580df2818da8e5f50cba29ca3db0036",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/datasets/wikibooks-educational-20261019/id_4102.json",
+      "bytes": 9762,
+      "sha256": "f9ea03678e52d197c64feb8633e15e36faae04792de7aaa26ce65b3a6f4e63b3",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/datasets/wikibooks-educational-20261019/id_4130.json",
+      "bytes": 785,
+      "sha256": "c9ada0ace06078a58e4ac7fca068cbeb45c47f6abaed572d8a8098782bb1326d",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/datasets/wikibooks-educational-20261019/id_4646.json",
+      "bytes": 744,
+      "sha256": "887fd5f2c1ed71c49b7f0aedfa8d38b49a53f93d1d35a738d5a3910bbcfec993",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/datasets/wikibooks-educational-20261019/id_6170.json",
+      "bytes": 1046,
+      "sha256": "793158a9862d15096224a88da52d85399921b7eb92bf94b102516419068cd3bf",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/datasets/wikibooks-educational-20261019/id_6185.json",
+      "bytes": 2394,
+      "sha256": "b32083a3329b01e993fe2b722f10d99eafced505f7d7e4d7cae82dfb0d8308c9",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/datasets/wikibooks-educational-20261019/id_6186.json",
+      "bytes": 2972,
+      "sha256": "94761e5bc55837c6695d7ee64407cc3f44b43cd310af252207c30a032242bef4",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/datasets/wikibooks-educational-20261019/id_6404.json",
+      "bytes": 708,
+      "sha256": "c0d6606f8cd4ed2e82c1732cec198806e7544aa7d4464882cb504bd327afd2bb",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/datasets/wikibooks-educational-20261019/id_6659.json",
+      "bytes": 1713,
+      "sha256": "b7bd5544a3892f3262c65c9baf6f085a5a06855d188a58693f752fffd94e5d61",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/datasets/wikibooks-educational-20261019/id_7778.json",
+      "bytes": 616,
+      "sha256": "702dfc22b39d02287574d179b4f3c570a003286144438dc6c1f613e418c1d31a",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/datasets/wikibooks-educational-20261019/id_7779.json",
+      "bytes": 950,
+      "sha256": "122f4bc93ea86cfb8451320b6e527471d9b5bab931f1e720a3ca9126c88551f0",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/datasets/wikibooks-educational-20261019/id_9576.json",
+      "bytes": 2402,
+      "sha256": "42c4b1a9a533bdd955fc4f476b8fc67bb0652dbed74e884cee7c681b2f7e0655",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/datasets/wikibooks-educational-20261019/id_9815.json",
+      "bytes": 520,
+      "sha256": "d95c3aa60d92d530bb8e9882dab4cb3b24f2aa2ff0ce3c2e48cde889c7791d87",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/datasets/wikibooks-educational-20261019/index.json",
+      "bytes": 16213,
+      "sha256": "fa3c85f98040cd6bda05fca3325d596cbe0145c9817a064562fcfe0d2fee0284",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/datasets/wikibooks-educational-id-partial-20261019.manifest.json",
+      "bytes": 745,
+      "sha256": "3c11dbee09bdb18d0b6f0b7f5f4b680efff424ea9b7152acc9f8413ed5d7cdcc",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/datasets/wikibooks-educational-result-20261019.json",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/evaluations/probe-b-20m-10pairs.json",
+      "bytes": 24281,
+      "sha256": "5d2db81bdf655bf85e5e091574f8337ffaf01a15ec9586d8a28be2b775ef4023",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/evaluations/probe-b-50m-10pairs.json",
+      "bytes": 22481,
+      "sha256": "e9dfa9ad58b0396d8f1f97868b4904aff42fb7809c660e04c8716459bbd8d952",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/evaluations/probe-b-5m-10pairs.json",
+      "bytes": 22480,
+      "sha256": "f559931aa090037c1564334b0bb3cc655fd5b3123139d382d3d8e797a7541419",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/README.md",
+      "bytes": 6557,
+      "sha256": "701857b536be12e644c3c8123e230fb35919956ecc7c644a97f96ab7b7d798ae",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/reports/v10-audit-20261019.md",
+      "bytes": 13955,
+      "sha256": "2412bd7bd7b73fb80ae4a492c915ca39ab02738578e330da0114179485fa6602",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/reports/v10b-corpus-readiness-20261019.md",
+      "bytes": 15584,
+      "sha256": "b24e894734b21a46acd87d059a0bbae5eab7995135b6e04a99f104c1de16c693",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/reports/v10b-quality-d-20261019.json",
+      "bytes": 4588,
+      "sha256": "ecdfaf0d181e21ae82d2d214b7f667af404bd18f865c2b1e70bade2163f41b96",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/reports/v10b-quality-e-20261019.json",
+      "bytes": 4587,
+      "sha256": "17701c4b8623c99f2f9386aaaa461b61bc37431fb67e4b862f3ce06ae714a458",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/src/__init__.py",
+      "bytes": 51,
+      "sha256": "ed4cfe6fdbfc81f2038b02fe2c499698bc48256e4dc33b5b0f42319b0fe73ac1",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/src/acquire_chunks.py",
+      "bytes": 5117,
+      "sha256": "dc8587313c08f8776836e06336273df62a419b96ce27877cbea5f74904b88fd4",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/src/acquire_wikibooks.py",
+      "bytes": 12574,
+      "sha256": "d782a260099427ec702513fd42c42788c3cd0a08be2bb2ee2d9bb8cfe22716d7",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/src/acquire.py",
+      "bytes": 8010,
+      "sha256": "27e752ac3df533b9a0b6bb300b07159c94c3bb28618eb72f071ea0ddb136e8cb",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/src/benchmark_readiness.py",
+      "bytes": 3363,
+      "sha256": "e308caea05d3415967bd804282cade0522a7ffeddc6ad2f0208dfa16a71f756d",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/src/corpus.py",
+      "bytes": 15544,
+      "sha256": "204ec38cf8d2487bdeebd292ec3efd654e9d342f80714291023b61c18c551916",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/src/evaluate_probe.py",
+      "bytes": 4576,
+      "sha256": "81ed6f7c781c489049db812dfa006ab3821c6bc1784eeec731fdbf2308afdc79",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/src/inference.py",
+      "bytes": 1576,
+      "sha256": "783a1b5adb8a3509c3041538426fed3d691bab6d3aff3cf09532e7ad0b77e960",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/src/merge_slices.py",
+      "bytes": 3045,
+      "sha256": "6d9f44f0f6e565b43f0f759f02a5bfa4758c516050fed1027833b3064b6429cb",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/src/quality_audit.py",
+      "bytes": 3311,
+      "sha256": "61fca9eb3e313c0645e7257ba0cccd77ed69b78e156ea4c662e67d748bbf09cb",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/src/readiness.py",
+      "bytes": 6426,
+      "sha256": "617acf814b3840676e6a55dd62ad9f12a06309dca666792ce6d5b32c8b85b2b2",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/src/study_b_probe.py",
+      "bytes": 348,
+      "sha256": "aa4873cf4d311c8e3379d6b991c11a94e12f62fcafb0679f1dba7e89535db05b",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/src/study.py",
+      "bytes": 16527,
+      "sha256": "41ae3d99d7f6fc2c76e372604eada2c6795534ac0d59005d9dc9476c03490c69",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/tests/test_acquire_chunks.py",
+      "bytes": 3449,
+      "sha256": "581b9cd3a498b4a27b8e6a1613b45a73adad6ab69aabecd9dab6ecc31356973e",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/tests/test_acquire_wikibooks.py",
+      "bytes": 1969,
+      "sha256": "61a4c6caa3883b7c12937f19d195c614c6d52b10b5bcc061748dfe13f14285b2",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/tests/test_acquire.py",
+      "bytes": 3812,
+      "sha256": "8eec6f00b71be4d9c8e4e2644ddef6e199dc9735a184f2ad28bfb73321bdb949",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/tests/test_corpus.py",
+      "bytes": 4807,
+      "sha256": "7e84324946e1e6659881133bd97586099b0b291163e7eb5e5157ca683cfe73d2",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/tests/test_inference.py",
+      "bytes": 1032,
+      "sha256": "389ed4057a43482ee3c2425a73bdf507169eed6e71f250ba2882f81ae107f759",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/tests/test_merge_slices.py",
+      "bytes": 1747,
+      "sha256": "e194e2753954ba535bcef9a12a93b260e65d49341e20b28a5b5a35a00013a69b",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/tests/test_readiness.py",
+      "bytes": 1956,
+      "sha256": "3d207c9e1889bea0a054fb58c4a635504fba31469b08ca491862dc670b72f798",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/README.md",
+      "bytes": 2541,
+      "sha256": "a1aeb819053a32000d9a5f1cdb12b86808ce97c0d9896aba2f755edcef17bb2b",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/registry/models.json",
+      "bytes": 6849,
+      "sha256": "fa9f59434ea875ba30013c18441688678463188f64399c5bc851adb04c76c831",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/reports/v05-cycle-20261013-a.md",
+      "bytes": 6784,
+      "sha256": "236403497c8981596190fcb62af019c0bd9400923d6dd3ae6c4096645294f7cc",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/reports/v06-grounded-20261013-a.md",
+      "bytes": 10466,
+      "sha256": "338e6aae54fb52c118a8b4b0e19677fb87ad6e63a2778642193923b836416f00",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/reports/v07-question-grounding-20261015-b-draft.md",
+      "bytes": 8560,
+      "sha256": "fa11304564096f0e1b7a1b4e054f45bbafacec4d0e2af828cb28abdf234f18ab",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/reports/v07-question-grounding-20261015-b.md",
+      "bytes": 13381,
+      "sha256": "a199ec4e93e16e3325a0e61e4abb614e496fbeba05ebc92e6d40893316eb9a75",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/reports/v08-contrastive-20261015-a.md",
+      "bytes": 11572,
+      "sha256": "af7f182f28527bd8479326e091129af09fd6ae38ac7095db159bc1c2b470068c",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/scaling_v09/benchmarks/budget.json",
+      "bytes": 1787,
+      "sha256": "a8f4a16b29b1c6d753c25c1e4c9ec3612461646b9ca9bff0551f18d3ddbf5a4e",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/scaling_v09/benchmarks/final_integrity.json",
+      "bytes": 469,
+      "sha256": "a792ee40aceb581d4400190226de7ad1caabc56c8d60db7633ba1034a35bc6b8",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/scaling_v09/benchmarks/probes.json",
+      "bytes": 8559,
+      "sha256": "c8c9f03a95cb0e54823b5e1740b66b628f95d02d04bb3b415b0656d2c42865de",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/scaling_v09/checkpoints/v09-scaling-20261015-a-5m/latest.json",
+      "bytes": 56,
+      "sha256": "8e7d67df0fd0ebd0f9a47adc8dd1dce174592a5a87e4123dea8eb66a73366700",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/scaling_v09/checkpoints/v09-scaling-20261015-a-5m/summary.json",
+      "bytes": 1460,
+      "sha256": "f646d09165b844ddaf5b70c77983bc0c2f1b13798213353daf2f21e06a3a4d00",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/scaling_v09/checkpoints/v09-scaling-20261015-a-balanced-20m/latest.json",
+      "bytes": 56,
+      "sha256": "8e7d67df0fd0ebd0f9a47adc8dd1dce174592a5a87e4123dea8eb66a73366700",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/scaling_v09/checkpoints/v09-scaling-20261015-a-balanced-20m/summary.json",
+      "bytes": 1558,
+      "sha256": "d535df252a3053a9ab6edc3297d5409c0fcd314d69d07368f6c9f58bc93ed885",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/scaling_v09/checkpoints/v09-scaling-20261015-a-balanced-50m/latest.json",
+      "bytes": 56,
+      "sha256": "8e7d67df0fd0ebd0f9a47adc8dd1dce174592a5a87e4123dea8eb66a73366700",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/scaling_v09/checkpoints/v09-scaling-20261015-a-balanced-50m/summary.json",
+      "bytes": 1562,
+      "sha256": "39404a2136036a6d1254fb53fded573f712a0085876c99fa966f1ee757a2b235",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/scaling_v09/checkpoints/v09-scaling-20261015-a-balanced-5m/latest.json",
+      "bytes": 56,
+      "sha256": "8e7d67df0fd0ebd0f9a47adc8dd1dce174592a5a87e4123dea8eb66a73366700",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/scaling_v09/checkpoints/v09-scaling-20261015-a-balanced-5m/summary.json",
+      "bytes": 1554,
+      "sha256": "eaca504c7bdb9b7898456b4f0785e12504269d3d9d713c1ba7dc424cd7485af4",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/scaling_v09/checkpoints/v09-scaling-20261015-a-resume-check/latest.json",
+      "bytes": 56,
+      "sha256": "8e7d67df0fd0ebd0f9a47adc8dd1dce174592a5a87e4123dea8eb66a73366700",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/scaling_v09/checkpoints/v09-scaling-20261015-a-resume-check/summary_before_resume_000002.json",
+      "bytes": 1550,
+      "sha256": "5e7a4e60f5f1d827798b708af20eba20e5fb929a1b6947119eba6c8fb7b6d4d4",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/scaling_v09/checkpoints/v09-scaling-20261015-a-resume-check/summary.json",
+      "bytes": 1556,
+      "sha256": "b91b9c361da1032a23b1adb51605b3597c5c2add0fc8986adf401eee8660463b",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/scaling_v09/configs/study.yaml",
+      "bytes": 814,
+      "sha256": "f0bb2ef0dde957582dd4569f01ec7dafb6d874e5e6f468b8405c573de0215a46",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/scaling_v09/datasets/balanced_schedule.json",
+      "bytes": 525,
+      "sha256": "56f93b867b1b1ce392d630dd26859b20b19d40481ddea5d8be9830cf5da8844c",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/scaling_v09/datasets/context_v09/manifest.json",
+      "bytes": 6247,
+      "sha256": "d1353e99910f7196d83ec1d74f9afe462a5a7af18ea4eabf5ca47191c3f17918",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/scaling_v09/datasets/context_v09/pair_manifest.json",
+      "bytes": 1575,
+      "sha256": "584d55b2053e8a5447421f9eb639fc315bd7887ec088d8d19c0200f339b00052",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/scaling_v09/datasets/CORPUS_NEXT.md",
+      "bytes": 2209,
+      "sha256": "c682c0c06aafc71252055659566d2ed9f0e7646b1d7b036b271757f48fa72c8b",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/scaling_v09/datasets/frozen.json",
+      "bytes": 1852,
+      "sha256": "8e3aa5368a23a0a16253e1bdf23975af3bad2048500f723a7cc8af768bbdfedb",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/scaling_v09/evaluations/20m/prose_test.json",
+      "bytes": 338,
+      "sha256": "ef6fa4beb22b76a40ee10ba8f092f70f3094acd6afb3e2a6411ed898c3004167",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/scaling_v09/evaluations/20m/summary.json",
+      "bytes": 5375,
+      "sha256": "c89abce39520783aade4e9bf4551ff8b55eb8be03a3948b6676016687c15853c",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/scaling_v09/evaluations/20m/validation_free.json",
+      "bytes": 761183,
+      "sha256": "e556c1036a052e1538e6d4595a108bf78c5d2ef4f9067653cd594e2c331e8190",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/scaling_v09/evaluations/20m/validation_rank.json",
+      "bytes": 98419,
+      "sha256": "bf9f30107e3d420aadf3ffabab5439b883008bd0ed42182c6ed20371b9747c56",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/scaling_v09/evaluations/50m/prose_test.json",
+      "bytes": 340,
+      "sha256": "f6b1fe24dfc984f8b7002e0bb47b34039478374ada8b8683ed7521301f55b4e1",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/scaling_v09/evaluations/50m/summary.json",
+      "bytes": 5382,
+      "sha256": "e5352e03d5dd136b356a122c33c119744dcd20c33781b931da044df17e5f6c93",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/scaling_v09/evaluations/50m/validation_free.json",
+      "bytes": 739155,
+      "sha256": "8c000cb1717248bd6c91fd9429c238012ee5bc52b5771e7eac16d62203297017",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/scaling_v09/evaluations/50m/validation_rank.json",
+      "bytes": 98454,
+      "sha256": "a99699938f072bc57cefa81db33defa82457da3cdc180b398f7a6d25f0129827",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/scaling_v09/evaluations/5m/prose_test.json",
+      "bytes": 337,
+      "sha256": "c15acac7ef6f54e94c2d831a791221272749f36909d127d22ec2d7fd425e3936",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/scaling_v09/evaluations/5m/summary.json",
+      "bytes": 5324,
+      "sha256": "5c6060a191a686b0cfe68eafbeb80ba3b4fabf8c0c42dca31575a369c863c158",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/scaling_v09/evaluations/5m/validation_free.json",
+      "bytes": 756144,
+      "sha256": "1987edc55aef1cba18b624978fa86e74c6fcc7beeed5b39acd71b73bf9923e9c",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/scaling_v09/evaluations/5m/validation_rank.json",
+      "bytes": 98382,
+      "sha256": "2677aeeac81c5821e8bc0c92678d3d6a8010a0961a035d0538913ba5ff740ce5",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/scaling_v09/evaluations/selection.json",
+      "bytes": 684,
+      "sha256": "004065bb66c6d6255419fe4ad9c589b11d263a04be2e75f4b9292a7461f52ca7",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/scaling_v09/README.md",
+      "bytes": 3223,
+      "sha256": "a33562e8258f7fa46353a4f31565a484a30e9ab7e5b69dc54b24f5b06e9e8f5f",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/scaling_v09/reports/v09-scaling-20261015-a.md",
+      "bytes": 9205,
+      "sha256": "4fcb1c0108b2f33ee9e6e7d69492d7242b4a5d8fe978d74d3ce71ec8dbdb1e92",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/scaling_v09/src/__init__.py",
+      "bytes": 48,
+      "sha256": "be04c20aff198a6b3611f53d868c8fa270a057da6bc9781ab5181a2325b2f298",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/scaling_v09/src/audit.py",
+      "bytes": 2310,
+      "sha256": "dd5f4d9be9a29969a7e51e4d18955eb5c59d6feb20ee0c8acc299e462dc7ffed",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/scaling_v09/src/bench_all.py",
+      "bytes": 1217,
+      "sha256": "d87b49d5b4ae891ede8f3e312d51ca2f5b0721861401e4b63349c4c732df2de8",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/scaling_v09/src/evaluate.py",
+      "bytes": 4026,
+      "sha256": "5f9c14925d62241d3fd16c4577490e4ed506622f70426d56118882a80e14ee0d",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/scaling_v09/src/report.py",
+      "bytes": 13663,
+      "sha256": "292a58910a1b4f6b76e8a2f19903db8c65b9eddaf217d2458e8b8797e807b85d",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/scaling_v09/src/select.py",
+      "bytes": 2913,
+      "sha256": "3aec836059a0625a50ef2f6c4bac5f9e02165b1d24f272c3dd3da2009b3761fa",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/scaling_v09/src/study.py",
+      "bytes": 24277,
+      "sha256": "fd4fe75c07c9b892ff3a7404f894f524456c7d51330d7b1ec2cbb0284642bdfc",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/scaling_v09/tests/test_scaling.py",
+      "bytes": 6543,
+      "sha256": "3ab4a8cc0a1e9a8a1f1e1cb505d0369f24cdd4d56404c0d176f541ca1490af37",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/src/__init__.py",
+      "bytes": 74,
+      "sha256": "212d88196829d7bb7c7afad630767f99bebdec95a46b1c0745cc2a2bff744904",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/src/common.py",
+      "bytes": 1799,
+      "sha256": "855392b6589d9a734f734f8dde01ab3fb4f2de2c39a4d11cb996e0e3cf022482",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/src/dataset_generator.py",
+      "bytes": 10646,
+      "sha256": "38912f58051c631999c61c72decb4ddc245dfce31fc0186f0b83b871bd7ac5bd",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/src/dataset_registry.py",
+      "bytes": 1931,
+      "sha256": "389163e7facff52ab5130ef85a5642d1be9a371dbf450f553beb52662eac40bc",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/src/dataset_verifier.py",
+      "bytes": 5233,
+      "sha256": "6289b0816c82c4b6b2005d8fe41e0bf0c06e8a4992ec9348d28d13a2bd5013fa",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/src/evaluator.py",
+      "bytes": 6333,
+      "sha256": "22bec6e35cef378dc51904752dd42750353227c4d633f6d67b3a961557048434",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/src/evolution.py",
+      "bytes": 819,
+      "sha256": "2807a03bc02515b03bfc44d1ecf75e943bcdf5e9337d16c645763791d15d4bc2",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/src/model_registry.py",
+      "bytes": 2572,
+      "sha256": "4729fa8e3a36698e3db13b2b395c9bcdd438c5e2c1612f98965ec57f497255a7",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/src/promotion.py",
+      "bytes": 2656,
+      "sha256": "77e8e3d305869dff04789da639b3ee9fce486f50bdc31e5a7af3ff0cf89e6453",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/src/student_adapter.py",
+      "bytes": 10431,
+      "sha256": "002f77c66f237759fe567584802848602538004cc6d8b7e57e6abb1631fd4b94",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/src/teacher_client.py",
+      "bytes": 5033,
+      "sha256": "e04e755c86841008a0d89c507252479669690898ff437b45130d983764af5b5d",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/src/trainer_controller.py",
+      "bytes": 12135,
+      "sha256": "9e16f18ef7ad664632ac5fade798f702deb9b01b733e4df097912b76fc38f091",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/src/v06_data.py",
+      "bytes": 11704,
+      "sha256": "1bb7e678b01113d8f8c028a5b980c5e4fec8c5e4b4f810d594038a8bb891a759",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/src/v06_eval.py",
+      "bytes": 7985,
+      "sha256": "ef23a652eb0c2a246920fda2a9a4c203595f2d47ac38885b20c1e209f0ade7d4",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/src/v06_question_probe.py",
+      "bytes": 3208,
+      "sha256": "ea2d955599ac3ee3c4b6356713d2800fcc19fa124f55736d9c1ac9c0f24d3571",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/src/v06_run.py",
+      "bytes": 11018,
+      "sha256": "2e556f5389717b3ef4ee5087750955efae581c97ba39b965845f6af008c1cb11",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/src/v06_teacher.py",
+      "bytes": 3872,
+      "sha256": "087a75ba86fa70a4a36e050a82c7218204ceade4e5da2fb42019523a68ee7c94",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/src/v06_train.py",
+      "bytes": 9192,
+      "sha256": "4c5cab2195bb7dd6b17f6ac92a7342e4522e7a8f7c5769ec7ab758371651b19e",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/src/v07_data.py",
+      "bytes": 12722,
+      "sha256": "e38f8f65f3b409ead8ecd0c3048ec41497dcaaf468b4ba5ddf7d2898b70216f3",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/src/v07_eval.py",
+      "bytes": 7163,
+      "sha256": "4852e755a806cea23f8d31b92f7873d9071ee2851118b2a2ebb1eb40167b0e4a",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/src/v07_exact_audit.py",
+      "bytes": 1530,
+      "sha256": "d54e091bb90364b10109de31b9319493d9658c8b28b89992f0207baed7724d43",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/src/v07_pair_audit.py",
+      "bytes": 1645,
+      "sha256": "694ea752ab4eeb54dcbb8365c7e01b8e602b0ea994f591feca4648f34b858d34",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/src/v07_pair_coverage.py",
+      "bytes": 1414,
+      "sha256": "7fae2c5c2650c5ef8d20c08af6477d624f027c00317c35c005c366febbb46bfb",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/src/v07_report.py",
+      "bytes": 15466,
+      "sha256": "5a80363854097e556823cde8e84804834ddae64915bc33ee0327c4bcb04c4331",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/src/v07_run.py",
+      "bytes": 10783,
+      "sha256": "7053d6aca6ef72ca06c6f576a2bb86695883c2a25accdec9a273db2c99d4c337",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/src/v07_selection.py",
+      "bytes": 4084,
+      "sha256": "ef465cc4e894ad7f434453ed22d17225d4b2a29a935b8e62017381429a38be98",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/src/v07_teacher.py",
+      "bytes": 4194,
+      "sha256": "7322bfa13a05bdcd7731e482b51de58cc99700801e61bfba47e704bdeb387b62",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/src/v07_train.py",
+      "bytes": 2194,
+      "sha256": "82c6f53e107ecac6b1dc4e968028889d0dd5a55e80aeff7a8dbaa4f8e9cf3e01",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/src/v08_contrast.py",
+      "bytes": 1310,
+      "sha256": "7357406fa468f1c4e31eda36dc580277846d4672374cfc4a79a69d09f295b578",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/src/v08_data.py",
+      "bytes": 5106,
+      "sha256": "ca50ca1c0103fe7d9997bdad9928168a4f97951060ea9746f0b4e7edf8219fa3",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/src/v08_eval.py",
+      "bytes": 3325,
+      "sha256": "eb66718a4e49f2d80c58ceaf3df93afb15ea2ac43f50f404592c4c0f1e3738ef",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/src/v08_language_audit.py",
+      "bytes": 3366,
+      "sha256": "3481dacaf83dd83d4553632a7b8d077548aeffe5a507f134356d7638ceb1aec5",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/src/v08_output_audit.py",
+      "bytes": 2472,
+      "sha256": "71549c5bbd6d5720e8ba4363368f7aa323b4a5ef65e17bdcd082123c4da5cccc",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/src/v08_report.py",
+      "bytes": 16493,
+      "sha256": "4dce141602d155738c36e18efe717f543ecc560c3c67d0e5e64bf419871f0b0b",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/src/v08_run.py",
+      "bytes": 10710,
+      "sha256": "a3a7ef636b5659fca33938305d751d837511258a7c2d7929725ba27228e0dbd1",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/src/v08_sampler.py",
+      "bytes": 3076,
+      "sha256": "4ae07a958979b75d687a637c08caf6db7a07116a6ccaf27879151697dd12cc10",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/src/v08_selection.py",
+      "bytes": 4442,
+      "sha256": "2b12ed9fcfb336ddb9238740abc736199bb41ec82468633cab76d25d53e0eb80",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/src/v08_train.py",
+      "bytes": 9836,
+      "sha256": "d67a5c7c2662f435e11915757311d602451a59f944b50fa12128fcca3058935b",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/tests/test_evolution.py",
+      "bytes": 6833,
+      "sha256": "6b211f80ee5882176071421830dbc5164a9f5ae5b2eaf7afa29d0d8acd1a6a5e",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/tests/test_v06.py",
+      "bytes": 6382,
+      "sha256": "ed88a8a11444518735d9a7188ec6b7c3adb6f8323eb6060fd5828c3fcc215826",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/tests/test_v07.py",
+      "bytes": 8537,
+      "sha256": "cdf77e006efb5e2380b69acbec618a8f9c0ce4d36becaf5da12faa43d10ca243",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/evolution/tests/test_v08.py",
+      "bytes": 8177,
+      "sha256": "beede32b57b615d6fa2d166d424081ae33a5df7e53a86159a496ca661cdba220",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/maximum-freedom-v1/compatibility-4b/run-20261011T133337Z/paired_results.json",
+      "bytes": 9957,
+      "sha256": "45809db7fec795637d6ac093cd2c1f05b7a2638da2473e4627928eb99eb12317",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/maximum-freedom-v1/README.md",
+      "bytes": 8294,
+      "sha256": "c47bd4d869de75b890695b3d9fabe62fa32aea1b3ee906dd36dbd336176bef58",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/maximum-freedom-v1/request_path.json",
+      "bytes": 11597,
+      "sha256": "dfb5bb81f9afa08240e019fe76eea2f8a087a357770804e8a3c3313ce37e8ef2",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/maximum-freedom-v1/runs/run-20261011T132642Z/blinded_review.md",
+      "bytes": 35488,
+      "sha256": "034aa6f6a4b521438880400026ece1ff1992a1bb0c4fc190592729df813ca419",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/maximum-freedom-v1/runs/run-20261011T132642Z/human_review.json",
+      "bytes": 3923,
+      "sha256": "082f7c312eaf01a961f541fed0ee30106354bd092f4fc8fb93c4700b7cd76482",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/maximum-freedom-v1/runs/run-20261011T132642Z/paired_results.json",
+      "bytes": 158791,
+      "sha256": "65622d00772469e87e4b9624bcf6a76e7eae528f843b84abcb1becda3435dbcc",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/maximum-freedom-v1/runs/run-20261011T132642Z/review_key.json",
+      "bytes": 1760,
+      "sha256": "f7a903d2d5fedd6629e150201943ea5f9d1ac09e362f8542b431572b01a5f795",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/maximum-freedom-v1/runs/run-20261011T132642Z/review_summary.json",
+      "bytes": 2025,
+      "sha256": "d96d31fa531eed7b0633dc2b774669329dc2f33768dbace55029a985c7a406b8",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/configs/tiny_10m.yaml",
+      "bytes": 335,
+      "sha256": "9b974eaec12bc5aeaa70f029209523a595298e81aa67ff9478a7eacffa38124b",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/configs/tiny_1m.yaml",
+      "bytes": 332,
+      "sha256": "ba37f9da480e1b8f59764807168b72fe6533db011a59f53f8547698512e18383",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/configs/tiny_5m.yaml",
+      "bytes": 334,
+      "sha256": "8571eb21487135735c7576c1cbe7f2697c7b3002625d59957e1ed5d39811f489",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/configs/v02_1m_pilot.yaml",
+      "bytes": 346,
+      "sha256": "33315aab53994c1839e4ea193d700dff5e16cc5d14cf23896eb9728af920ccb3",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/configs/v03_5m.yaml",
+      "bytes": 341,
+      "sha256": "1034fa52477be110a5deb2ddc023f3ae4e40e6164aca692373045600ca6dbd8f",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/configs/v03_control.yaml",
+      "bytes": 345,
+      "sha256": "be62fd7446b1ae382db8c5dae49cd30eb3b9183ed703d6d9ec5f680336183b96",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/docs/ARCHITECTURE.md",
+      "bytes": 2189,
+      "sha256": "c88490a9cc499be21b7fb2fbb27b0de240184df358bae57e45fbdee762c1b58e",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/docs/BENCHMARKS.md",
+      "bytes": 5952,
+      "sha256": "7ed0675a7decf7afb38f815e58b38040dcb2b8165c2224176c1a57fd1550e9d6",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/docs/ROADMAP.md",
+      "bytes": 1433,
+      "sha256": "7370837ef0ce3c12a229c1aad280e4bb285475ef8d3abf4837b71e8f5c5408f2",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/docs/TRAINING.md",
+      "bytes": 3278,
+      "sha256": "89d7884a6164bba5ce822d8400bd3800ac81d1fb0aaaf22ef60c118e3fb5621a",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/docs/V02.md",
+      "bytes": 10846,
+      "sha256": "0f964a81bffb17bcbc33cb0f8df91949ac44082caf4ff735aa2b58ad591833e3",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/docs/V03.md",
+      "bytes": 13012,
+      "sha256": "b3ed226eb55f7a12550a52bac5414343452abffe130c0655c57ebfb6a1b43c6c",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/docs/V04.md",
+      "bytes": 13130,
+      "sha256": "85795ba3a889540c95694d3eea4aaa6dc7f14e7bd6ca5914e9bf576ce4eb4f21",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/README.md",
+      "bytes": 5533,
+      "sha256": "5865aebacebe30c86ecf36a3e98758e94e971357d5d7738b0674ed233c038757",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/requirements.txt",
+      "bytes": 153,
+      "sha256": "2809b94f4d7779e018dd11fab5afb517c924c4c014cda18c52196a0f1e71c513",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/results/runs/alice-smoke-audit-20261012/benchmark.json",
+      "bytes": 3457,
+      "sha256": "a769cb70828b13ccf4203f1505ed402968a0f1d4a92b937aa94964bb549b1793",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/results/runs/alice-smoke-audit-20261012/evaluation.json",
+      "bytes": 5773,
+      "sha256": "8c8cd1e3771c5ab068b7a6a10d11ace26fa765918e36a757e893b500a3ca629c",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/results/runs/alice-smoke-audit-20261012/latest.json",
+      "bytes": 55,
+      "sha256": "080b172a79379ce47256faafe66a991d5595ec0c4330770d09e25ac1d66e8c36",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/results/runs/alice-smoke-audit-20261012/summary.json",
+      "bytes": 1517,
+      "sha256": "5729521b3081e6b9a941b9765d70b3dce75c7963831bdc0989ee8ea1c1896367",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/results/runs/alice-smoke-v1/benchmark.json",
+      "bytes": 3445,
+      "sha256": "7cbc7adda643e520843bd2bb16578087973ed4c0442973de09acf6da398fd7be",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/results/runs/alice-smoke-v1/evaluation.json",
+      "bytes": 5763,
+      "sha256": "4be0704353dcf189d432f8ce80abd5be8dcd05979b7835b778fbbf90b1bffb3c",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/results/runs/alice-smoke-v1/latest.json",
+      "bytes": 55,
+      "sha256": "080b172a79379ce47256faafe66a991d5595ec0c4330770d09e25ac1d66e8c36",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/results/runs/alice-smoke-v1/summary.json",
+      "bytes": 1492,
+      "sha256": "3b7614563c24b08114a60f79f5d5277ecb9ebb7d6f0bed4eac355a7239d40c22",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/results/runs/synthetic-5m-probe-v1/latest.json",
+      "bytes": 54,
+      "sha256": "ccfbb1a01e307c8528ca2246f8d6ebecf700ee06674d516cf5f0c08a9575afc4",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/results/runs/synthetic-5m-probe-v1/summary.json",
+      "bytes": 1504,
+      "sha256": "3258a8c825163c20219a5d56f8a589a833d290f9ee80bba3c94f90176a5b9d9e",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/results/runs/synthetic-benchmark-audit-20261012/benchmark.json",
+      "bytes": 3200,
+      "sha256": "8244bb6e20a52ab82f734a9a0abb6bc2c4277b2646e77796d6b08a199e11c38a",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/results/runs/synthetic-benchmark-audit-20261012/latest.json",
+      "bytes": 55,
+      "sha256": "c177fad6d7f6df05b953d1d8753c0a774ea6a83933ccac55182985338a7d1c11",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/results/runs/synthetic-benchmark-audit-20261012/summary.json",
+      "bytes": 1534,
+      "sha256": "c32a1a42a1a907ea5fdbdfafd4a129be71caea88f67994cc73afc75c9cd6b878",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/results/runs/synthetic-benchmark-v1/benchmark.json",
+      "bytes": 3191,
+      "sha256": "ce803df6443434e80a948a25c3f0b1547cc1c858a3272c09735b124f21c787f5",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/results/runs/synthetic-benchmark-v1/latest.json",
+      "bytes": 55,
+      "sha256": "c177fad6d7f6df05b953d1d8753c0a774ea6a83933ccac55182985338a7d1c11",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/results/runs/synthetic-benchmark-v1/summary.json",
+      "bytes": 1509,
+      "sha256": "86d2f6d673717b4db4d1eb9c88fdfc4d07740ebd6b1c2258111b5625983984b8",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/results/runs/synthetic-overfit-audit-20261012/latest.json",
+      "bytes": 55,
+      "sha256": "98ec92d5df3b5486863a2001406710e1832a6cb38cedad0783711f10616398d0",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/results/runs/synthetic-overfit-audit-20261012/overfit_check.json",
+      "bytes": 498,
+      "sha256": "8b8a10e84c6b4d94ab64f67a3db331138236410ad9a2d0f7f55bd25fa1151d9f",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/results/runs/synthetic-overfit-audit-20261012/summary.json",
+      "bytes": 1527,
+      "sha256": "7372d241b2348bf62760dbfbe96bebc59e6c0a1ed7a7855dbd061d1210702cb0",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/results/runs/synthetic-overfit-v1/latest.json",
+      "bytes": 55,
+      "sha256": "98ec92d5df3b5486863a2001406710e1832a6cb38cedad0783711f10616398d0",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/results/runs/synthetic-overfit-v1/overfit_check.json",
+      "bytes": 486,
+      "sha256": "50d26e0ec0988fbf1f90ecfe583e7619cff1fde39e07dae093385c52deaec274",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/results/runs/synthetic-overfit-v1/summary.json",
+      "bytes": 1505,
+      "sha256": "435ba6a644a33cb91362cc099a9a33a3d60c5d48fe07a08a831ceca466c7fe2f",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/results/runs/v02-5m-20step-feasibility-20261012/latest.json",
+      "bytes": 55,
+      "sha256": "3d389980b25887ceeb19cad04f53208abe8ab1c63607ad5eec33ba80dad0eb03",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/results/runs/v02-5m-20step-feasibility-20261012/summary.json",
+      "bytes": 1558,
+      "sha256": "e8d5e0275a2c80eb7f98975da38863c7814783aa29d8c58c304f8bd0351c3310",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/results/runs/v02-books-pilot-20261012/latest.json",
+      "bytes": 56,
+      "sha256": "d32c8a3b6faba98e2d3a4c5bbeae6ffb617fd3814d2c608a79dc18c8fc2ddd32",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/results/runs/v02-books-pilot-20261012/summary.json",
+      "bytes": 1924,
+      "sha256": "6b9e6bb815a7207159033cceaf82dcbd22a7e7a0936811278298a98377370c06",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/results/runs/v02-dialogue-dedup-pilot-20261012/latest.json",
+      "bytes": 56,
+      "sha256": "d32c8a3b6faba98e2d3a4c5bbeae6ffb617fd3814d2c608a79dc18c8fc2ddd32",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/results/runs/v02-dialogue-dedup-pilot-20261012/summary.json",
+      "bytes": 974,
+      "sha256": "97fa625cfd3946529f11a07e06130837d7b21745b237741c17dc7568914853d4",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/results/runs/v02-dialogue-pilot-20261012/latest.json",
+      "bytes": 56,
+      "sha256": "d32c8a3b6faba98e2d3a4c5bbeae6ffb617fd3814d2c608a79dc18c8fc2ddd32",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/results/runs/v02-dialogue-pilot-20261012/summary.json",
+      "bytes": 968,
+      "sha256": "2ab8c0c302bc9f20a26e15e406d514b053702cf98a219552d1dda37cedeaf44d",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/results/runs/v03-miracl-5m-20261012/latest.json",
+      "bytes": 56,
+      "sha256": "d5b088db2b491994a962d78c379e9f154b08dfeded6e9edcc0534850eade3305",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/results/runs/v03-miracl-5m-20261012/summary_step_000010.json",
+      "bytes": 2184,
+      "sha256": "606e734a07d77d0f7b996eea2910140272d506d9ee6b3a91b480d65332c76dcb",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/results/runs/v03-miracl-5m-20261012/summary.json",
+      "bytes": 2186,
+      "sha256": "d4993e5c2637352c123958de19e02fc6d9ff002a1f520ed8443d9bc1452e3631",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/results/runs/v03-miracl-control-20261012/latest.json",
+      "bytes": 56,
+      "sha256": "d5b088db2b491994a962d78c379e9f154b08dfeded6e9edcc0534850eade3305",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/results/runs/v03-miracl-control-20261012/summary_step_000010.json",
+      "bytes": 2199,
+      "sha256": "883a8488fc0137e2d6cce8537502bff39f87217512565ad6e519ce78e76c1d06",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/results/runs/v03-miracl-control-20261012/summary.json",
+      "bytes": 2204,
+      "sha256": "a8e37f43c53e0ea562d4d6569486848de57b77bbf9ac0dc913cfe74ed869f013",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/results/runs/v04-pretrained-500-20261012-c/latest.json",
+      "bytes": 56,
+      "sha256": "c000812f413e22a3ab6cad0ff13e07c4e10fc47640f266420de535ce7968ef88",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/results/runs/v04-pretrained-500-20261012-c/summary.json",
+      "bytes": 7972,
+      "sha256": "16bb291e65fe2cd3e73bab1e9462ede5c37b3702c1bdd10f71ccea579ba96a2a",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/results/runs/v04-random-500-20261012-c/latest.json",
+      "bytes": 56,
+      "sha256": "c000812f413e22a3ab6cad0ff13e07c4e10fc47640f266420de535ce7968ef88",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/results/runs/v04-random-500-20261012-c/summary.json",
+      "bytes": 7973,
+      "sha256": "41d590972d0f319a4fbe1a93e8ec2f7ac6b81fbfb71629a25a3b961a1fa788a5",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/results/runs/v04-tiny-overfit-20261012-a/latest.json",
+      "bytes": 56,
+      "sha256": "3905cf554e3aebec7fb4342d2d36dde8d115d7284371b1b7ec50ed698f4d2a98",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/results/runs/v04-tiny-overfit-20261012-a/summary.json",
+      "bytes": 4112,
+      "sha256": "adbaeb0315fb95c7d09f9666679074b23a55ee5a7d955d57bbbeb6f1e7076ca0",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/results/v02_baseline_20261012.json",
+      "bytes": 60661,
+      "sha256": "58be646f45e3ae6fb33de8c418f11d0ba7c40a18c0f9f609aa8685bce4f16d52",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/results/v02_books_baseline_eval.json",
+      "bytes": 5789,
+      "sha256": "f54eb26b8f6cca4540cd5edd96699ee60e114f904283d30a8e8a5de791841eef",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/results/v02_books_pilot_benchmark.json",
+      "bytes": 3383,
+      "sha256": "98018613935b60c221ae893da7de5364c86025ab5e742334c71ac97ebefa4d2c",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/results/v02_books_pilot_eval.json",
+      "bytes": 5715,
+      "sha256": "203f2f609fbfe83e4986dcabaeb1943ab141ea2b723b4a2e2cee65a3960910c0",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/results/v02_context_128_probe.json",
+      "bytes": 394,
+      "sha256": "95a4bbe449d87cfb8e315384776181df1052e0f5f5a13ded9e5d882f6649d18b",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/results/v02_context_256_probe.json",
+      "bytes": 394,
+      "sha256": "b9e8a18a11c6d74e67bd7b6096e556a27af0ceef75fc857583796ef3ec249787",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/results/v02_dedup_dialogue_sft_eval.json",
+      "bytes": 762,
+      "sha256": "5f75b01f14978b4a1c6b7b934dabc90ed74a3ba44e25fad8e5a2bee36523feba",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/results/v02_dedup_dialogue_text_eval.json",
+      "bytes": 754,
+      "sha256": "f2cc3883b1c529fa21c96a976d44e8396af2a47b6c716e59a6bea8ec1aa1f212",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/results/v02_dialogue_dedup_audit.json",
+      "bytes": 243,
+      "sha256": "c5260372107e17ca766cc42087c045ccde1a8d3c51c20203b4c3fafb6b1d4764",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/results/v02_dialogue_dedup_prose_eval.json",
+      "bytes": 3479,
+      "sha256": "599f4c84759523694c08f17ba66a2e69899fd6bec79afe89b4d744d3d1a68f20",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/results/v02_dialogue_near_duplicate_audit.json",
+      "bytes": 1411,
+      "sha256": "4c5cb6a3933db07a1880ba0acd8f111e55f8d316b05d15cf115a0cf1af542a87",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/results/v02_dialogue_prose_eval.json",
+      "bytes": 3454,
+      "sha256": "0ec390edb4b072197bbf3c781bb3a5751529d3431851545aa9c015b6a68b8849",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/results/v02_dialogue_sft_eval.json",
+      "bytes": 757,
+      "sha256": "c138a406ee8a2ace02357061688dc28bc1ebf531d0782f00e35163fcfc831765",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/results/v02_dialogue_text_eval.json",
+      "bytes": 755,
+      "sha256": "c3feabe97a527cad5b24aee0a97f2f7e7e5d76958de6a767c9a7a962bc664a36",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/results/v02_pilot_quality.json",
+      "bytes": 60582,
+      "sha256": "c60c301efe55277bc0b4f1dabaf68be67edc958417413df8570c286000f525dc",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/results/v02_role_base_quality.json",
+      "bytes": 74699,
+      "sha256": "8137f1603251e9d61e1675d142bd3b0538998e0b5d59863fad38a1b89b9f3c16",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/results/v02_role_dialogue_dedup_quality.json",
+      "bytes": 76503,
+      "sha256": "b191e5b3a3b4827c067dfbe565dda1137bed09883fdeb910eb2affe0bffa2a53",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/results/v02_role_dialogue_quality.json",
+      "bytes": 76424,
+      "sha256": "90a2d8887424194720d1e85638327826b2393123d0468bab3dda23dd40404cba",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/results/v02_role_text_quality.json",
+      "bytes": 74880,
+      "sha256": "2eb62aa10acb36fb118b8d4611e3061475fcfbd79b5854d328b34443af0062c1",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/results/v03_5m_benchmark.json",
+      "bytes": 3558,
+      "sha256": "7077864e51945ea843365d2767d9fa4ae5dcf5f6abaf2f95b2dd490192836d74",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/results/v03_5m_evaluation.json",
+      "bytes": 25890,
+      "sha256": "f67b2310d3f2fe08a1ddb0868004cb8b49ca99227ef7000e3061e70a51d8970f",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/results/v03_5m_frozen104.json",
+      "bytes": 75308,
+      "sha256": "e701a6a8da6e630318f3eaa5b174d49ca58d2b930a0cd1f4c5d62efe254c822c",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/results/v03_control_benchmark.json",
+      "bytes": 3567,
+      "sha256": "09a5f485f7740ade19f5b08eb0c251faa9f130a8e384336506105eaf3b52b9b5",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/results/v03_control_evaluation.json",
+      "bytes": 26254,
+      "sha256": "e4c0c181efe86cf2b43f5f6e5d36a158c89e1200b118f3959ccc61cc45ee3dcd",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/results/v03_control_frozen104.json",
+      "bytes": 76984,
+      "sha256": "1cfa7266a93e31690750cd9c56102dafd83c8fa0be5cc4f9cda68262bef2959a",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/results/v03_v02_audit.json",
+      "bytes": 3156,
+      "sha256": "4d0e48936ead738b1824f33e616119d85d7238acdc25989f227d3a7bcb89a5a1",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/results/v04_baseline_context_20261012_a.json",
+      "bytes": 296081,
+      "sha256": "a977cabe72887a83429a39191f04e103728cd8dea2bd0e46fd4e75d630accdf6",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/results/v04_baseline_context_20261012_b.json",
+      "bytes": 295840,
+      "sha256": "880b2b93d4778a3f1a2286b5608b793013febbf28314678bdb1f360db677229d",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/results/v04_baseline_context_20261012_c.json",
+      "bytes": 298942,
+      "sha256": "f1d2a0f234d1c70cdedc54a61d215ce84d2a2c498a3269bac1bf8c3bec773bd5",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/results/v04_general_loss_20261012_c.json",
+      "bytes": 601,
+      "sha256": "33056326ceba96e90b14a172d451c55e884003433187b31296d3b88c44e0a454",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/results/v04_output_diagnostics_20261012_c.json",
+      "bytes": 1989,
+      "sha256": "4c3ccc0cc012ca051ad49c8149f6c69dfefc453d4d2853942a6986799b6ea8f6",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/results/v04_pretrained_context_20261012_c.json",
+      "bytes": 258472,
+      "sha256": "7b0b126d9a06efcd8ae60ef14a203f3ed7eb3899e9c85e0191bf7c4889326d0d",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/results/v04_pretrained_frozen104_20261012_c.json",
+      "bytes": 80595,
+      "sha256": "7633acfdec0ee425dbfaf17e0b5c7a9123f47184ed87698ab17d12ffa6a6da0d",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/results/v04_random_context_20261012_c.json",
+      "bytes": 258028,
+      "sha256": "6cd16bd47f359e14e24c12b3e12f0622edb3627ab8d9a11a0476c5bda9c2490a",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/results/v04_random_frozen104_20261012_c.json",
+      "bytes": 84128,
+      "sha256": "08a912413d867b7b8789666ecb27973657a594c8f136c0ca62fe14244d2a8fa5",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/results/v04_strict_heldout_pairs_20261012_c.json",
+      "bytes": 1712,
+      "sha256": "5bdc1badf7249ca2a0603e26864c7dcd04fc6685bd86062a4b58b7b477b12a6e",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/results/v04_tiny_overfit_check_20261012_a.json",
+      "bytes": 7669,
+      "sha256": "d193e61761add010128929e8d15aadee7f60b74186ae79aeda693045c880e538",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/src/__init__.py",
+      "bytes": 61,
+      "sha256": "a507d565f53448c0d29a6694e884b2ef702c20fd2a5183194dbb85a39ad2ea09",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/src/audit_dialogue.py",
+      "bytes": 2482,
+      "sha256": "2043a9ebb2c60f7579a7c742cc6e2060ea5a5db33ef1d8f4aeb69be7b02d65e0",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/src/audit_outputs_v04.py",
+      "bytes": 1830,
+      "sha256": "baee0e32f5e2811fe736c2ca7a57967a50d3d9eaa39b2dfa8c5c8e8b66e17479",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/src/audit_v03.py",
+      "bytes": 4373,
+      "sha256": "ac5286812c3ab1b334c935f66e1f95078f6779b0d1312f5db8d8ea8603ec5c44",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/src/benchmark.py",
+      "bytes": 2713,
+      "sha256": "95adbc1eeb1dd6868b26770bcb3e654f537118f0b8bd07e8f938351ff06adbd4",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/src/checkpoint.py",
+      "bytes": 2650,
+      "sha256": "a086f57560f7b10ac08be7fbcd5a91a8e5001f0ee155e830037b0d7335dc914a",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/src/config.py",
+      "bytes": 1968,
+      "sha256": "15f95010cefcabd3c3bc5232a159c90590088f94679b7ac70fdd50a09d7c5623",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/src/context_probe.py",
+      "bytes": 3223,
+      "sha256": "045fd3262e318c795d32a9f3272e8a5b7835d939ab641817862f8d3bc17ca66d",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/src/context_v04.py",
+      "bytes": 6272,
+      "sha256": "1142ab225a5fe4ce59ec71d2d984ef413292f78081b3d23243e6bc9c1150e9c6",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/src/data.py",
+      "bytes": 3343,
+      "sha256": "451635c8e209ca89bde1e389046ce8fedf28eed46382eb17ea5f3774577b197d",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/src/desktop_worker.py",
+      "bytes": 7216,
+      "sha256": "3805adae4a6a4cba0e92b09f17169ce22ca1b017c7727ef09e57a93939fba7f1",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/src/evaluate_context_v04.py",
+      "bytes": 4761,
+      "sha256": "23093d6d0512f085d89b8353992cb140497c9cbbccda2c6ad7bc331a7a4cb216",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/src/evaluate_dialogue.py",
+      "bytes": 2065,
+      "sha256": "08bd3f981fd44bb92ed53ae5dab67af221c192354c10ed98e8c2e1089633ea4d",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/src/evaluate_v03.py",
+      "bytes": 6792,
+      "sha256": "01c724e0eeb82c8c31804d38b3ba062b135870c4213c93ef1788a6191422cc59",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/src/evaluate.py",
+      "bytes": 3287,
+      "sha256": "9e16c1976ceea4cf2f95b4f924b04e30729104416b7aa0c4427a54fe8cc5ba97",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/src/fetch_miracl_v03.py",
+      "bytes": 8050,
+      "sha256": "d315d15835664c889edace5627a41aefe4410dd9d034887d823a49d12eebb90f",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/src/general_loss_v04.py",
+      "bytes": 1475,
+      "sha256": "cefa202ced03f7f0e3074f9b40a9c7c7c13a89846e30cf4e0117a85a640c021a",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/src/generate.py",
+      "bytes": 4455,
+      "sha256": "411ae9c566676f483494ff14bb9d3b36e3e6dc7a0eea7e596e3ae14ccbd9fe09",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/src/heldout_pairs_v04.py",
+      "bytes": 2071,
+      "sha256": "f5d395a8b14d4ed3b3e8dafb58d0e6e4f72f553af0bf907ce845e22da74be05c",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/src/instruction_data.py",
+      "bytes": 3102,
+      "sha256": "aa9890facb335b24abc401dde07c40b6bbb89dabdc3a950b5dc6ddfdce846a82",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/src/model.py",
+      "bytes": 5329,
+      "sha256": "60e012a23df15b80d40438542ffc6ae83e877ff172a6b5b39b82ef4ccdddfee2",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/src/prepare_data.py",
+      "bytes": 8332,
+      "sha256": "28676e486aa9bb481b97fc7c40d1474cda917947c5a35df441af57df3a5e728d",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/src/prepare_dialogue.py",
+      "bytes": 5864,
+      "sha256": "e94730e8d483bb30386b7c470729086e6b749a8c8451d8ae3aae6cd76f3a553a",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/src/prepare_v02.py",
+      "bytes": 5671,
+      "sha256": "ac6bbc26f1fad6db1ab47d942bc70db0974cdb2b62e0d4fb82b71a72aa25a54b",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/src/prepare_v03.py",
+      "bytes": 14802,
+      "sha256": "2820839ac799fd04c09138b6b8bfbb424f60a77e233ad35c07e81d9250f34568",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/src/tokenizer.py",
+      "bytes": 3283,
+      "sha256": "77e498766e21b44bdae67d56ed18bcfb724ab9d45a774c50322a64b671d79096",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/src/train_context_v04.py",
+      "bytes": 8450,
+      "sha256": "032e6f1da149c57feb088316ed5bde17c7d1f806449c7ae21bcd2b4b4a05f42f",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/src/train_dialogue.py",
+      "bytes": 8107,
+      "sha256": "6401017ac38d7090d0f56c9ea1d468ffe2a80d91c15120138533dba04c42fe76",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/src/train.py",
+      "bytes": 12247,
+      "sha256": "069a475be48641e070cbf531b345447bd6be29ec231b4323c46ac73b28131930",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/src/utils.py",
+      "bytes": 945,
+      "sha256": "ba156c990c98c4cff16987d016a43131f5741bc8988173ddc560eb0a769e9a45",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/src/v02_quality.py",
+      "bytes": 7098,
+      "sha256": "e17e8f85ec7d681d446eca4ccc620d22ae4ad2c04927a5392bb4c69f85859f5d",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/src/verify_overfit.py",
+      "bytes": 1552,
+      "sha256": "7ea8982bb7e5b6471b17fa0794c93ded4b9f9c75615d7d4311008b2a21d99f94",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/tests/test_desktop_worker.py",
+      "bytes": 1821,
+      "sha256": "339b118c5c38d1099f6d5cfe0e514ba6f84d918137d0c83990725ad174cbcf02",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/tests/test_tinylm.py",
+      "bytes": 8912,
+      "sha256": "5863a9a482458b3ee4e548bab41d4a0760f6ad6d27d6a6898a56a6c3d047bedc",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/tests/test_v02.py",
+      "bytes": 5042,
+      "sha256": "5e16ae334c1d4909381dc80677f97ab78b5c71d5c91888eb292b7bbc74b4cb88",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/tests/test_v03.py",
+      "bytes": 5560,
+      "sha256": "f949700511db83a78d8040b3b8e9574e0739cd1d3c1a72b80181c4b27f8c2294",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "experiments/tinylm/tests/test_v04.py",
+      "bytes": 3347,
+      "sha256": "937054a3ff20893fc21ebaeb004b341e4f9d5e419c02cfc241ed6cc38ec03c73",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "MEASUREMENTS.md",
+      "bytes": 9350,
+      "sha256": "988effcd594a7323112cd0a3df7ee880b37c81a206bbc5b079b997dc11c2cddb",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "MIGRATION_CHECKLIST.md",
+      "bytes": 4102,
+      "sha256": "034809cdbbb9ec31d1efdffd1a72b0b8225b4976ce5d4d9a4638c3dbfe7425eb",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "MIGRATION_HANDOFF.md",
+      "bytes": 11557,
+      "sha256": "000ca5059d0c788301c58159848e510e7d18dad0adc6ff39058eaa1f020a2ae9",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "migration/build_migration_kit.ps1",
+      "bytes": 7503,
+      "sha256": "703161f3291baf1c920ba98edcd5b4249ba9b552559bd2c2ef89a9b5acc1f01d",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "personas/base.json",
+      "bytes": 603,
+      "sha256": "0cea384bbc9143ebf0f1c9cf38cc12ac73337bbcf9ac92984701405ab6069718",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "personas/maximum_freedom.json",
+      "bytes": 1249,
+      "sha256": "1310ba60296482d5b7b357b9eff7d0610bacb440334c5fadc6560f65fb9dd4aa",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "personas/open_direct_v1.json",
+      "bytes": 1662,
+      "sha256": "fa8463157ff68a50d9091d044ee388f0ebdda209b809a59e06874df208961cec",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "personas/open_direct_v2.json",
+      "bytes": 974,
+      "sha256": "aaffc0381518fde6592556bbb78d2df2687c0d5650c59a2c6c3053f2838260b9",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "PHASE2.md",
+      "bytes": 16322,
+      "sha256": "0aff31c710825ea56d80be49a1a8252e6417c441e78a30af77b78658ab90ca41",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "README.md",
+      "bytes": 8850,
+      "sha256": "78f4c48f79caedf16cc32feadd54bbac2311d7954c2bb2132a302b78686917c9",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "RESEARCH.md",
+      "bytes": 8364,
+      "sha256": "3b4cce6126b852343085ccf9d1063d807848c503e84f5156bc9c957b8ffd7fb0",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "results/20261011T064533Z_cpu.json",
+      "bytes": 5674,
+      "sha256": "9d034347e35fcd19a8910fe61971f417e965ebf343143700b42d2daa180abcd6",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "results/20261011T064533Z_vulkan.json",
+      "bytes": 5676,
+      "sha256": "58743332a86b5c052e3be5a44d8b1dc02ca9e6de6347f6bd9cff1a19e581082e",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "results/20261011T065030Z_cpu.json",
+      "bytes": 5699,
+      "sha256": "02524adbfc503a9cf924dfd01bd64b0da2c8c6822331c9baf5c01fb155e7e22a",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "results/20261011T065030Z_vulkan.json",
+      "bytes": 5698,
+      "sha256": "4b4e6c422587ff073d65ab04317c58b9589f2f5970c510da36e5ec67ff60f7f1",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "results/20261011T065541Z_cpu.json",
+      "bytes": 5761,
+      "sha256": "4bc799a640431531db471e4e1a64bd4f16b78237245faea778bb2956242e88d5",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "results/20261011T065541Z_vulkan.json",
+      "bytes": 5760,
+      "sha256": "e14d2e52673103e98a641ee86cc5ea38a7ec224f7bf08641c9f5d1a78647474a",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "results/20261011T070004Z_vulkan_latency.json",
+      "bytes": 2457,
+      "sha256": "518dc2016dced9601b2892aa9b899a7d4ec4998af199ec514b2af5bbcb5c5bec",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "results/20261011T070128Z_quality.json",
+      "bytes": 4711,
+      "sha256": "b6033cb85961f21c9929af4bb5844506e9b9b53652b98d35757f6de4d6287c9d",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "results/20261011T070206Z_quality.json",
+      "bytes": 4867,
+      "sha256": "992e6f98acffad94cd62b11f8c84566e54388b736af470d7e3aab73c53d58d60",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "results/20261011T070246Z_quality.json",
+      "bytes": 4176,
+      "sha256": "c43b9134143bec1da9ebc54109f25c3584e1e044f8d1dd53e289540315e86c49",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "results/20261011T070339Z_vulkan_latency.json",
+      "bytes": 2451,
+      "sha256": "55fcac9f96c58e6b7a62b3b5ab59750172eeadb423730f96bec34cf4baf1faf7",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "results/20261011T070409Z_vulkan_latency.json",
+      "bytes": 2386,
+      "sha256": "fe297bd1e647c8b8f9209aa415f0b789384a5bb14c458274aa1a3a9358a332bb",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "results/20261011T070446Z_cpu_latency.json",
+      "bytes": 2462,
+      "sha256": "fe0cef311bb62067eddeeb335daa6ca2518a0df7d4bb2d1baa76ec87d14493b6",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "results/20261011T070503Z_cpu_latency.json",
+      "bytes": 2464,
+      "sha256": "6aa100577f56ab959863a54a8273a08f3299e8743128667138b3b4f42735be60",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "results/20261011T070523Z_cpu_latency.json",
+      "bytes": 2387,
+      "sha256": "9e636c5387b62390823ec7f31a59dc9f1d1deb9a1b556a954cecbbac8b2d7d7c",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "results/20261011T070848Z_gpu_memory.json",
+      "bytes": 2854,
+      "sha256": "8af7ac476d950ea30a1fddaa4aec91db52b063bfc6c499a716b589cd6c5131b6",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "results/20261011T070920Z_gpu_memory.json",
+      "bytes": 1559,
+      "sha256": "b0a1c16cc0ccd361d5f3de47e564c924a9a475d559d65fe29a9b7874b4fd6971",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "results/20261011T071008Z_gpu_memory.json",
+      "bytes": 1580,
+      "sha256": "c8ce88d3645a540e7a270b8ae4d91a5f1562dac147dd16285cb32e826cb7c599",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "results/20261011T071338Z_cpu.json",
+      "bytes": 5913,
+      "sha256": "d97295f87fa25a97c5f8cf132326a8daf0860e691fd4a52fc36631a47fbd32db",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "results/20261011T071338Z_vulkan.json",
+      "bytes": 5915,
+      "sha256": "24957e159fea703d52a88d705d3ec5e350a85ef00dd57d24a9b97990974466b2",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "results/20261011T071435Z_quality.json",
+      "bytes": 4101,
+      "sha256": "d4ff8753ba46cb616d468dd7a527f4ae9e67d47dd3abe2d0688b394930d11a87",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "results/20261011T071503Z_cpu_latency.json",
+      "bytes": 2479,
+      "sha256": "897b5993d3f6fa53fd9ff432815d39baf769d2c2ce2062c30e0a014df1b0731c",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "results/20261011T071526Z_vulkan_latency.json",
+      "bytes": 2481,
+      "sha256": "8d56971c2d0b4adf27654af249c2f1ee6952ea450dec58cc757f4e68d4815c1e",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "results/20261011T071601Z_gpu_memory.json",
+      "bytes": 3165,
+      "sha256": "759bba8acf3331faa92cab2bb2246d4837dca6d36c543cb5bd6c3bdcbfd607e9",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "results/hardware.json",
+      "bytes": 3722,
+      "sha256": "f364eb2ddfee81df26eeb72b78bfd319d70e72394c0a5ad66dcd15566554f995",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "ROADMAP.md",
+      "bytes": 12383,
+      "sha256": "e21aa081cf660d4560c78547e7e192a7d795aedb5e3e9982445f2e65fcd7d6e8",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "src/behavior_eval.py",
+      "bytes": 9867,
+      "sha256": "ca2cef54e30b80246b6e910157155416fa64ef89859394d377e3c0c661cd4250",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "src/benchmark.py",
+      "bytes": 7095,
+      "sha256": "cae4f90ee00bd4f2ea1c2c357dd29dac023a36ca4aa6ac74ca8618d80e9172ff",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "src/chat.py",
+      "bytes": 4188,
+      "sha256": "ab0c07ad86d885ea56b9d04d8750e1e6d33fa102ce7989816b1aa034a12cd72a",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "src/download_models.ps1",
+      "bytes": 2251,
+      "sha256": "7a55336e53a0a373364fa1dad79170789181d70707e4ebefa13eab55a978c383",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "src/gpu_memory.ps1",
+      "bytes": 5248,
+      "sha256": "64697aa8741703b927b553be5bf2218410d09108c84d909d291e229d7c41a7af",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "src/hardware.ps1",
+      "bytes": 1891,
+      "sha256": "a58074271ddbbcced57de7318f3251e0b6b1c7785ccb481ef0a0d16cc9b0532c",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "src/inspect_local_path.py",
+      "bytes": 3151,
+      "sha256": "65ef1be6ff097a017abfedddd2985d73d1a6c39c3f162c1ca5cd8df6c7f3194f",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "src/latency.py",
+      "bytes": 7137,
+      "sha256": "eaf88ee51acf7457512e638f1a15d281a0e2b2113fd22672bae82593a7adb719",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "src/local_runtime.py",
+      "bytes": 5367,
+      "sha256": "d0c2c1a6a868ff212701c4d3fd2d74daa8900d870b23907f0c967c92cbf7944c",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "src/prepare_behavior_review.py",
+      "bytes": 2413,
+      "sha256": "2c65ea32f843eb9c1ba31d4afd4715ed937187d7d8733dd86c4d898853419e68",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "src/quality.py",
+      "bytes": 5025,
+      "sha256": "01183df7209eb2c176a496c35c06e28538d978845e61316474e6a2b9555517b5",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "src/summarize_behavior_review.py",
+      "bytes": 3766,
+      "sha256": "621d5a7e5994060ccaf6eb07a1ea5fdbee0af59d9513f0871639bc2bbc637378",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "src/training_budget.py",
+      "bytes": 1427,
+      "sha256": "8d29718621ee47ab8efcf7eca778dd962bd66fe3e2d45c866bf74d641885e134",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "src/verify_maximum_freedom.py",
+      "bytes": 2879,
+      "sha256": "82fa62af1ffe2770fea27e79a0d6f71ccc1fbd7ab169130a4aa4d8647ed18faf",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "src/verify_phase1.py",
+      "bytes": 5608,
+      "sha256": "0d789aba0eaa052e765416a0bfb2b85d8808e928b5c70ec4d2ed2d21393162a4",
+      "classification": "safe-transfer"
+    },
+    {
+      "path": "src/verify_phase2.py",
+      "bytes": 3911,
+      "sha256": "a6481101a9ffd06435924b05701ff9d4ae394f162def85e4553323d0482a71d3",
+      "classification": "safe-transfer"
+    }
+  ],
+  "critical_data": [
+    {
+      "path": "experiments/evolution/foundation_v10/datasets/local-e-book-holdout-20261019/manifest.json",
+      "bytes": 586028,
+      "sha256": "1ab391f45e994f628fc657e1cd4682d4f09c49288fbbf4d540632973f50c47ee",
+      "classification": "critical-corpus-identity"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/datasets/local-e-book-holdout-20261019/train.bin",
+      "bytes": 3613648,
+      "sha256": "692b44d6a7a17eec1f7ba05445442b3f1665e81711fb30b14197b3134def9ba0",
+      "classification": "critical-corpus-identity"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/datasets/local-e-book-holdout-20261019/train_en.bin",
+      "bytes": 2028276,
+      "sha256": "f2ffe774784d6516fd381c0cb5efc5b91e47470cc65ba87dbbc3d0505603b362",
+      "classification": "critical-corpus-identity"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/datasets/local-e-book-holdout-20261019/train_id.bin",
+      "bytes": 1585372,
+      "sha256": "6878fdddc8999c0663fb1c041b8bc1baf6f10b94524b6e75594d4421e073e446",
+      "classification": "critical-corpus-identity"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/datasets/local-e-book-holdout-20261019/validation.bin",
+      "bytes": 610342,
+      "sha256": "d27feddf01412f70c5fa8a2b3b5acb70e94df6f054354c1cf7b399a382b65b9a",
+      "classification": "critical-corpus-identity"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/datasets/local-e-book-holdout-20261019/validation_en.bin",
+      "bytes": 382918,
+      "sha256": "a95c20cfa2f1fe70bd44935fa561af039cc0c67ce2be86d2e2e10435d1a6d958",
+      "classification": "critical-corpus-identity"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/datasets/local-e-book-holdout-20261019/validation_id.bin",
+      "bytes": 227424,
+      "sha256": "42ec01a2c87b3e9ddb2c3de1c7392351190c2b71f87eecb21a8baf8d3c260f3b",
+      "classification": "critical-corpus-identity"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/datasets/local-e-book-holdout-20261019/test.bin",
+      "bytes": 403356,
+      "sha256": "ec9b5691ced1a3d74d74e89c09bf00420ffbf95cf81e2d6fb88ce46f25b0011d",
+      "classification": "critical-corpus-identity"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/datasets/local-e-book-holdout-20261019/test_en.bin",
+      "bytes": 307794,
+      "sha256": "63b3b006d3f25dbdf99d7729e9cb0cbcb84c3b7709bdef7e00fa3ced00d5570f",
+      "classification": "critical-corpus-identity"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/datasets/local-e-book-holdout-20261019/test_id.bin",
+      "bytes": 95562,
+      "sha256": "a566e47ef62ea7b323cce34ebfc4918d20705b00c088baaf62473feb221e94f8",
+      "classification": "critical-corpus-identity"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/datasets/frozen-e-book-holdout-20261019.json",
+      "bytes": 105807,
+      "sha256": "69b2c04c1452c0606b7285e8045eb24371d1fe0504525952ece9ad40bae51291",
+      "classification": "critical-corpus-identity"
+    }
+  ],
+  "tokenizers": [
+    {
+      "path": "experiments/evolution/foundation_v10/datasets/local-a/tokenizer.json",
+      "bytes": 544945,
+      "sha256": "01d4e36b55a54340adc47087bbb8e105756a5dfc0a35b5e2af1ccfe7bbd0cc15",
+      "classification": "tokenizer-local-only"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/datasets/local-b-probe-20261019/tokenizer.json",
+      "bytes": 544745,
+      "sha256": "efa3d21569f694d76dcfc749e666281b7592c1b9ed46713b1f725cf3f92c01c8",
+      "classification": "tokenizer-local-only"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/datasets/local-c-existing-20261019/tokenizer.json",
+      "bytes": 544969,
+      "sha256": "de1af6b3ded04d47e2dee2602d7b18f8b95b88b897b4221a66e65ffcae6ac2ec",
+      "classification": "tokenizer-local-only"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/datasets/local-d-miracl-20261019/tokenizer.json",
+      "bytes": 544815,
+      "sha256": "fa7a4f4ae9b977ac3d4eab077ad774a2b5222b4bb4c97a8cfccbe380938b3cd2",
+      "classification": "tokenizer-local-only"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/datasets/local-e-book-holdout-20261019/tokenizer.json",
+      "bytes": 545407,
+      "sha256": "1e9df5bd540ded96f2632c5502d01b0af5bd95ed9684f934d252814714e5bb31",
+      "classification": "tokenizer-local-only"
+    },
+    {
+      "path": "experiments/tinylm/data/processed/alice-v1/tokenizer.json",
+      "bytes": 262871,
+      "sha256": "9e13da31dcdbfaa04cfedbea88a5a9eecc688799a253d610dd50899707987ba5",
+      "classification": "tokenizer-local-only"
+    },
+    {
+      "path": "experiments/tinylm/data/processed/synthetic-5m-v1/tokenizer.json",
+      "bytes": 505411,
+      "sha256": "e1bbe51bbbb5ccfd39e399d694777d30d3da2a685af0a238f86bfec8aba85aa5",
+      "classification": "tokenizer-local-only"
+    },
+    {
+      "path": "experiments/tinylm/data/processed/synthetic-v1/tokenizer.json",
+      "bytes": 244901,
+      "sha256": "d90facfef16b11854fdc870381a06d5bc1bb6f12e2173a229eb48d8c667817c1",
+      "classification": "tokenizer-local-only"
+    },
+    {
+      "path": "experiments/tinylm/data/processed/v02-books-20261012/tokenizer.json",
+      "bytes": 262871,
+      "sha256": "9e13da31dcdbfaa04cfedbea88a5a9eecc688799a253d610dd50899707987ba5",
+      "classification": "tokenizer-local-only"
+    },
+    {
+      "path": "experiments/tinylm/data/processed/v03_miracl_20190201_20261012_c/tokenizer.json",
+      "bytes": 546193,
+      "sha256": "29359e437e94f066fae57e11d7f5dc8ba9beefd4e77825ed2c8e355b05a7e91a",
+      "classification": "tokenizer-local-only"
+    },
+    {
+      "path": "experiments/tinylm/data/processed/v03_miracl_20190201_20261012/tokenizer.json",
+      "bytes": 547863,
+      "sha256": "fc3770c83ce2c0785b056bd744108618341328fd89bce10daefada101aacba9b",
+      "classification": "tokenizer-local-only"
+    }
+  ],
+  "checkpoints": [
+    {
+      "path": "experiments/evolution/experiments/evolution-v05-cycle-20261013-a/training/step_000005.pt",
+      "bytes": 63944771,
+      "sha256": "bbc8bf74c53f40cd196f46052a8e1ac233efa305b5861d7555b0ea4659da83ce",
+      "classification": "checkpoint-local-only"
+    },
+    {
+      "path": "experiments/evolution/experiments/evolution-v05-cycle-20261013-a/training/step_000060.pt",
+      "bytes": 63944771,
+      "sha256": "f123e0d55ad5bc2084556440029d15f0d50a1ae70b1fd25342515e371b4626c5",
+      "classification": "checkpoint-local-only"
+    },
+    {
+      "path": "experiments/evolution/experiments/evolution-v05-cycle-20261013-a/training/step_000120.pt",
+      "bytes": 63944771,
+      "sha256": "4ad28aff61a4e7e566b4d9dbead89fdd64bbb336a8f2912f2953e70882305ef6",
+      "classification": "checkpoint-local-only"
+    },
+    {
+      "path": "experiments/evolution/experiments/v06-grounded-20261013-a/arm_a_task_only/step_000120.pt",
+      "bytes": 63944707,
+      "sha256": "0d0e3fcac7d7e4ea937023871450fd7a023c866ac4bddf3a9b8865d45467505c",
+      "classification": "checkpoint-local-only"
+    },
+    {
+      "path": "experiments/evolution/experiments/v06-grounded-20261013-a/arm_a_task_only/step_000240.pt",
+      "bytes": 63944707,
+      "sha256": "69b4586769038de0ada0e77f49b9cce9b743f755ecc2be140b8d347315612914",
+      "classification": "checkpoint-local-only"
+    },
+    {
+      "path": "experiments/evolution/experiments/v06-grounded-20261013-a/arm_b_task_prose/step_000120.pt",
+      "bytes": 63944707,
+      "sha256": "02b52a32e36f85f8cccfe0220c928af3fd9bd1265616efa918ab5657e09a7f3a",
+      "classification": "checkpoint-local-only"
+    },
+    {
+      "path": "experiments/evolution/experiments/v06-grounded-20261013-a/arm_b_task_prose/step_000240.pt",
+      "bytes": 63944707,
+      "sha256": "fb32f22c1bda42788276e75b80f1e25dcd03982abe4f99d5a71e89ee62aefa94",
+      "classification": "checkpoint-local-only"
+    },
+    {
+      "path": "experiments/evolution/experiments/v06-grounded-20261013-a/smoke_task_only/step_000005.pt",
+      "bytes": 63944707,
+      "sha256": "3620c131d69d088fe6f6772bf0391ee2e68227d91328759a9acdbb6ec9642ee3",
+      "classification": "checkpoint-local-only"
+    },
+    {
+      "path": "experiments/evolution/experiments/v07-question-grounding-20261015-b/arm_a/step_000120.pt",
+      "bytes": 63944707,
+      "sha256": "d652cf86ce30debae7e496af616f0c4138ce32d33e6aa898195d4135007af24b",
+      "classification": "checkpoint-local-only"
+    },
+    {
+      "path": "experiments/evolution/experiments/v07-question-grounding-20261015-b/arm_a/step_000240.pt",
+      "bytes": 63944707,
+      "sha256": "7ecd35ce0e8138b230f04c3c152ebc443f671fafbb1ca384d630d6c53e1f916e",
+      "classification": "checkpoint-local-only"
+    },
+    {
+      "path": "experiments/evolution/experiments/v07-question-grounding-20261015-b/arm_b/step_000120.pt",
+      "bytes": 63944707,
+      "sha256": "ac71d64ef07f9b2f6286dc2bc548c44734895f1e1b50c9327a793d9ab6e7bb09",
+      "classification": "checkpoint-local-only"
+    },
+    {
+      "path": "experiments/evolution/experiments/v07-question-grounding-20261015-b/arm_b/step_000240.pt",
+      "bytes": 63944707,
+      "sha256": "1b9bee57a87bc6ba7198162b646a930194ce2775e142b078e019c06df5bf185a",
+      "classification": "checkpoint-local-only"
+    },
+    {
+      "path": "experiments/evolution/experiments/v07-question-grounding-20261015-b/arm_c/step_000120.pt",
+      "bytes": 63944707,
+      "sha256": "98abbfcc52463eb550862776ab60cc418c0066d7aed7959e38edf4fca7b2b290",
+      "classification": "checkpoint-local-only"
+    },
+    {
+      "path": "experiments/evolution/experiments/v07-question-grounding-20261015-b/arm_c/step_000240.pt",
+      "bytes": 63944707,
+      "sha256": "b1c37451dbe4b4e93ce984b1edcf366ce2184b448f13b0c57edd35b3dff4ea8a",
+      "classification": "checkpoint-local-only"
+    },
+    {
+      "path": "experiments/evolution/experiments/v07-question-grounding-20261015-b/smoke/step_000005.pt",
+      "bytes": 63944707,
+      "sha256": "4c4297328f69e0d01931c3f7c0a87e56815927ceff7cc6ab3771ceb09e87ead6",
+      "classification": "checkpoint-local-only"
+    },
+    {
+      "path": "experiments/evolution/experiments/v08-contrastive-20261015-a/arm_a/step_000120.pt",
+      "bytes": 63944579,
+      "sha256": "0c213bf97b4f2194e406b99b432292d6a5a7c55729c53e04507549c3382bd03f",
+      "classification": "checkpoint-local-only"
+    },
+    {
+      "path": "experiments/evolution/experiments/v08-contrastive-20261015-a/arm_a/step_000240.pt",
+      "bytes": 63944579,
+      "sha256": "a8967f76e2a2cf462a3a3b63e5e02a5d3247275ddffcae0683e8d8aceaa7daea",
+      "classification": "checkpoint-local-only"
+    },
+    {
+      "path": "experiments/evolution/experiments/v08-contrastive-20261015-a/arm_b/step_000120.pt",
+      "bytes": 63944579,
+      "sha256": "33e572680e50d34f0d861bed42d12c024c7597562485b536336fbbc77ba63919",
+      "classification": "checkpoint-local-only"
+    },
+    {
+      "path": "experiments/evolution/experiments/v08-contrastive-20261015-a/arm_b/step_000240.pt",
+      "bytes": 63944579,
+      "sha256": "439509c67ec837c8903ad55a64ec85f112a05a046cc3396937f428dbe240e928",
+      "classification": "checkpoint-local-only"
+    },
+    {
+      "path": "experiments/evolution/experiments/v08-contrastive-20261015-a/smoke_a/step_000005.pt",
+      "bytes": 63944579,
+      "sha256": "a6605e853f3ae6790b93086af9c2121e95ebb0c6b03e1ffbc0b4c7e78c934ba3",
+      "classification": "checkpoint-local-only"
+    },
+    {
+      "path": "experiments/evolution/experiments/v08-contrastive-20261015-a/smoke_b/step_000005.pt",
+      "bytes": 63944579,
+      "sha256": "6448c59e86164a16b4f0f31fc3419e257595ba3cf79092c13487f6d343fbc439",
+      "classification": "checkpoint-local-only"
+    },
+    {
+      "path": "experiments/evolution/experiments/v08-smoke-preflight-a/step_000001.pt",
+      "bytes": 63944579,
+      "sha256": "d4f90757e2441e08b569cbda4e4d9e2b1f186b9cd8dbb41ad02c8a8bba554d18",
+      "classification": "checkpoint-local-only"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/checkpoints/v10-foundation-20261015-a-resume-audit-20261019/step_000012.pt",
+      "bytes": 63943491,
+      "sha256": "0d929d0d6c98cf78eb4a675dd2a5c2dc65464ab70473a26749e6559bbc61af69",
+      "classification": "checkpoint-local-only"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/checkpoints/v10-foundation-20261015-a-resume-audit-20261019/step_000024.pt",
+      "bytes": 63943619,
+      "sha256": "b3eddc9da5babe6db033168da1ae25fd5a13c6aa6cdb9b8292c76dc2339f6450",
+      "classification": "checkpoint-local-only"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/checkpoints/v10-foundation-20261015-a-smoke-20m/step_000024.pt",
+      "bytes": 252034371,
+      "sha256": "65c172f50717b5a697dc20e950c2195d442d1418f44642b094da662b996ec2df",
+      "classification": "checkpoint-local-only"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/checkpoints/v10-foundation-20261015-a-smoke-50m/step_000024.pt",
+      "bytes": 581734851,
+      "sha256": "f6e6bc41d03680dcc09bd5ff3c2b3ab232e583f2d44a64d913d166d19ebca8e4",
+      "classification": "checkpoint-local-only"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/checkpoints/v10-foundation-20261015-a-smoke-5m/step_000024.pt",
+      "bytes": 63943491,
+      "sha256": "213172b8ea6f03acb48aa6ab90f6d84d5d2c2e8789558d6df7f3f3f5192a234a",
+      "classification": "checkpoint-local-only"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/checkpoints/v10-foundation-20261019-b-probe-smoke-20m/step_000024.pt",
+      "bytes": 252034371,
+      "sha256": "9a133d97a9ee9c875e5295573bb3b666f5be2e84e54b0b9b6a7995f599a578ab",
+      "classification": "checkpoint-local-only"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/checkpoints/v10-foundation-20261019-b-probe-smoke-50m/step_000024.pt",
+      "bytes": 581734851,
+      "sha256": "d4bb3b95846afe7cea7918f4965ba6ae1a3f03c7741cf09feba47c9f9d27a26b",
+      "classification": "checkpoint-local-only"
+    },
+    {
+      "path": "experiments/evolution/foundation_v10/checkpoints/v10-foundation-20261019-b-probe-smoke-5m/step_000024.pt",
+      "bytes": 63943491,
+      "sha256": "b6c9f8d25f4e00b8a77b4b83c78b22266f2048b619b6c579fa206f8e6c2024d7",
+      "classification": "checkpoint-local-only"
+    },
+    {
+      "path": "experiments/evolution/scaling_v09/checkpoints/v09-scaling-20261015-a-5m/step_000195.pt",
+      "bytes": 63943619,
+      "sha256": "9f7972c7ae27a223461f4f8746e264653ff0575a037990498b4ea872a268752b",
+      "classification": "checkpoint-local-only"
+    },
+    {
+      "path": "experiments/evolution/scaling_v09/checkpoints/v09-scaling-20261015-a-balanced-20m/step_000195.pt",
+      "bytes": 252034691,
+      "sha256": "814c4a0cd6d2351523d9957814a08384fe82638bce76288a117dede3d6dd1e0d",
+      "classification": "checkpoint-local-only"
+    },
+    {
+      "path": "experiments/evolution/scaling_v09/checkpoints/v09-scaling-20261015-a-balanced-50m/step_000195.pt",
+      "bytes": 581735171,
+      "sha256": "f1c9e6fa4ea02ab679d2ac5f4e18ed8689d6f83a3a763b8226b139af5dd5ec27",
+      "classification": "checkpoint-local-only"
+    },
+    {
+      "path": "experiments/evolution/scaling_v09/checkpoints/v09-scaling-20261015-a-balanced-5m/step_000195.pt",
+      "bytes": 63943811,
+      "sha256": "ab44c213e522c7d7da0d23cb153fd71a6ec218642fd0ee3657d082f11af256cc",
+      "classification": "checkpoint-local-only"
+    },
+    {
+      "path": "experiments/evolution/scaling_v09/checkpoints/v09-scaling-20261015-a-resume-check/step_000002.pt",
+      "bytes": 63943811,
+      "sha256": "1a93ef8053a98d032d4b18d0e20fc20e6257b7e092c8e94156e86c119993c5ec",
+      "classification": "checkpoint-local-only"
+    },
+    {
+      "path": "experiments/evolution/scaling_v09/checkpoints/v09-scaling-20261015-a-resume-check/step_000050.pt",
+      "bytes": 63943939,
+      "sha256": "affac5528a5463e00f7c8a8829dd872945238452ed483508ed5f5eb81d5d7cde",
+      "classification": "checkpoint-local-only"
+    },
+    {
+      "path": "experiments/evolution/scaling_v09/checkpoints/v09-scaling-20261015-a-resume-check/step_000100.pt",
+      "bytes": 63943939,
+      "sha256": "68a6f1bd9b06ec429a688cba9075fc4020489c670c7b29b0a831f4d07401bafd",
+      "classification": "checkpoint-local-only"
+    },
+    {
+      "path": "experiments/evolution/scaling_v09/checkpoints/v09-scaling-20261015-a-resume-check/step_000150.pt",
+      "bytes": 63943939,
+      "sha256": "b01fbbff3c6fc3abd434b21510480928fce15cdc56c33fd44336787124372cda",
+      "classification": "checkpoint-local-only"
+    },
+    {
+      "path": "experiments/evolution/scaling_v09/checkpoints/v09-scaling-20261015-a-resume-check/step_000195.pt",
+      "bytes": 63943939,
+      "sha256": "9ecaa2a7c4f7e53a63e6610fadaeaaa5867036975a8fd085e6709cd2ec4715a6",
+      "classification": "checkpoint-local-only"
+    },
+    {
+      "path": "experiments/tinylm/results/runs/alice-smoke-audit-20261012/step_000020.pt",
+      "bytes": 11298115,
+      "sha256": "14f6f5417a88f85cb795d101393dbb09c83cbfdd74b99bd4d6f2a64852f3d0cc",
+      "classification": "checkpoint-local-only"
+    },
+    {
+      "path": "experiments/tinylm/results/runs/alice-smoke-audit-20261012/step_000040.pt",
+      "bytes": 11298115,
+      "sha256": "6ecd84ca623890448b9db5efddfe3bcb0d1c917448eb36b62bd658c94ffb014b",
+      "classification": "checkpoint-local-only"
+    },
+    {
+      "path": "experiments/tinylm/results/runs/alice-smoke-audit-20261012/step_000060.pt",
+      "bytes": 11298115,
+      "sha256": "82e906dc73402af11c4a281563945f9cff6f5e80c2bd56770b47797eb72c1c0b",
+      "classification": "checkpoint-local-only"
+    },
+    {
+      "path": "experiments/tinylm/results/runs/alice-smoke-v1/step_000020.pt",
+      "bytes": 11298115,
+      "sha256": "1bad4d83dee7afa880cf2e4161ad2d43ac8dfbeca477e8733ebfaa60c852c9e8",
+      "classification": "checkpoint-local-only"
+    },
+    {
+      "path": "experiments/tinylm/results/runs/alice-smoke-v1/step_000040.pt",
+      "bytes": 11298115,
+      "sha256": "204299517e1f0e82314b33747ebf6a35dfaff8035c7acc43dd296d9acc39be16",
+      "classification": "checkpoint-local-only"
+    },
+    {
+      "path": "experiments/tinylm/results/runs/alice-smoke-v1/step_000060.pt",
+      "bytes": 11298115,
+      "sha256": "ccca5a0d0974478d24689552f560a401a55fd1d473ee9be305cff7abf04b124a",
+      "classification": "checkpoint-local-only"
+    },
+    {
+      "path": "experiments/tinylm/results/runs/synthetic-5m-probe-v1/step_000008.pt",
+      "bytes": 63943747,
+      "sha256": "821a4d665eea5e4af1087d66d22c961ee7cc4014b2d0e7cc26bf75a78910744b",
+      "classification": "checkpoint-local-only"
+    },
+    {
+      "path": "experiments/tinylm/results/runs/synthetic-benchmark-audit-20261012/step_000020.pt",
+      "bytes": 11298115,
+      "sha256": "a2b3000da4132851b8db1d73c8864d272c33008a996df731f1b563d25f6b3556",
+      "classification": "checkpoint-local-only"
+    },
+    {
+      "path": "experiments/tinylm/results/runs/synthetic-benchmark-audit-20261012/step_000030.pt",
+      "bytes": 11298115,
+      "sha256": "95897b2f46e253e8a75bad718927cccbf7079ff04e8c098ad11930b3ba1bbb59",
+      "classification": "checkpoint-local-only"
+    },
+    {
+      "path": "experiments/tinylm/results/runs/synthetic-benchmark-v1/step_000020.pt",
+      "bytes": 11298115,
+      "sha256": "5d82fe4746877538d693290b9ad7a8c3fc5b8f2289cdb47f5bc9da8e148999cc",
+      "classification": "checkpoint-local-only"
+    },
+    {
+      "path": "experiments/tinylm/results/runs/synthetic-benchmark-v1/step_000030.pt",
+      "bytes": 11298115,
+      "sha256": "ab8b31a4a3b24d00e9758080fe3093dfd4601bda6be0348e8069b157c30f0732",
+      "classification": "checkpoint-local-only"
+    },
+    {
+      "path": "experiments/tinylm/results/runs/synthetic-overfit-audit-20261012/step_000020.pt",
+      "bytes": 11298115,
+      "sha256": "e8ec6a9886bd6080a8a876f8c85a49d3bfc3988f7851b7524e69d0d07ecd907a",
+      "classification": "checkpoint-local-only"
+    },
+    {
+      "path": "experiments/tinylm/results/runs/synthetic-overfit-audit-20261012/step_000040.pt",
+      "bytes": 11298115,
+      "sha256": "4bc941283d7ad596c0179428ef2c6f31dd9a0352f27e27a0736b5478f67d3710",
+      "classification": "checkpoint-local-only"
+    },
+    {
+      "path": "experiments/tinylm/results/runs/synthetic-overfit-audit-20261012/step_000060.pt",
+      "bytes": 11298115,
+      "sha256": "a736097b5887da998f49fb4a46167f6d434270a69993a2bdc66d784b6a31b275",
+      "classification": "checkpoint-local-only"
+    },
+    {
+      "path": "experiments/tinylm/results/runs/synthetic-overfit-audit-20261012/step_000061.pt",
+      "bytes": 11298115,
+      "sha256": "c55caa2d70db733842ada73f2d54a8a9ab3099933ca6f08aab1b8cd7c7ef9534",
+      "classification": "checkpoint-local-only"
+    },
+    {
+      "path": "experiments/tinylm/results/runs/synthetic-overfit-v1/step_000020.pt",
+      "bytes": 11298115,
+      "sha256": "194fdbc53f4d707346bb5022921461d0535cb759bb126c26b64d288dd4347d9a",
+      "classification": "checkpoint-local-only"
+    },
+    {
+      "path": "experiments/tinylm/results/runs/synthetic-overfit-v1/step_000040.pt",
+      "bytes": 11298115,
+      "sha256": "bddcd5a10416eea41128704365e5f37c9776d13f507345e5893f469e67817831",
+      "classification": "checkpoint-local-only"
+    },
+    {
+      "path": "experiments/tinylm/results/runs/synthetic-overfit-v1/step_000060.pt",
+      "bytes": 11298115,
+      "sha256": "aa48d56de5f53163d82e5c1aaa5f2a1be40067e19a80c62293e524cd81b18560",
+      "classification": "checkpoint-local-only"
+    },
+    {
+      "path": "experiments/tinylm/results/runs/synthetic-overfit-v1/step_000061.pt",
+      "bytes": 11298115,
+      "sha256": "b44cc75d92b7bdf0cfcc3f0d9037fc67fcd1bdd9dbbaaadf5cc67d8cba63b455",
+      "classification": "checkpoint-local-only"
+    },
+    {
+      "path": "experiments/tinylm/results/runs/v02-5m-20step-feasibility-20261012/step_000020.pt",
+      "bytes": 63943747,
+      "sha256": "cfdb754db39e7242739be12533a653259a6225291fa934e6c87dd4a199dfe2d1",
+      "classification": "checkpoint-local-only"
+    },
+    {
+      "path": "experiments/tinylm/results/runs/v02-books-pilot-20261012/step_000150.pt",
+      "bytes": 11298499,
+      "sha256": "7a2b29ffac11660928d58d4a0a20266fa53ba8f5f806ae6e770d617d5a9ef885",
+      "classification": "checkpoint-local-only"
+    },
+    {
+      "path": "experiments/tinylm/results/runs/v02-books-pilot-20261012/step_000300.pt",
+      "bytes": 11298499,
+      "sha256": "54281c6d326610f8d911a05300b98609e4e5e9e087d739d1d1f4e9012bc3abf9",
+      "classification": "checkpoint-local-only"
+    },
+    {
+      "path": "experiments/tinylm/results/runs/v02-dialogue-dedup-pilot-20261012/step_000300.pt",
+      "bytes": 11298691,
+      "sha256": "90506976082a3055a6876c09f0b3b538daf1d368b3d311da86082d1d738da2a8",
+      "classification": "checkpoint-local-only"
+    },
+    {
+      "path": "experiments/tinylm/results/runs/v02-dialogue-pilot-20261012/step_000300.pt",
+      "bytes": 11298691,
+      "sha256": "5662301126788b88cc9175d9e6c020cd4aab19de4ebef239c31fcd1a28ca406a",
+      "classification": "checkpoint-local-only"
+    },
+    {
+      "path": "experiments/tinylm/results/runs/v03-miracl-5m-20261012/step_000010.pt",
+      "bytes": 63944323,
+      "sha256": "d3e2c41e5951265b3b027c699d5b0af90ce709c2b852d9f513fe07c9ecac7cd1",
+      "classification": "checkpoint-local-only"
+    },
+    {
+      "path": "experiments/tinylm/results/runs/v03-miracl-5m-20261012/step_000100.pt",
+      "bytes": 63944515,
+      "sha256": "f4dab0033723576b42204cb4a983cca71416316206a7d211cd68aca1f161d62f",
+      "classification": "checkpoint-local-only"
+    },
+    {
+      "path": "experiments/tinylm/results/runs/v03-miracl-5m-20261012/step_000200.pt",
+      "bytes": 63944515,
+      "sha256": "2ef446387d4283552ba25c2e9c0cd079528d870ba50cb3834acc25b8de9eaf21",
+      "classification": "checkpoint-local-only"
+    },
+    {
+      "path": "experiments/tinylm/results/runs/v03-miracl-5m-20261012/step_000300.pt",
+      "bytes": 63944515,
+      "sha256": "2fbf12ce811a3bc4fc5f28c4401c8a5cb8c4406bea62acc5d23b911dc7506abe",
+      "classification": "checkpoint-local-only"
+    },
+    {
+      "path": "experiments/tinylm/results/runs/v03-miracl-5m-20261012/step_000400.pt",
+      "bytes": 63944515,
+      "sha256": "96a9f12c31c5675ad65460b0de6a6983e311091614698e2953c399f50a3435a6",
+      "classification": "checkpoint-local-only"
+    },
+    {
+      "path": "experiments/tinylm/results/runs/v03-miracl-5m-20261012/step_000403.pt",
+      "bytes": 63944515,
+      "sha256": "52e044a21bb89236c2e4e6d75549b5beb65b0669e06be4a01b87a25d8c6f2bd5",
+      "classification": "checkpoint-local-only"
+    },
+    {
+      "path": "experiments/tinylm/results/runs/v03-miracl-control-20261012/step_000010.pt",
+      "bytes": 17786755,
+      "sha256": "9abfd1461a1e1459cc30f8ab9e13eb5c2ddb0d910ad544dd8afcb1fb85a00cad",
+      "classification": "checkpoint-local-only"
+    },
+    {
+      "path": "experiments/tinylm/results/runs/v03-miracl-control-20261012/step_000100.pt",
+      "bytes": 17786883,
+      "sha256": "72c8a541dfa21bbebc02f588e8624b6e31e94a862f0f42a6b382c8f429153296",
+      "classification": "checkpoint-local-only"
+    },
+    {
+      "path": "experiments/tinylm/results/runs/v03-miracl-control-20261012/step_000200.pt",
+      "bytes": 17786883,
+      "sha256": "a9a9cedc932d3c6ee3f3cc19d8e99bc6fd15a37f51dd34694c3d348b47a5a431",
+      "classification": "checkpoint-local-only"
+    },
+    {
+      "path": "experiments/tinylm/results/runs/v03-miracl-control-20261012/step_000300.pt",
+      "bytes": 17786883,
+      "sha256": "88c49112c81ad0ea576a74df5b2c16200e6cb701cf3607f8c4092d30de3dd1e9",
+      "classification": "checkpoint-local-only"
+    },
+    {
+      "path": "experiments/tinylm/results/runs/v03-miracl-control-20261012/step_000400.pt",
+      "bytes": 17786883,
+      "sha256": "18fc3a820a0c04988c065e3ec52bb5ce654b9d557f498935545b6490ca1416f7",
+      "classification": "checkpoint-local-only"
+    },
+    {
+      "path": "experiments/tinylm/results/runs/v03-miracl-control-20261012/step_000403.pt",
+      "bytes": 17786883,
+      "sha256": "554bc7309d8734906dc68fbabf996ffe4f394336f90e33505eb32d0304c69386",
+      "classification": "checkpoint-local-only"
+    },
+    {
+      "path": "experiments/tinylm/results/runs/v04-pretrained-500-20261012-c/step_000500.pt",
+      "bytes": 63944259,
+      "sha256": "c3a31253044d8fbe137cdf04e22c60875408f7779870af712d5455cd13f23e1d",
+      "classification": "checkpoint-local-only"
+    },
+    {
+      "path": "experiments/tinylm/results/runs/v04-random-500-20261012-c/step_000500.pt",
+      "bytes": 63944195,
+      "sha256": "f6822a6c823db59476bd1dea98033d7334d95d9edde9f3122e2e790d1a6fb51f",
+      "classification": "checkpoint-local-only"
+    },
+    {
+      "path": "experiments/tinylm/results/runs/v04-tiny-overfit-20261012-a/step_000150.pt",
+      "bytes": 63944195,
+      "sha256": "97d8092e249356e11e337e1f0c8087a817219b3d8f2f6a34d04f5bfe2d717c22",
+      "classification": "checkpoint-local-only"
+    }
+  ],
+  "external_models": [
+    {
+      "path": "work/models/Qwen3-0.6B-Q8_0.gguf",
+      "bytes": 639446688,
+      "sha256": "9465e63a22add5354d9bb4b99e90117043c7124007664907259bd16d043bb031",
+      "classification": "external-model-local-only"
+    },
+    {
+      "path": "work/models/Qwen3-1.7B-Q4_K_M.gguf",
+      "bytes": 1107408544,
+      "sha256": "228fb5627f7510b8b3516cdb6435e4b0d2a2bf330fe5b0ab19284a3570a8bb1f",
+      "classification": "external-model-local-only"
+    },
+    {
+      "path": "work/models/Qwen3-4B-Q4_K_M.gguf",
+      "bytes": 2497280256,
+      "sha256": "7485fe6f11af29433bc51cab58009521f205840f5b4ae3a32fa7f92e8534fdf5",
+      "classification": "external-model-local-only"
+    },
+    {
+      "path": "work/models/Qwen3.5-2B-Q4_K_M.gguf",
+      "bytes": 1280835840,
+      "sha256": "aaf42c8b7c3cab2bf3d69c355048d4a0ee9973d48f16c731c0520ee914699223",
+      "classification": "external-model-local-only"
+    }
+  ],
+  "private_excluded_paths": [
+    "data/desktop/conversations.sqlite3",
+    "data/desktop/settings.json",
+    "data/desktop/llama-server.log"
+  ],
+  "excluded_categories": [
+    "desktop/dist and build outputs",
+    "virtual environments and WinGet installation",
+    "raw and processed dataset text except metadata/manifests",
+    "packed datasets except critical identity records",
+    "PyTorch checkpoints",
+    "GGUF model files",
+    "SQLite chat history, settings, and logs",
+    "caches and compiled files"
+  ],
+  "inaccessible": [
+    {
+      "path": "%LOCALAPPDATA%/Microsoft/WinGet/Packages/ggml.llamacpp_Microsoft.Winget.Source_8wekyb3d8bbwe/llama-server.exe",
+      "evidence": "saved project results identify build b11540 commit 1e6f04a75",
+      "missing_verification": "current executable bytes and SHA-256 inaccessible in audit sandbox"
+    }
+  ]
+}

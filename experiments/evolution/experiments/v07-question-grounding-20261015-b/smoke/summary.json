@@ -1,0 +1,55 @@
+{
+  "status": "complete",
+  "checkpoint": "C:\\Users\\Administrator\\Documents\\Codex\\2026-10-11\\project-build-my-own-ultra-efficient\\outputs\\ultra-efficient-llm-lab\\experiments\\evolution\\experiments\\v07-question-grounding-20261015-b\\smoke\\step_000005.pt",
+  "checkpoint_sha256": "4c4297328f69e0d01931c3f7c0a87e56815927ceff7cc6ab3771ceb09e87ead6",
+  "checkpoint_bytes": 63944707,
+  "steps": 5,
+  "duration_seconds": 3.4431653000010556,
+  "processed_tokens": 3837,
+  "task_tokens": 3837,
+  "prose_tokens": 0,
+  "supervised_answer_tokens": 255,
+  "tokens_per_second": 1114.3815837127609,
+  "peak_rss_bytes": 715055104,
+  "plan_sha256": "25c8a36d2b3fc749867b0fec713273520b4cd8a0640417a8b8e31d7d833c4c6a",
+  "dataset_sha256": "9d5ffd534ce937e982d936df44856ae9b7e01d3ecf7f22fe8a438bf0c526884d",
+  "settings": {
+    "arm": "task_only",
+    "steps": 5,
+    "batch_size": 16,
+    "lr": 0.0003,
+    "seed": 707,
+    "threads": 8,
+    "max_seconds": 120,
+    "prose_fraction_target": 0.0,
+    "prose_examples_per_step": 0,
+    "prose_loss_weight": 0.25,
+    "sampling_plan_sha256": "25c8a36d2b3fc749867b0fec713273520b4cd8a0640417a8b8e31d7d833c4c6a",
+    "optimizer_reset": true,
+    "source_sha256": "52e044a21bb89236c2e4e6d75549b5beb65b0669e06be4a01b87a25d8c6f2bd5"
+  },
+  "curve": [
+    {
+      "step": 1,
+      "train_answer_loss": 8.141300201416016,
+      "validation_answer_loss": 7.037331612082898,
+      "processed_tokens": 733,
+      "task_tokens": 733,
+      "prose_tokens": 0,
+      "supervised_answer_tokens": 50,
+      "elapsed_seconds": 1.4532149999995454,
+      "peak_rss_bytes": 650407936
+    },
+    {
+      "step": 5,
+      "train_answer_loss": 6.052159786224365,
+      "validation_answer_loss": 5.8252528761785145,
+      "processed_tokens": 3837,
+      "task_tokens": 3837,
+      "prose_tokens": 0,
+      "supervised_answer_tokens": 255,
+      "elapsed_seconds": 3.3739740000000893,
+      "peak_rss_bytes": 715055104
+    }
+  ]
+}

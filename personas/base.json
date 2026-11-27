@@ -1,0 +1,16 @@
+{
+  "id": "base",
+  "name": "Unmodified checkpoint behavior",
+  "description": "No system message. This is the original model behavior control.",
+  "system_prompt": "",
+  "personality": "model default",
+  "tone": "model default",
+  "formality": "model default",
+  "response_length": "model default",
+  "creativity": "model default",
+  "language": "follow user",
+  "instruction_style": "model default",
+  "content_preferences": "model default",
+  "sampling": {"temperature": 0.7, "top_p": 0.8, "top_k": 20, "seed": 42, "max_tokens": 128},
+  "privacy": {"save_conversations": false, "telemetry": false}
+}

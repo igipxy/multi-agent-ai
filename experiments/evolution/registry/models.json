@@ -1,0 +1,85 @@
+{
+  "schema": 1,
+  "models": {
+    "v03-5m-foundation": {
+      "checkpoint": "C:\\Users\\Administrator\\Documents\\Codex\\2026-10-11\\project-build-my-own-ultra-efficient\\outputs\\ultra-efficient-llm-lab\\experiments\\tinylm\\results\\runs\\v03-miracl-5m-20261012\\step_000403.pt",
+      "sha256": "52e044a21bb89236c2e4e6d75549b5beb65b0669e06be4a01b87a25d8c6f2bd5",
+      "state": "baseline",
+      "parent": null,
+      "evidence": null,
+      "created_utc": "2026-10-13T01:37:13.562450+00:00"
+    },
+    "evolution-v05-cycle-20261013-a": {
+      "checkpoint": "C:\\Users\\Administrator\\Documents\\Codex\\2026-10-11\\project-build-my-own-ultra-efficient\\outputs\\ultra-efficient-llm-lab\\experiments\\evolution\\experiments\\evolution-v05-cycle-20261013-a\\training\\step_000120.pt",
+      "sha256": "4ad28aff61a4e7e566b4d9dbead89fdd64bbb336a8f2912f2953e70882305ef6",
+      "state": "rejected",
+      "parent": "v03-5m-foundation",
+      "evidence": "C:\\Users\\Administrator\\Documents\\Codex\\2026-10-11\\project-build-my-own-ultra-efficient\\outputs\\ultra-efficient-llm-lab\\experiments\\evolution\\experiments\\evolution-v05-cycle-20261013-a\\decision.json",
+      "created_utc": "2026-10-13T01:39:25.722939+00:00",
+      "decided_utc": "2026-10-13T01:39:25.849034+00:00"
+    },
+    "v06-grounded-20261013-a-a": {
+      "checkpoint": "C:\\Users\\Administrator\\Documents\\Codex\\2026-10-11\\project-build-my-own-ultra-efficient\\outputs\\ultra-efficient-llm-lab\\experiments\\evolution\\experiments\\v06-grounded-20261013-a\\arm_a_task_only\\step_000240.pt",
+      "sha256": "69b4586769038de0ada0e77f49b9cce9b743f755ecc2be140b8d347315612914",
+      "state": "rejected",
+      "parent": "v03-5m-foundation",
+      "evidence": "C:\\Users\\Administrator\\Documents\\Codex\\2026-10-11\\project-build-my-own-ultra-efficient\\outputs\\ultra-efficient-llm-lab\\experiments\\evolution\\experiments\\v06-grounded-20261013-a\\decision.json",
+      "created_utc": "2026-10-13T02:00:29.086394+00:00",
+      "decided_utc": "2026-10-13T02:00:29.275945+00:00"
+    },
+    "v06-grounded-20261013-a-b": {
+      "checkpoint": "C:\\Users\\Administrator\\Documents\\Codex\\2026-10-11\\project-build-my-own-ultra-efficient\\outputs\\ultra-efficient-llm-lab\\experiments\\evolution\\experiments\\v06-grounded-20261013-a\\arm_b_task_prose\\step_000240.pt",
+      "sha256": "fb32f22c1bda42788276e75b80f1e25dcd03982abe4f99d5a71e89ee62aefa94",
+      "state": "rejected",
+      "parent": "v03-5m-foundation",
+      "evidence": "C:\\Users\\Administrator\\Documents\\Codex\\2026-10-11\\project-build-my-own-ultra-efficient\\outputs\\ultra-efficient-llm-lab\\experiments\\evolution\\experiments\\v06-grounded-20261013-a\\decision.json",
+      "created_utc": "2026-10-13T02:00:29.530102+00:00",
+      "decided_utc": "2026-10-13T02:00:29.787981+00:00"
+    },
+    "v07-question-grounding-20261015-b-a": {
+      "checkpoint": "C:\\Users\\Administrator\\Documents\\Codex\\2026-10-11\\project-build-my-own-ultra-efficient\\outputs\\ultra-efficient-llm-lab\\experiments\\evolution\\experiments\\v07-question-grounding-20261015-b\\arm_a\\step_000240.pt",
+      "sha256": "7ecd35ce0e8138b230f04c3c152ebc443f671fafbb1ca384d630d6c53e1f916e",
+      "state": "rejected",
+      "parent": "v03-5m-foundation",
+      "evidence": "C:\\Users\\Administrator\\Documents\\Codex\\2026-10-11\\project-build-my-own-ultra-efficient\\outputs\\ultra-efficient-llm-lab\\experiments\\evolution\\experiments\\v07-question-grounding-20261015-b\\decision.json",
+      "created_utc": "2026-10-15T02:55:17.595342+00:00",
+      "decided_utc": "2026-10-15T02:55:17.912398+00:00"
+    },
+    "v07-question-grounding-20261015-b-b": {
+      "checkpoint": "C:\\Users\\Administrator\\Documents\\Codex\\2026-10-11\\project-build-my-own-ultra-efficient\\outputs\\ultra-efficient-llm-lab\\experiments\\evolution\\experiments\\v07-question-grounding-20261015-b\\arm_b\\step_000240.pt",
+      "sha256": "1b9bee57a87bc6ba7198162b646a930194ce2775e142b078e019c06df5bf185a",
+      "state": "rejected",
+      "parent": "v03-5m-foundation",
+      "evidence": "C:\\Users\\Administrator\\Documents\\Codex\\2026-10-11\\project-build-my-own-ultra-efficient\\outputs\\ultra-efficient-llm-lab\\experiments\\evolution\\experiments\\v07-question-grounding-20261015-b\\decision.json",
+      "created_utc": "2026-10-15T02:55:18.292565+00:00",
+      "decided_utc": "2026-10-15T02:55:18.674892+00:00"
+    },
+    "v07-question-grounding-20261015-b-c": {
+      "checkpoint": "C:\\Users\\Administrator\\Documents\\Codex\\2026-10-11\\project-build-my-own-ultra-efficient\\outputs\\ultra-efficient-llm-lab\\experiments\\evolution\\experiments\\v07-question-grounding-20261015-b\\arm_c\\step_000240.pt",
+      "sha256": "b1c37451dbe4b4e93ce984b1edcf366ce2184b448f13b0c57edd35b3dff4ea8a",
+      "state": "rejected",
+      "parent": "v03-5m-foundation",
+      "evidence": "C:\\Users\\Administrator\\Documents\\Codex\\2026-10-11\\project-build-my-own-ultra-efficient\\outputs\\ultra-efficient-llm-lab\\experiments\\evolution\\experiments\\v07-question-grounding-20261015-b\\decision.json",
+      "created_utc": "2026-10-15T02:55:19.119614+00:00",
+      "decided_utc": "2026-10-15T02:55:19.565121+00:00"
+    },
+    "v08-contrastive-20261015-a-a": {
+      "checkpoint": "C:\\Users\\Administrator\\Documents\\Codex\\2026-10-11\\project-build-my-own-ultra-efficient\\outputs\\ultra-efficient-llm-lab\\experiments\\evolution\\experiments\\v08-contrastive-20261015-a\\arm_a\\step_000240.pt",
+      "sha256": "a8967f76e2a2cf462a3a3b63e5e02a5d3247275ddffcae0683e8d8aceaa7daea",
+      "state": "rejected",
+      "parent": "v03-5m-foundation",
+      "evidence": "C:\\Users\\Administrator\\Documents\\Codex\\2026-10-11\\project-build-my-own-ultra-efficient\\outputs\\ultra-efficient-llm-lab\\experiments\\evolution\\experiments\\v08-contrastive-20261015-a\\decision.json",
+      "created_utc": "2026-10-15T06:50:35.778356+00:00",
+      "decided_utc": "2026-10-15T06:50:36.272974+00:00"
+    },
+    "v08-contrastive-20261015-a-b": {
+      "checkpoint": "C:\\Users\\Administrator\\Documents\\Codex\\2026-10-11\\project-build-my-own-ultra-efficient\\outputs\\ultra-efficient-llm-lab\\experiments\\evolution\\experiments\\v08-contrastive-20261015-a\\arm_b\\step_000240.pt",
+      "sha256": "439509c67ec837c8903ad55a64ec85f112a05a046cc3396937f428dbe240e928",
+      "state": "rejected",
+      "parent": "v03-5m-foundation",
+      "evidence": "C:\\Users\\Administrator\\Documents\\Codex\\2026-10-11\\project-build-my-own-ultra-efficient\\outputs\\ultra-efficient-llm-lab\\experiments\\evolution\\experiments\\v08-contrastive-20261015-a\\decision.json",
+      "created_utc": "2026-10-15T06:50:36.830982+00:00",
+      "decided_utc": "2026-10-15T06:50:37.388209+00:00"
+    }
+  }
+}

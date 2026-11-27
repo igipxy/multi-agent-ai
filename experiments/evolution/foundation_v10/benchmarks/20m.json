@@ -1,0 +1,13 @@
+{
+  "name": "20m",
+  "threads": 8,
+  "parameters": 20989440,
+  "median_step_seconds": 0.5150341999997181,
+  "training_tokens_per_second": 994.1087407404794,
+  "peak_rss_bytes": 802467840,
+  "available_system_bytes": 5536808960,
+  "initialization_seconds": 0.24472130000003744,
+  "inference_tokens_per_second": 48.307049266571475,
+  "last_training_loss": 8.452120780944824,
+  "timed_steps": 3
+}

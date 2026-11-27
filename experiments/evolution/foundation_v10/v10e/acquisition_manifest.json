@@ -1,0 +1,50 @@
+{
+  "milestone": "v0.10e",
+  "status": "approved_but_paused_on_http_401",
+  "date": "2026-10-20",
+  "proposed_first_slice": {
+    "source": "Pratham Books StoryWeaver Indonesian story text",
+    "catalog_url": "https://storyweaver.org.in/en/open-content",
+    "attribution_url": "https://storyweaver.org.in/or/attributions",
+    "license": "CC BY 4.0 for story text, subject to per-work verification",
+    "language": "id",
+    "genre": "contemporary children's narrative",
+    "estimated_works": "up to 12 work families, with at least 3 independent families reserved from training",
+    "estimated_transfer_bytes": "up to 10000000, including metadata and unsuccessful requests",
+    "estimated_usable_tokens": "approximately 3000-20000 under v0.10c tokenizer; uncertain until downloaded and cleaned",
+    "request_cap": 40,
+    "rate_limit": "at least 1 second between requests; respect Retry-After; stop rather than bypass restrictions",
+    "method": "public story pages or officially offered text exports only; no login or scraping around access limits",
+    "attribution": "record title, original author, Indonesian translator if any, publisher, donor, source URL, edition, license, and changes for every work",
+    "quality_concerns": "picture books may yield little text; translations must share the family ID with originals; authorship varies by work; story pages require individual rights review",
+    "admission_rule": "no text enters train or evaluation until per-work license, contributors, and related editions have been reviewed"
+  },
+  "secondary_sources_researched_not_in_first_slice": [
+    {
+      "source": "Let's Read Asia Indonesian children's books",
+      "url": "https://www.letsreadasia.org/search/s?lId=6260074016145408&limit=20",
+      "license": "varies per book: CC BY 4.0, CC BY-NC 4.0, or CC BY-NC-ND 4.0 observed",
+      "disposition": "hold; screen every book separately, exclude NC and ND from the redistribution-ready track"
+    },
+    {
+      "source": "Tatoeba Indonesian sentences",
+      "url": "https://tatoeba.org/eng/downloads",
+      "license": "CC BY 2.0 FR for the existing named-contributor export",
+      "disposition": "already represented in v0.10c; useful for everyday sentences but not independent narrative holdout"
+    }
+  ],
+  "approval": "User approved the bounded slice on 2026-10-20; no new source or budget was approved",
+  "discovery": "Public Indonesian catalog reported 6774 hits. One public reader response was inspected in memory and showed story pages and attribution pages, but no response was persisted or admitted. Subsequent reader requests returned HTTP 401; acquisition stopped without attempting authentication or changing identity.",
+  "catalog_candidates_not_acquired": [
+    {"id": 540166, "title": "Kawan-Pohon", "catalog_credit": "Ahmad Husni", "publisher": "Badan Pengembangan dan Pembinaan Bahasa", "review": "Reader attribution observed CC BY 4.0 for Ahmad Husni's Indonesian translation of My Tree-Friend by Shreekumar Varma; source response not persisted and work not admitted"},
+    {"id": 366119, "title": "Cuaca dalam Diriku", "catalog_credit": "Adani Nur Sabrina", "publisher": "Badan Pengembangan dan Pembinaan Bahasa", "review": "catalog metadata only; original work and license not independently verified"},
+    {"id": 540479, "title": "Pensil Warna", "catalog_credit": "Fathu Rakhman Marangka", "publisher": "Badan Pengembangan dan Pembinaan Bahasa", "review": "catalog metadata only; original work and license not independently verified"},
+    {"id": 629222, "title": "Demam Sebelum Ujian", "catalog_credit": "Badan Bahasa Dyah Murti", "publisher": "Badan Pengembangan dan Pembinaan Bahasa", "review": "catalog metadata only; original work and license not independently verified"}
+  ],
+  "downloads_completed_under_this_manifest": 0,
+  "bytes_persisted_under_this_manifest": 0,
+  "accepted_works": 0,
+  "rejected_works": 0,
+  "blocked_attempts": 1,
+  "note": "Exploratory metadata/endpoint requests were made before the adapter was run; their exact combined request and byte count was not journaled, so no further requests are permitted under this approval."
+}

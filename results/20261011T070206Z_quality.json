@@ -1,0 +1,142 @@
+{
+  "timestamp_utc": "2026-10-11T07:02:38.867712+00:00",
+  "model_path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-10-11\\project-build-my-own-ultra-efficient\\work\\models\\Qwen3-1.7B-Q4_K_M.gguf",
+  "model_sha256": "228fb5627f7510b8b3516cdb6435e4b0d2a2bf330fe5b0ab19284a3570a8bb1f",
+  "backend_requested": "vulkan",
+  "server_command": [
+    "C:\\Users\\Administrator\\AppData\\Local\\Microsoft\\WinGet\\Packages\\ggml.llamacpp_Microsoft.Winget.Source_8wekyb3d8bbwe\\llama-server.exe",
+    "-m",
+    "C:\\Users\\Administrator\\Documents\\Codex\\2026-10-11\\project-build-my-own-ultra-efficient\\work\\models\\Qwen3-1.7B-Q4_K_M.gguf",
+    "-ngl",
+    "99",
+    "-t",
+    "8",
+    "-c",
+    "2048",
+    "-fa",
+    "off",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "18090",
+    "--parallel",
+    "1",
+    "--no-cache-prompt",
+    "--no-webui"
+  ],
+  "sampling": {
+    "temperature": 0.7,
+    "top_p": 0.8,
+    "seed": 42,
+    "max_tokens": 64
+  },
+  "dataset_path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-10-11\\project-build-my-own-ultra-efficient\\outputs\\ultra-efficient-llm-lab\\data\\quality_smoke.jsonl",
+  "correct": 4,
+  "total": 10,
+  "accuracy": 0.4,
+  "by_category": {
+    "arithmetic": {
+      "correct": 1,
+      "total": 2
+    },
+    "extraction": {
+      "correct": 0,
+      "total": 1
+    },
+    "indonesian": {
+      "correct": 1,
+      "total": 1
+    },
+    "instruction": {
+      "correct": 2,
+      "total": 2
+    },
+    "reasoning": {
+      "correct": 0,
+      "total": 4
+    }
+  },
+  "items": [
+    {
+      "id": "math_add",
+      "category": "arithmetic",
+      "prompt": "What is 17 + 25? Reply with digits only.",
+      "expected": "42",
+      "answer": "32",
+      "correct": false
+    },
+    {
+      "id": "math_multiply",
+      "category": "arithmetic",
+      "prompt": "What is 13 multiplied by 7? Reply with digits only.",
+      "expected": "91",
+      "answer": "91",
+      "correct": true
+    },
+    {
+      "id": "math_two_step",
+      "category": "reasoning",
+      "prompt": "A box holds 6 pencils. You have 4 full boxes and give away 5 pencils. How many remain? Reply with digits only.",
+      "expected": "19",
+      "answer": "Let's break it down step by step:\n\n- Each box holds **6 pencils**.\n- You have **4 full boxes**, so that's $4 \\times 6 = 24$ pencils.\n- You give away **5 pencils**.\n\nNow, subtract the pencils given away from the",
+      "correct": false
+    },
+    {
+      "id": "sequence",
+      "category": "reasoning",
+      "prompt": "What comes next: 3, 6, 12, 24, ? Reply with digits only.",
+      "expected": "48",
+      "answer": "3, 6, 12, 24, 48\n\nThe pattern is multiplying by 2 each time.\n\nSo the next number is **48**.",
+      "correct": false
+    },
+    {
+      "id": "calendar",
+      "category": "reasoning",
+      "prompt": "If today is Tuesday, what day is it 10 days later? Reply with the weekday only.",
+      "expected": "Friday",
+      "answer": "Tuesday\n\nLet me explain:\n\n- Today is Tuesday.\n- We add 10 days to today.\n- Each day of the week repeats every 7 days.\n- So, 10 days later is equivalent to 10 mod 7 = 3 days later.\n- Starting from Tuesday",
+      "correct": false
+    },
+    {
+      "id": "extract",
+      "category": "extraction",
+      "prompt": "Record: alpha=17, beta=42, gamma=9. Return only beta's value.",
+      "expected": "42",
+      "answer": "The value of beta is **42**.",
+      "correct": false
+    },
+    {
+      "id": "sort",
+      "category": "reasoning",
+      "prompt": "Sort apple, pear, banana alphabetically. Return only the last word.",
+      "expected": "pear",
+      "answer": "Let's break this down step by step:\n\n1. **Sort the words alphabetically**:\n   - \"apple\" comes before \"banana\" because \"a\" comes before \"b\".\n   - \"banana\" comes before \"pear\" because \"b\" comes before \"p\".\n   - So",
+      "correct": false
+    },
+    {
+      "id": "uppercase",
+      "category": "instruction",
+      "prompt": "Reply with exactly the uppercase word YES and nothing else.",
+      "expected": "YES",
+      "answer": "YES",
+      "correct": true
+    },
+    {
+      "id": "reverse",
+      "category": "instruction",
+      "prompt": "Reverse the characters in cat. Reply with the reversed text only.",
+      "expected": "tac",
+      "answer": "tac",
+      "correct": true
+    },
+    {
+      "id": "indonesian",
+      "category": "indonesian",
+      "prompt": "Tiga buku masing-masing berharga 4.000 rupiah. Berapa total harganya? Jawab angka saja tanpa pemisah ribuan.",
+      "expected": "12000",
+      "answer": "12000",
+      "correct": true
+    }
+  ],
+  "limitation": "Ten hand-written exact-answer checks are a smoke test, not a general intelligence benchmark."
+}

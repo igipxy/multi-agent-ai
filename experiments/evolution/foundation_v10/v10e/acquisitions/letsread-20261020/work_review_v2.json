@@ -1,0 +1,16 @@
+{
+  "review_date": "2026-10-20",
+  "version": "v2_genre_corrected_before_model_training",
+  "policy": "Public Indonesian preview and original metadata must both state CC-BY-4.0, with named creator, publisher and all named Indonesian contributors. Contributor roles are reported as supplied. Story-page boundaries and work-level genre are manually reviewed. Research-only redistribution status.",
+  "works": {
+    "313fe881-9102-462c-a93a-62006ac5ecb7": {"decision": "accept", "split": "train", "genre": "dialogic_narrative", "last_story_page": 12, "review": "Natural child dialogue; pages 13-14 are exercises and publisher backmatter."},
+    "8652488e-c9b3-4df1-95d9-0c45058324de": {"decision": "accept", "split": "train", "genre": "narrative", "last_story_page": 14, "review": "Contemporary narrative; blank page 8 and later appendix excluded."},
+    "75c3c3f0-c5b8-4c03-8afb-ff9bfb38bedb": {"decision": "accept", "split": "train", "genre": "educational_description", "last_story_page": 12, "review": "Simple occupation descriptions; exercise and publisher backmatter excluded. This is not continuous narrative."},
+    "f5045539-3782-4189-94ca-e6d37dcc9e27": {"decision": "accept", "split": "train", "genre": "narrative", "last_story_page": 6, "review": "Continuous narrative; publisher backmatter excluded."},
+    "2dae7d26-9113-4a7d-a9e2-7101755eec57": {"decision": "accept", "split": "narrative_validation", "genre": "narrative", "last_story_page": 7, "review": "Sibling narrative; explicit CC BY 4.0 modified-work notice on excluded backmatter."},
+    "40797f85-7ac1-4bc1-a9d3-281e56564459": {"decision": "accept", "split": "narrative_validation", "genre": "narrative", "last_story_page": 11, "review": "Cloud and rain narrative; no backmatter in preview."},
+    "f2917dc3-8b5f-4c15-b9e6-5d8b4549aafa": {"decision": "accept", "split": "narrative_confirmation", "genre": "narrative", "last_story_page": 14, "review": "Independent folk narrative; publisher backmatter excluded. Sealed from model selection."},
+    "d88cf65e-287b-4ade-a730-890f1bae2a69": {"decision": "accept", "split": "narrative_confirmation", "genre": "educational_description", "last_story_page": 8, "review": "Animal ability sequence; descriptive rather than narrative. Blank page and publisher backmatter excluded. Sealed from model selection."},
+    "bc3634c4-cea0-4378-9a09-f1ddd39338e0": {"decision": "quarantine", "reason": "Preview metadata states CC-BY-4.0, but final-page notice says CC BY 4.0 IGO; underlying and translation terms need reconciliation. No text admitted."}
+  }
+}

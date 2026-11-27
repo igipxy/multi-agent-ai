@@ -1,0 +1,36 @@
+{
+  "id": "v09-scaling-20261015-a",
+  "configuration_sha256": "f0bb2ef0dde957582dd4569f01ec7dafb6d874e5e6f468b8405c573de0215a46",
+  "foundation_manifest_sha256": "44f0d752928b837ac084a0ea16c0c9147d424ee5df3906cda950efbc520ca7fb",
+  "tokenizer_sha256": "29359e437e94f066fae57e11d7f5dc8ba9beefd4e77825ed2c8e355b05a7e91a",
+  "packed_sha256": {
+    "train": "8e2b5d8d91bb8ffb55b705386459f9e35140605f662d0b713a3cdf527bca566b",
+    "train_en": "65fc56c1a81213bdfc52df66b139dc671893e68d7f68864aae9798844c0cbca9",
+    "train_id": "856c75e8c22f888fca31c708b9bbb9a58bed4e26409ae2c8b4bef7a78999c60f",
+    "validation": "d5e026c125f94bd1d09353e03ab42abd39926861c5de237577c6597d6c3ffdbf",
+    "validation_en": "835fbf23c45b14dd3e5613403a011d50d748ae32e7ece7b9655ab4759fd524d8",
+    "validation_id": "fc856162ea5ff173cbb6cfa6209b44f42ab1948dbd254b7d2cc9de8dbffd0de3",
+    "test": "f9471e2feb1d49f7f2adcbd16671110244e807a9f94b708069d7f5bdf74e97d2",
+    "test_en": "e8346fc4dd1d49c9e2f97ba2ae6b1202a199ba81c0f5fa1af8615c56b8c385a2",
+    "test_id": "1b201c40d197cf81f82e878fda6df3f7faed9cee7d1dd19be377370f2ae8f9b3"
+  },
+  "source": "v03_pre2020_wikipedia",
+  "license": "MIRACL dataset metadata Apache-2.0; underlying 2019 Wikipedia text CC BY-SA 3.0/GFDL, attribution and share-alike required",
+  "source_documents": {
+    "train": 426,
+    "train_en": 154,
+    "train_id": 272,
+    "validation": 53,
+    "validation_en": 14,
+    "validation_id": 39,
+    "test": 43,
+    "test_en": 15,
+    "test_id": 28
+  },
+  "unique_train_tokens": 826806,
+  "context_row_manifest_sha256": "d1353e99910f7196d83ec1d74f9afe462a5a7af18ea4eabf5ca47191c3f17918",
+  "context_pair_manifest_sha256": "584d55b2053e8a5447421f9eb639fc315bd7887ec088d8d19c0200f339b00052",
+  "validation_pairs": 200,
+  "confirmation_pairs": 200,
+  "confirmation_sealed": true
+}

@@ -1,0 +1,35 @@
+{
+  "models": [
+    {
+      "model": "Qwen3.5 2B Q4 — default",
+      "startup_seconds": 2.605096599996614,
+      "web_ui_content_type": "text/html; charset=utf-8",
+      "web_ui_first_bytes": 12639,
+      "stream": {
+        "visible_ttft_seconds": 0.11431029999948805,
+        "wall_seconds": 0.14558300000135205,
+        "answer": "ready"
+      },
+      "working_set_bytes_after_chat": 1940135936,
+      "health": {
+        "status": "ok"
+      }
+    },
+    {
+      "model": "Qwen3 4B Q4 — quality",
+      "startup_seconds": 4.706486499999301,
+      "web_ui_content_type": "text/html; charset=utf-8",
+      "web_ui_first_bytes": 12639,
+      "stream": {
+        "visible_ttft_seconds": 0.34904979999919306,
+        "wall_seconds": 0.45157770000150776,
+        "answer": "Ready."
+      },
+      "working_set_bytes_after_chat": 3251953664,
+      "health": {
+        "status": "ok"
+      }
+    }
+  ],
+  "owned_process_stopped": true
+}

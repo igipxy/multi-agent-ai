@@ -1,0 +1,54 @@
+{
+  "status": "complete",
+  "checkpoint": "C:\\Users\\Administrator\\Documents\\Codex\\2026-10-11\\project-build-my-own-ultra-efficient\\outputs\\ultra-efficient-llm-lab\\experiments\\evolution\\experiments\\v06-grounded-20261013-a\\smoke_task_only\\step_000005.pt",
+  "checkpoint_sha256": "3620c131d69d088fe6f6772bf0391ee2e68227d91328759a9acdbb6ec9642ee3",
+  "checkpoint_bytes": 63944707,
+  "steps": 5,
+  "duration_seconds": 1.8606290999998691,
+  "processed_tokens": 3932,
+  "task_tokens": 3932,
+  "prose_tokens": 0,
+  "supervised_answer_tokens": 261,
+  "tokens_per_second": 2113.2637342930284,
+  "peak_rss_bytes": 763867136,
+  "plan_sha256": "621af63c9fb02cd84d755bbbae1e8493317ef68a8dda227222dd581e0c8370b6",
+  "dataset_sha256": "926eb0f4297427d80cf155af1f13419578d231e025a2266ae0861e287bd0d249",
+  "settings": {
+    "arm": "task_only",
+    "steps": 5,
+    "batch_size": 16,
+    "lr": 0.0003,
+    "seed": 606,
+    "threads": 8,
+    "max_seconds": 120,
+    "prose_fraction_target": 0.0,
+    "prose_loss_weight": 0.25,
+    "sampling_plan_sha256": "621af63c9fb02cd84d755bbbae1e8493317ef68a8dda227222dd581e0c8370b6",
+    "optimizer_reset": true,
+    "source_sha256": "52e044a21bb89236c2e4e6d75549b5beb65b0669e06be4a01b87a25d8c6f2bd5"
+  },
+  "curve": [
+    {
+      "step": 1,
+      "train_answer_loss": 7.8014116287231445,
+      "validation_answer_loss": 7.024340680083753,
+      "processed_tokens": 803,
+      "task_tokens": 803,
+      "prose_tokens": 0,
+      "supervised_answer_tokens": 52,
+      "elapsed_seconds": 0.6270179000000553,
+      "peak_rss_bytes": 640200704
+    },
+    {
+      "step": 5,
+      "train_answer_loss": 5.818623065948486,
+      "validation_answer_loss": 5.717341466113415,
+      "processed_tokens": 3932,
+      "task_tokens": 3932,
+      "prose_tokens": 0,
+      "supervised_answer_tokens": 261,
+      "elapsed_seconds": 1.782724799999869,
+      "peak_rss_bytes": 763867136
+    }
+  ]
+}

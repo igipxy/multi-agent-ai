@@ -1,0 +1,117 @@
+{
+  "checkpoint": "C:\\Users\\Administrator\\Documents\\Codex\\2026-10-11\\project-build-my-own-ultra-efficient\\outputs\\ultra-efficient-llm-lab\\experiments\\tinylm\\results\\runs\\v02-dialogue-dedup-pilot-20261012\\step_000300.pt",
+  "existing_benchmark_unchanged": true,
+  "existing_settings": {
+    "greedy": true,
+    "max_new_tokens": 12,
+    "stop_on_eod": false,
+    "role_wrapped": true
+  },
+  "prompt_token_length_min": 23,
+  "prompt_token_length_max": 53,
+  "prompts_exceed_context": 0,
+  "existing_outputs_with_replacement_character": 0,
+  "existing_outputs_with_endofdoc_literal": 104,
+  "existing_outputs_whitespace_only": 0,
+  "special_ids": {
+    "<|endofdoc|>": 0,
+    "<|user|>": 2,
+    "<|assistant|>": 3
+  },
+  "decode_roundtrip_example": "Halo, dunia!",
+  "scorer_probes": {
+    "rejects_negated_answer": false,
+    "accepts_exact_answer": true
+  },
+  "easy_diagnostics": [
+    {
+      "category": "completion_en",
+      "prompt": "The cat is",
+      "expected": null,
+      "raw_output": " a .<|endofdoc|>",
+      "generated_ids": [
+        263,
+        224,
+        17,
+        0
+      ],
+      "correct_automatic": null
+    },
+    {
+      "category": "completion_id",
+      "prompt": "Kucing itu",
+      "expected": null,
+      "raw_output": "h .<|endofdoc|>",
+      "generated_ids": [
+        75,
+        224,
+        17,
+        0
+      ],
+      "correct_automatic": null
+    },
+    {
+      "category": "greeting_en",
+      "prompt": "<|user|>Hello!<|assistant|>",
+      "expected": "hello",
+      "raw_output": "I .<|endofdoc|>",
+      "generated_ids": [
+        44,
+        224,
+        17,
+        0
+      ],
+      "correct_automatic": false
+    },
+    {
+      "category": "greeting_id",
+      "prompt": "<|user|>Halo!<|assistant|>",
+      "expected": "halo",
+      "raw_output": "I .<|endofdoc|>",
+      "generated_ids": [
+        44,
+        224,
+        17,
+        0
+      ],
+      "correct_automatic": false
+    },
+    {
+      "category": "context_en",
+      "prompt": "Ari has a blue cup. What color is the cup? Answer:",
+      "expected": "blue",
+      "raw_output": " .<|endofdoc|>",
+      "generated_ids": [
+        224,
+        17,
+        0
+      ],
+      "correct_automatic": false
+    },
+    {
+      "category": "context_id",
+      "prompt": "Ari memiliki gelas biru. Apa warna gelas itu? Jawaban:",
+      "expected": "biru",
+      "raw_output": " .<|endofdoc|>",
+      "generated_ids": [
+        224,
+        17,
+        0
+      ],
+      "correct_automatic": false
+    },
+    {
+      "category": "unknown_en",
+      "prompt": "Ari has a cup. What color is it? Answer:",
+      "expected": "unknown",
+      "raw_output": " .<|endofdoc|>",
+      "generated_ids": [
+        224,
+        17,
+        0
+      ],
+      "correct_automatic": false
+    }
+  ],
+  "interpretation": "Truncated UTF-8 byte sequences can yield replacement characters; the existing role-wrapped probe duplicates text labels; stopping on endofdoc and 32-token output are tested separately. The model may still fail genuinely."
+}

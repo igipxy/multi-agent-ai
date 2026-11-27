@@ -1,0 +1,45 @@
+{
+  "corpus_manifest_sha256": "7e7e5f9288da4a93c5d477c7b88c0fc524094cf7c15cdce1575dbb13cb805221",
+  "tokenizer_sha256": "de1af6b3ded04d47e2dee2602d7b18f8b95b88b897b4221a66e65ffcae6ac2ec",
+  "policy": "Select on validation only. Keep test sealed until one model and protocol are fixed.",
+  "tracks": {
+    "selection_en": {
+      "packed_file": "validation_en.bin",
+      "packed_sha256": "4e7348e5ef51339794513d1b7ad4af5348d756f41083e2d1e13d54aa8b123f7a",
+      "offset_tokens": 0,
+      "tokens": 40000,
+      "document_split_sha256": "e90c7bdd665f2439698a8b8b8325f0c02bcbc1f326c552dcaa4d4299b0c77e3b"
+    },
+    "confirmation_en": {
+      "packed_file": "test_en.bin",
+      "packed_sha256": "19ca133c925a10f575422de4291ed7bf74193843c1932901c1749ec6362e7342",
+      "offset_tokens": 0,
+      "tokens": 30000,
+      "document_split_sha256": "9adc412518660b481a8905f6bf91b922853fb744d25e527a480d453ce3c254cd"
+    },
+    "selection_id": {
+      "packed_file": "validation_id.bin",
+      "packed_sha256": "ea20bf305588b1b815e6beb1ca007818863b04b68ed49695405563069a326c60",
+      "offset_tokens": 0,
+      "tokens": 40000,
+      "document_split_sha256": "e90c7bdd665f2439698a8b8b8325f0c02bcbc1f326c552dcaa4d4299b0c77e3b"
+    },
+    "confirmation_id": {
+      "packed_file": "test_id.bin",
+      "packed_sha256": "a3f0b7696e329e746e5121bdfbb3d313e0a69f33f1a5e9f98ac818cde03b731b",
+      "offset_tokens": 0,
+      "tokens": 30000,
+      "document_split_sha256": "9adc412518660b481a8905f6bf91b922853fb744d25e527a480d453ce3c254cd"
+    }
+  },
+  "generation_prompts": {
+    "en": [
+      "One morning,",
+      "The child opened the door and"
+    ],
+    "id": [
+      "Pada suatu pagi,",
+      "Anak itu membuka pintu dan"
+    ]
+  }
+}
